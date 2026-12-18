@@ -1,0 +1,787 @@
+{
+  "autor": "Víctor Estrada Díaz",
+  "license_id": "LicenseRef-VED-HL3-NC-1.0",
+  "base": "HL3",
+  "fecha": "2026-12-18",
+  "commercial_use_requires_prior_written_authorization": true,
+  "scope": "NUEVAS_CONCESIONES_IDENTIFICADAS; NO_REVOCACION_RETROACTIVA",
+  "declaracion": "LICENCIA_CODIGO_VED_HL3_NC.txt",
+  "archivos_codigo_preexistentes_conservados": {
+    "PDF.bat": {
+      "sha256_conservado": "9ed61094b95afd01d5b5fec74b82e795fcf7abc9dc93223a6f84db042e48f626",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "PortadaAmazon.py": {
+      "sha256_conservado": "13365fc311e7b90ecee206d86c348a06dbe71e58581cfa88cc9f059a75218001",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/Abrir_V4_remoto.pyw": {
+      "sha256_conservado": "f5a6944f718fa69c7585f065c923ad2da8bae05dbbd83bce5f497037bb900351",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Abrir_canal_V4.pyw": {
+      "sha256_conservado": "f044b53c3a801b2fba3dd188bd7dab4cc98dab5a4a052d96c96615d6fbc50a89",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/MaquinasQ/par_h_cnot.q": {
+      "sha256_conservado": "2fb143875ed170f0535a9227c3f6bece9ac82278de05a5a9513aec75dc9ada33",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/MaquinasV/par_h_cnot/v.cpp": {
+      "sha256_conservado": "9743d7eb2cc6a28655fbf543ae9bec2c268744dccfdeaa8f115feae85019e99a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/MaquinasV/par_h_cnot/v.hpp": {
+      "sha256_conservado": "56b4aeb26bc3abddb05a8e207b220f8f99bee6ee2a3acc8f418b76e3c416ed8c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/MaquinasV/par_h_cnot/v.pl": {
+      "sha256_conservado": "41028dfdd391d7c68c1c1e6ecbb2963cab475cef660dc581527f62dcf2d0b402",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/MaquinasV/par_h_cnot/v.py": {
+      "sha256_conservado": "fd5f0fd5a066be9172dcaa69804c92968f5aefc682d41a91ecc0c6d26bd8d782",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/analizar_complejidad_v1.py": {
+      "sha256_conservado": "9a1731ae612032ab2fbc76c459ee774516a3086241321e93a25565cf9b0daa16",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/asentar_v1.py": {
+      "sha256_conservado": "9478a1d197109b470b316f60815eb291368ebf9bff1e8ec976125f6b896b623e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/auditar_reglas_v2_v3.py": {
+      "sha256_conservado": "7a06ca788d8225c0150377776ba14e73083aa6fafac2a6974458292df13ed18b",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/comparar_q4_v4_qotp.py": {
+      "sha256_conservado": "2f71d3da232bc45ffc38d7bc0faf270006686ef2ee5ad3bc9382f134925baf83",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/comparar_resultados.py": {
+      "sha256_conservado": "545c5184f3a440404817b3672497478bfc845e2ed745d8b04570ed5af94f5d14",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/Pruebas_V/comparar_tareas_v.py": {
+      "sha256_conservado": "267298466302d7aa423e54ef071efcf8537d5bf1b7010d05095d46f92d3767dc",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/comparar_v2_compuesta.py": {
+      "sha256_conservado": "4a7359ec191d3d9c471ecd3b668e90f542825701cdccabb43b5ab23ffb846363",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/control_trabajo_v2_v3.py": {
+      "sha256_conservado": "46a2eaa663a47873a8804b92fa5c7c14d8566507bdef34826b7a54c6213b2de6",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/ejecutar_revision_v.py": {
+      "sha256_conservado": "031fb6a85a52c33254cc86e88a939daad4af685b6b56fbe1b43d4809edd6b9b6",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/ejecutar_tareas_conocidas_v.py": {
+      "sha256_conservado": "24dbd486b48c6a8e923320ad4b334a959cb8b090ecb03fb3967d9c37b1f28c9c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/ejecutar_v2_compuesta.py": {
+      "sha256_conservado": "89ae2e5453c562d94b9e368c352749699c7b524bc296daf693a79eae3bb16d64",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/ensayo_canal_v4.py": {
+      "sha256_conservado": "1442f6aea8b649cdd5e379530113cc8977a3b52155470b21a14cbe75991a8570",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/probar_canal_interactivo.py": {
+      "sha256_conservado": "4632eb54acf42e952be35ea5c40e28841b87376026f7898dcc1040031b2b23fa",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/pruebas_v.py": {
+      "sha256_conservado": "1e83f6fae545e56a7bd3002fe5c730d23dae258ac7a8f5a2c7487ac6a767c61a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_canal_v4.py": {
+      "sha256_conservado": "3de1015821fc05733b81443cd940c8bcba0b799ca3aade102c015280899f0117",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_comparador_temporal.py": {
+      "sha256_conservado": "8262533987705a7272ab98e01c39d97db21f61db1943d618f5527708f8489a38",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_comparar_tareas_v.py": {
+      "sha256_conservado": "40a0142845ed9194d9f19345912b0d1a9c92cf29173df0d9c914ce60c263e3fb",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_conexion_capturada_v2.py": {
+      "sha256_conservado": "f32cfb6601b9a146507ec4853a83f5a6221acbfcd1651f24c1a1709d31bbe284",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_entradas_intermedias_v2.py": {
+      "sha256_conservado": "1eeaced624a697d02960e50a97ecf74a4e1c26d4244e3c0777971f094435e3f4",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_fourier_captura_v.py": {
+      "sha256_conservado": "9faec7216a81927fcfe59bf2671ac9fb6f5a7049fa099dd803446786cd2c36b5",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_inversion_v4.py": {
+      "sha256_conservado": "0dcd83f3b51116d10e08cba931826ec5c92baef10f2bf93ca4b941609edb0c45",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_propagacion_colapso.py": {
+      "sha256_conservado": "9c9f79fdfbf8ca12d9136870d446a064cd17991cd6d05bc8e9a53280947a8202",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_propagacion_conocidos.py": {
+      "sha256_conservado": "843d5e76f32d493af790a208354d183d88c62e8a6bc9fd9983627be1e6288134",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_puertas_v.py": {
+      "sha256_conservado": "0670311bc6f3c5f2985e4ff46af11f1b8f4121834b3f15e6b7bc5cd2f22f7b8e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/Pruebas_V/test_relaciones_senales.py": {
+      "sha256_conservado": "3ec623946b8f22cb251005c919347a773fcff375c464a84499e31eea50aca414",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_trazabilidad_informes.py": {
+      "sha256_conservado": "1e5fa25bb46933d26aa8fbdda0212de74e4c080324153710b7aa7fb0ffdcd933",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_v1.py": {
+      "sha256_conservado": "27819a321f4a0382004de305ea7f9a78f3f989ab8eb427fdbddfa710327aab16",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/Pruebas_V/test_v2.py": {
+      "sha256_conservado": "d233bfde5494163064ad75e0cbbc5cc15da33447dd415c443ff758c4bca7ccbb",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/Pruebas_V/test_v2_compuesta.py": {
+      "sha256_conservado": "5019abb01d4e33e25a4c71b3d1fef397bcc46f140904e60e801bce2687c1db0e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_v3.py": {
+      "sha256_conservado": "4685c03cd3a7a5f6cbf7f843778340f2ff0675b946dda892f51fb58fcddfe52c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/Pruebas_V/test_v3_diferida.py": {
+      "sha256_conservado": "dec4bbb5cd481fd1d51769287da057559fe9fcc569f8910e2e3afcd7d9088d0f",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_v4.py": {
+      "sha256_conservado": "8ef079fdf0cabdb1d370403141aebc1c00f492f7b1687b1a5927321b50c1ac93",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/test_vf.py": {
+      "sha256_conservado": "a1f808aa7f9afd1bfcfac9df67c21a3f51914fd4559b1d8d71cc2424dc4f57ed",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/verificar_conexion_capturada_v2.py": {
+      "sha256_conservado": "31b232645260a5432f664bd07bee12b3c33b0de0b2fdc04926cfe7842dd742a4",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/verificar_precondicion_vf.py": {
+      "sha256_conservado": "321dcd687dd7657d434eabf4e1a2a3a43df693a49ae3864227235f2ed38bbf3b",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/verificar_puente_v2.py": {
+      "sha256_conservado": "54148891dfc61d42d45217911c116cba85ed721dd2d0a1601f7983abace8860a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/verificar_v2.py": {
+      "sha256_conservado": "69a5ebc3914a1b481fde76c96c14937d96f4c7658e3734e9262dc69e4a5081dd",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/Pruebas_V/verificar_v3.py": {
+      "sha256_conservado": "53dabf8f917d6f5df06026ac4bd3e56a3374ac06c2e50903ae5bba8e3de89039",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/ayudas_canal_v4.py": {
+      "sha256_conservado": "dd0c185540d14c6fd835ba4671c3bf7069deb40b7d70147643d991a5a72b1767",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/canal_v4_interactivo.py": {
+      "sha256_conservado": "b8d10b3353984ac7c701cadb602da204cd35e6b4970c0e2adb9a71421dab2975",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/canal_v4_laboratorio.py": {
+      "sha256_conservado": "a76aecae7c9ae97d634b78991119193a99c5cb79df2d703187775a5754029e5f",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/circuito_logico_v.py": {
+      "sha256_conservado": "9c456c26c92b285adf9ccaf208b1017b9f754c0bfbdfe1488b56d7959a304896",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/circuito_senales_v.py": {
+      "sha256_conservado": "3b77e70b581f2904d8d7fa56236160b84aa2999737f3590f606d662459f4677d",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/comparador_temporal_v.py": {
+      "sha256_conservado": "af34cc10cfcefaadf75b44df9968ef4fabd5568f1b9330d018e94f2bd3263587",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/ejecucion_v.py": {
+      "sha256_conservado": "24faf855fec6d8bc578181c40aaf7eb72602372baf3c46b1e3e71f7cfd296d7d",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/fourier_captura_v.py": {
+      "sha256_conservado": "b91c45fbb659657d94652ee6bfd796cbedbad0e4273d5121010d07fbf3d1441b",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/gestor_v.py": {
+      "sha256_conservado": "d7009450a8cf4abfb5251e774fe7a3802892005adab637a954f4b85bf95adbba",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/latch_v.py": {
+      "sha256_conservado": "65906b879716dd26137b771cb2419fb9d7f845ddba5d97a950991bdfcdf4d4c1",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/operaciones_senales.py": {
+      "sha256_conservado": "39581bd71ff9b828711c8b65bd2c1b1f900b7684c1f964ae3edef1618e0f36b5",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/propagacion_conocidos.py": {
+      "sha256_conservado": "3b72e0b798cdd20e925d6fe155a72545fe15b13fa1445767487d25e1df8bbe6e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/protocolo_q3.py": {
+      "sha256_conservado": "71e740d2fef5922f8bbae925576fd9a6904a8f6e3d368c578ab8dbfbde423fa6",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/qotp_v4.py": {
+      "sha256_conservado": "cd4609bc2194b6edf6297244a6e25f6ef78b33ce0099483fd51d41f627d1d072",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/traductor_qasm_v.py": {
+      "sha256_conservado": "041001b8f1775db713e3a5f86570002b9af87f9894b09870384c8c53cfb64540",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/v.bat": {
+      "sha256_conservado": "23af93f7cdab36e126fad10b8a8b355322415f6140b7437f9321ee36ce16074c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/v.ps1": {
+      "sha256_conservado": "2c009843b5536871923cae86494bfc6813ebc9c4b8977219f348b6afad7404b6",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/v.sh": {
+      "sha256_conservado": "f12e44bec7d302a7df2fe01d998e9ee49f9563f30ab0302c08d18633b8416493",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/v1.py": {
+      "sha256_conservado": "1550c06020939e66bc669d76a50a1ee1b93b83faecc0f76f9fcb5342c001dd7f",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/v2.py": {
+      "sha256_conservado": "610e873216d267a75c48c3b187d5298fea3ef91d9ca04beaf32493da0c9cbf6e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/v2_compuesta.py": {
+      "sha256_conservado": "aefb2ee161e68d90a69fed53259110fc320ba2f109206b225d6e1846ec31b25e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/v3.py": {
+      "sha256_conservado": "7f78ab9fc900a1fe752fcacb0f27da1eb05c9b8f1dd51575dbed45498e5951d0",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/v3_diferida.py": {
+      "sha256_conservado": "57401479c6f3d2ccc0b366b2235b179de295de9a92bc6188215317a6e5cdfa37",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/v4.py": {
+      "sha256_conservado": "ba82bb0e77881096048acf6bf02df1c176ad70027119dffe09af62c6d0384820",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "Traductores_V/v_relacional.py": {
+      "sha256_conservado": "aadc543bf7f9d3ea78cc065a06b9be4d794ecf31c3b3f1ca032bb923f87bf01f",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "Traductores_V/vf.py": {
+      "sha256_conservado": "ac5e663953cbd9eddce28defd4a21cce61a231d20fd330a4d0b6529b83b37fa6",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "UNIHOLOG.py": {
+      "sha256_conservado": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "ZENODO.bat": {
+      "sha256_conservado": "1db143cddec83192b400340144e3325c614adec46ce49500d4c2de847d2d336e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "ejecutar_v_antes_de_comparar.py": {
+      "sha256_conservado": "ebf842b4b0be0666a568ea5a988573028df1cdec0689a4069bc75208b06f5202",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "es52_idiomas.py": {
+      "sha256_conservado": "0b39d23bc7439cb27b2b2f5f0c39e828bb87fa5e7bbad477e2a5abff7ed731bd",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "estilos.lua": {
+      "sha256_conservado": "0f7328107f7b8997530bb5ada9ec1ca38721f278313f27af907415361b34609a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "finalizar_revision_v.py": {
+      "sha256_conservado": "fa72c533817b69bf4a606cad2515f4ddfa70898da0748225fee9b63167677dbb",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "index.php": {
+      "sha256_conservado": "cabbd14f3112835a134e06db03bc00b606c4b1ffb68601199cb0ae35f40be99a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "libro/md_to_pdf.py": {
+      "sha256_conservado": "fb09dc8c1ce56b9239197e19b5a05c22cf2819213ef541916c3c967805c92cce",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "libro/orquestador.py": {
+      "sha256_conservado": "e8121fd27a52e77ca4a3d81a42c3c47dc0ddcfbb792a3d4faff1dfc83552da1a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "odt.lua": {
+      "sha256_conservado": "81d38876dbd955522c18d31676dac1a3aa54e224ef92ff962728f98ffa1d9679",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "plantillas/plantillascrea-plantillas-vacias.bat": {
+      "sha256_conservado": "f5b56419b36eac6b3ea8576b91fca4feca63426cef5030c87fa19a1a4e152356",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "proyecto/TRABAJOS.bat": {
+      "sha256_conservado": "8260904b25b7f695d76363424afc398284e15987d7611c022efe25bdebeff42a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "proyecto/actualizacion_git.py": {
+      "sha256_conservado": "296da2b5916f3d86a58fcfd8440ddd966fc77d1885503a625c1d92093f0d233c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "proyecto/acuerdos_publicacion.py": {
+      "sha256_conservado": "37158a3852b9854aea3f7b6b91333b8e2b345adde8af46bb0304bbc53435fe84",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "proyecto/arreglar_todo.bat": {
+      "sha256_conservado": "eb574d0ad82888fd537c2a5923f84307156f5cef74ba4e9419553018cac41010",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "proyecto/cierre_publicacion.py": {
+      "sha256_conservado": "031e78d439b05bad3ca4a4276eca9670f1ed548953d6b6bed8148fe707dbee14",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "proyecto/forzar_github_correcto.bat": {
+      "sha256_conservado": "16a406c1228efbf85010e8fd64cae1d1714cdc6462eaee8929902e4c9fde5f10",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "proyecto/forzar_github_seguro.bat": {
+      "sha256_conservado": "16a406c1228efbf85010e8fd64cae1d1714cdc6462eaee8929902e4c9fde5f10",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "proyecto/gestor_git.py": {
+      "sha256_conservado": "a424c741d10c88da853521b5bb5ed65d68c24b226e754db9f2e3618c3ab07ea9",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "proyecto/git.bat": {
+      "sha256_conservado": "8e8c08231749ef4c17fca6317fba93c051ebc3dbd501bd0e8d7611cacf67b266",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "proyecto/seguridad_git.py": {
+      "sha256_conservado": "d01f057189fa751894dae187d74ce8c7c15879e14137ba3675082ed938e4ad56",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "prueba.py": {
+      "sha256_conservado": "6bafda93e0bb7486b1e3c97d63dfd7bda215f6349e74f83bc57880752240cc65",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "publica.py": {
+      "sha256_conservado": "11bcfbcd9ff58122afa24b6fcdfb1fcfdf151557710a6cc120f8129fda139395",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "publicar.ps1": {
+      "sha256_conservado": "3d7c7e8494d23a10c72019e9cad9f4bf766d422bd44295b8917c9514b6a30bf5",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "sincronizar_demostrables_es52.py": {
+      "sha256_conservado": "3fa117ca3b7b60c6571490b0a2f9f7d526ae3bbd4ba6cc395314cfd2fe248e9b",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "sincronizar_resultados_v.py": {
+      "sha256_conservado": "6d523c8c7f45ee6b3a9269023e499bb397a1739c023bebb8012b37f45e809f94",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h1.py": {
+      "sha256_conservado": "a1331c579628ea9ed0eb9eca4bf69f2ef8c8cb922caa68d323bc6abc8ade4d87",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h2.py": {
+      "sha256_conservado": "30a2772cf54625663b7861a729df19db722a2278ae2f2e65d2d030e9634c81fe",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h3.py": {
+      "sha256_conservado": "ccf9c18f54ccb33acfa05f287813c9e21bbf0ccf0ea139023b18d6635dda0f91",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h4.py": {
+      "sha256_conservado": "9ec222dbbb15dde19765b3b215cd6e2ae0faad65430a51beace2573094d10312",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h5.py": {
+      "sha256_conservado": "4ee7fff88350b1b4602811218523a9352180b768f68293ff44200458077417d2",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h6.py": {
+      "sha256_conservado": "010f7ebbde27783959ce045d51e2cf242cc48f378a77cefe706c93a521c6c84e",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h7.py": {
+      "sha256_conservado": "f7168652e225041f25d32fd7fe7d3296e3b5a50f28584b775005506eeeb19472",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/h8.py": {
+      "sha256_conservado": "e0374b70eee288bdaf69bf3e2bdfb52b3fcf93fbe0b1faf3ec3e48182f69bc76",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/la_geometria_del_proton.py": {
+      "sha256_conservado": "e4e4c7a04d6f215ea0afa1e4d582df6dc7e8aafe1e31fd877fa3549774ff5bd9",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/proton-1.py": {
+      "sha256_conservado": "f5dda7bee3ddb0c6832c45aa573c49700de4380fbda2a1e6db9aff9eb40a43fe",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/proton_masa_1.py": {
+      "sha256_conservado": "58a079a21531786b8321826dd6d7ad52a3280a1adcf6066d0d600dd566e8bff8",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/universo.py": {
+      "sha256_conservado": "085e82f8da6e9a022767a9abf3670acb0f30499668ddf3d082c5b09b72ba204c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/universo_1.py": {
+      "sha256_conservado": "085e82f8da6e9a022767a9abf3670acb0f30499668ddf3d082c5b09b72ba204c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/universo_2.py": {
+      "sha256_conservado": "c13e564da5ce789b7062a6c4a4685b6f7d299d585207cd2e8e63c12ea26d20a5",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "src/universo_3.py": {
+      "sha256_conservado": "16d053232f1e29d0a5048a8817803948ee5d333bc5ec460ad3f3779d33c61501",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_academico_referencia_publicada.py": {
+      "sha256_conservado": "f149f92067683f5e7bfa5804fd4ba6e64c3ac5beb11b08e4b6f9a262fa0fbfea",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_catalogo_subdocumentos.py": {
+      "sha256_conservado": "191ef7c075610666de99fad359651adcabe79d746d9bf342f1139ccee0246d6b",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_es52_idiomas.py": {
+      "sha256_conservado": "7f896df294d566404d193614b86f77c7a8fe1fbc656f4e8f37da4a60c9bbe04a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_imagenes_idioma.py": {
+      "sha256_conservado": "b5649f111b14c3f0af3e4d9618c04a2ff3f38e49506e8cb7c0693124c8c77237",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_regla_composicion_v.py": {
+      "sha256_conservado": "6f594aedee4f2b241d61b991bd02253e9b1d705b3387e2ad9f9b5522cfc6b29d",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_rutas_publicacion.py": {
+      "sha256_conservado": "9b21d91cd1b0a9083264a9a395474c323948f3f354043073530ad3eb753b5f1a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_sincronizacion_es52.py": {
+      "sha256_conservado": "a7e7160d57dbb4d2b5eab49217735a33c6e92e7f13310be486024902a77be2fe",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "tests/test_traducciones_rv6.py": {
+      "sha256_conservado": "139f2418b54397298506878e8024cf0d1ddc44fa5487ecffab108a45ed88a0b0",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tests/test_zenodo_reanudacion.py": {
+      "sha256_conservado": "af4c4ca7606af8c3ad03b6f31813dd8086530bb82231dcd5470c6aef192f7458",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "tests/test_zenodo_zip.py": {
+      "sha256_conservado": "5ebc748e0e1bc0d0ee0895dffae4a4a448279086d77a57e4464ca7046b7114ed",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "toc-position.lua": {
+      "sha256_conservado": "c4823f8911d05b82f141c8fe0d3e99a4b0d360898934e3ccba785be0043bc138",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/0-test-regenera.py": {
+      "sha256_conservado": "185538e0000c9615b6bfdb1c20c3ddeee953c8f1ada365bf53398324f3167ce2",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/1-init-dic.py": {
+      "sha256_conservado": "bbbb7290181fad667b90d4f27a86339a0ea44e6278f8cb39170b3cd113171102",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/README.py": {
+      "sha256_conservado": "d5167a6e03c68c1b2f860f27a993ba2c31e7eec63c3dbc1e48f8310fc84e5d88",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/__reune_md.py": {
+      "sha256_conservado": "781b7a1569be97983038ead675e215f27e3375773e6bc668d1252c62cf212267",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/_md_to_pdf.py": {
+      "sha256_conservado": "ab0b20165ea44c227160031364829ab5adc0964e46bd4712535b95a85d1dade4",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/books.css": {
+      "sha256_conservado": "01bf6aeb840eb85fcbeea13f2fba1f972187635638f63ac4c2f6211624553253",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/confinamiento_aritmetico.py": {
+      "sha256_conservado": "f57bb4fdfa5d60bb3f97e47ef27198cd37570afbda6b6f1736abe71849e4dc93",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/constaante_cosmologica.py": {
+      "sha256_conservado": "26526dabe66717e9fee7034fad8bf46792f8ce46eabf08a09c3a11053e5db2bf",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/csv.bat": {
+      "sha256_conservado": "c3ee147005d77c106b7f5ae6dd91033efedb9da5ac739eec4a8ee3522f40485b",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/descrive.py": {
+      "sha256_conservado": "e3da3193cfa7c79cf9b88f7bdc68a09e36ca59ddf14668aab34d9285881fe117",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/diccionario.py": {
+      "sha256_conservado": "e2d624c5b9b8813e5cca231099ac499d74f191521e5c589232d279823d951ff7",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/explorar.py": {
+      "sha256_conservado": "dc9893666a8bf36ed3451081bb5df0e8b33aa2b281427a1ae9e453b1fefc2a3b",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/figuras_es53.py": {
+      "sha256_conservado": "a57a693c286e49ec653bbb36dab51ca3b119a94ef70c49afbfd0418387dd59ff",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "tools/imagenes.py": {
+      "sha256_conservado": "3b5171edc0b5447a4c7d780f55f3814806bd3268cddf7ba94e81938bee3ee411",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/limpia-dic.bat": {
+      "sha256_conservado": "3170c06eeb377b17d62ba69daba9fcbf3a39e0abee37c8b75a3ef26f40377242",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/limpia_md_para_registro.py": {
+      "sha256_conservado": "5e3141c3de4012b9beaceb239f311f1a358227da8776f1813d278a5310f18aa4",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/make_image_es46.py": {
+      "sha256_conservado": "46730c046d7433c9f2d87bb5c7e3f2310bd78c5483b78785c8cf40429d456e92",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/md_to_docx_odt.py": {
+      "sha256_conservado": "312d4429032a9ebdc2c62453a72becf99be0f2223f0ddcb9737612aa620a7b06",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/md_to_pdf.bat": {
+      "sha256_conservado": "c9b6bafdaf33a136d040438d65ac301d04032d10e7d5a1a728074e635fdc20b6",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/md_to_pdf.py": {
+      "sha256_conservado": "cb7c579d1c88bc840a81e478eabdcb5d0866382395e2ff6d1d123814d2ce3d1a",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/normaliza_md.py": {
+      "sha256_conservado": "df2f695a4db82c92a81cafa50d28c827ffc69d164895e143746b896d8386ebb5",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/odt.lua": {
+      "sha256_conservado": "c49d31ccd51ea382132051cecc2eb2fa37370ffe5b1ccf5408eaf180e98ffffa",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/preparar_academico.py": {
+      "sha256_conservado": "3e77e7440235bb6a8c441dbcf978db7dbd95e7d9d23c9d7566d4fd924f2c094d",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/repara_md_escapes.py": {
+      "sha256_conservado": "f7266a34eb894514180d5f51ad087def0e0982d1745f285bd7e243b32c928394",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/resume.py": {
+      "sha256_conservado": "5bbbb73648f590ad8c4c44e13a2a9e87cb944ad8d12f2408bb6683941ebe60e5",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/reune_md.py": {
+      "sha256_conservado": "8146850a05d5d445c0e10c33bb8a6dede2cf9e106e0a328773f812113d92406c",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "tools/revision_h_enie_20261026.py": {
+      "sha256_conservado": "b8345d24a8977a4b44625d930970a34dba6e9a1399c6565e5648d83a353191e8",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": true
+    },
+    "tools/test.py": {
+      "sha256_conservado": "adbdd4f44bc7a811252c4d61121baa23a8a5c459d3b63da64bddaa3178666bbd",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "web-base/index.php": {
+      "sha256_conservado": "e93c4348d1a2b968612f7340d4908eece9f06e9375639dd4ca9e9a7af5668978",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    },
+    "zenodo_test.py": {
+      "sha256_conservado": "d92be21123a2efb67a387164a59d1df3480a881df2f15811ed8c09acd178a6d7",
+      "avisos_previos_conservados": true,
+      "licencia_HL3_mencionada_en_archivo": false
+    }
+  },
+  "limite": "El inventario conserva procedencia y bytes; no acredita revocación ni modifica licencias previas."
+}

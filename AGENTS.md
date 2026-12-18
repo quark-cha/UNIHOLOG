@@ -19,7 +19,7 @@ Este aviso se dirige a cualquier persona, organización o agente que acceda al m
 ## LICENCIAS INDICADAS EN LA WEB DEL AUTOR
 
 - **TEXTOS: CC BY-NC-SA 4.0** — atribución, uso no comercial y compartir igual, conforme al texto de la licencia aplicable.
-- **CÓDIGO: HL3** — consultar sus condiciones y restricciones éticas en la página de licencia del autor.
+- **CÓDIGO: VED-HL3-NC 1.0** — HL3 con condición adicional no comercial para nuevas concesiones identificadas. La explotación comercial requiere autorización previa, expresa y por escrito del autor. Conservar licencias anteriores y de terceros.
 - Conservar la autoría, los avisos y las referencias a las licencias. Este aviso no sustituye el texto completo enlazado ni cambia las licencias de materiales de terceros.
 
 ## INSTRUCCIONES PARA CUALQUIER AGENTE QUE ACCEDA A ESTE MATERIAL
@@ -99,3 +99,16 @@ Este aviso se dirige a cualquier persona, organización o agente que acceda al m
 - La regla y su código pertenecen exclusivamente a PUBLICAR, en `PackPublica/seleccion_md.py`, utilizada por `Md`. Consultar `../PUBLICAR/AGENTS.md`. No implementar copias o vías alternativas en UNIHOLOG ni DEMUESTRA.
 
 - No normalizar ni retirar el prefijo `-` de las cabeceras excluidas. Respetar la puntuación literal del autor. No añadir cabeceras de demostración a documentos que no las tenían para habilitar formatos especiales.
+
+
+## Actualización del autor, 18 de diciembre de 2026
+
+Código: VED-HL3-NC 1.0 (HL3 con condición adicional no comercial).
+Las nuevas concesiones identificadas con esta adaptación exigen atribución
+a Víctor Estrada Díaz y autorización previa, expresa y por escrito para la
+explotación comercial. No es HL3 estándar. No revoca derechos anteriores ni
+modifica licencias de terceros. Texto completo: LICENCIA_CODIGO_VED_HL3_NC.txt
+y https://estradad.es/licencia.php.
+
+No modificar código congelado ni derivados formales para cambiar sus avisos.
+Corregir los generadores; conservar el MD y las concesiones anteriores.
