@@ -1,0 +1,46 @@
+![](img/EN_1.png){width=100%}
+![](img/EN_2.png){width=100%}
+![](img/EN_3.png){width=100%}
+
+
+<div style="text-align: center; margin-top: 4cm;">
+
+# GEOMETRY DOES NOT DESCRIBE REALITY. IT IS REALITY.
+
+</div>
+
+This second volume of the derivation of the Einstein-VED framework is not speculation. It is a refutation with equations.
+
+Here it is demonstrated that the universal gravitational constant $G$ is not fundamental. It emerges from pure geometry, through the universal constant $\tilde{N} = R_{VED} \cdot R_{Sch}$, whose value is $4\ell_P^2$. No free parameters. No adjustments.
+
+The proton radius is geometrically derived: $R_p = (2/\pi) \cdot \lambda_p \to 0.841235640$ fm, with **99.95%** agreement with CODATA.
+
+The electron in the atom is not a probability cloud. It is an extended surface whose contour closes with $n = 137$ cycles. The number 137 is not magical. **It is geometry.**
+
+
+**A SURPRISINGLY SIMPLE FORMULA PREDICTS THE STABILITY OF ANY ISOTOPE.**
+
+From Beryllium-8 (half-life $6.7 \times 10^{-17}$ seconds) to Uranium-238 ($4.47 \times 10^9$ years), including halo nuclei, drip lines and magic numbers, the Einstein-VED model reproduces experimental data with **error below 0.1%**, including cases that current physics considers problematic or anomalous.
+
+It is not an approximation. **It is geometric determinism.**
+
+
+**COSMOLOGY: THE ORIGIN OF MATTER, WITHOUT DARK MATTER OR DARK ENERGY.**
+
+Gaia data show galaxies without dark matter halos. Stars are ejected from galactic centers in concentric pulses. The first stars (Pop III) observed by JWST have the masses predicted by the critical electron pressure: **150-300 solar masses.**
+
+The cosmological constant is $\Lambda = 0$. Dark energy does not exist. Redshift measures temporal depth, not accelerated expansion.
+
+
+**MATTER EMERGES FROM NATURAL NUMBERS.**
+
+The area eigenvalues of a black hole, $A_m \sim m$, transform into masses $M_m \sim \sqrt{m}$ in the quantum world. Natural numbers are the building blocks of reality. The stability condition (integer number of waves on the contour) acts as a filter that selects which particles populate our universe.
+
+
+Quantum mechanics does not describe reality. It describes our ignorance of the future. And that ignorance, far from being a defect, **is what makes us free.**
+
+*Einstein was right: God does not play dice. We are the dice.*
+
+<div style="page-break-after: always;"></div>
+
+![](img/EN_0.svg){width=100%}

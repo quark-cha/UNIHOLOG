@@ -1,0 +1,54 @@
+# ============================================================
+# GLOSSARY - UNIHOLOG-VOLUME2
+# Einstein-VED: Volume II - Cosmology and Large-Scale Structure
+# Format: term;definition
+# ============================================================
+
+22 internal modes;Internal structure of the nucleon with 22 degrees of freedom (15 spatial, 3 temporal, 4 mixed). Determines properties such as magnetic moment and half-life.
+Λ=0;Cosmological constant equal to zero. In Einstein-VED it emerges from geometry, and is not necessary to explain the universe.
+supermassive black holes;Massive astronomical objects at the centers of galaxies. In Einstein-VED they are the cosmic engines that generate matter through extreme rotation.
+north-south asymmetry;Systematic difference in stellar velocities between the galactic northern and southern hemispheres. Evidence of bipolar ejection from the center.
+area eigenvalues;Discrete values of a black hole's area (Bekenstein-Hawking). In Einstein-VED they are the seed of matter, with masses M_m ∼ √m.
+Be-8;Beryllium isotope with an extremely short half-life (∼10⁻¹⁷ s). Verification of the deterministic half-life prediction.
+Big Bang (refutation);Standard cosmological model. Einstein-VED refutes it: the universe began with supermassive black holes, not with a singularity.
+C-14;Radioactive carbon isotope used in archaeological dating. Predicted half-life: 5730 years.
+forced electron capture;Process p + e⁻ → n + νₐ that occurs under critical pressure in stellar cores. Origin of stellar neutrons.
+CODATA;Committee on Data for Science and Technology. Provides recommended values for fundamental physical constants.
+collective coherence;Value √∑(f_i·p_i)² = 2.1778. A number that appears in all nuclear properties within the Einstein-VED framework.
+fine-structure constant;α = 1/137. Emerges from electron confinement with n=137.
+redshift;Shift of light toward longer wavelengths. In Einstein-VED it is interpreted as temporal depth, not accelerated expansion.
+phase lag;Accumulated phase difference in the 22 internal modes of an unstable nucleus. Determines its half-life.
+Dark Age;Period after the decay of primordial neutrons and before the first stellar ignition. The universe contained only hydrogen.
+emergence of matter;Process by which area eigenvalues of black holes transform into confined waves (matter) with masses M_m ∼ √m.
+dark energy (refutation);Concept in standard cosmology. In Einstein-VED it does not exist; Λ=0 and redshift has a different interpretation.
+es_isotopos.py;Python program that implements the deterministic prediction of isotope stability and half-life.
+bipolar ejection;Jets of matter expelled from the galactic center in opposite directions. Generate the north-south asymmetry observed by Gaia.
+spontaneous fission;Type of radioactive decay for very heavy nuclei (Z > 80) with large phase lag.
+Gaia (mission);ESA mission that measures stellar positions and velocities. Its data refute dark matter and confirm ejection from the center.
+Gell-Mann-Nishijima formula;Relation between electric charge, isospin, strangeness, charm, etc. In Einstein-VED it is the sum of temporal orientations of waves in the three spatial planes.
+Gemini (observatory);Astronomical observatory. Its observations of ULAS J1342+0928 confirm the Stellar Engine prediction.
+genesis;Origin of the universe according to Einstein-VED: extremely rotating supermassive black holes generate neutrons, which decay into protons and electrons.
+primordial hydrogen;Hydrogen formed in the first minutes of the universe by neutron decay.
+stellar hysteresis;Feedback that maintains pressure in the stellar core above the ignition threshold.
+islands of stability;Regions of the nuclide table with long-lived superheavy isotopes. Predicted at Z=114, 120, 126.
+topological isomorphism;Equivalence by continuous deformation. In 4D, every closed contour is equivalent to a circle S¹.
+JWST;James Webb Space Telescope. Its observations confirm Pop III star masses of 150-300 M☉.
+drip lines;Nuclear stability limits beyond which it is no longer possible to add more protons or neutrons.
+dark matter (refutation);Concept in standard cosmology. In Einstein-VED it does not exist; galactic rotation curves are explained by gravitational delay.
+internal modes (22);See "22 internal modes".
+Stellar Engine;Stellar ignition mechanism via electronic contour collapse under critical pressure P_crit = 1.85×10¹⁸ Pa.
+magic numbers;Numbers of protons or neutrons that confer nuclear stability (2, 8, 20, 28, 50, 82, 126). In Einstein-VED they correspond to n_total = 4 exactly.
+natural numbers;The positive integers (1, 2, 3...). In Einstein-VED they are the fundamental building blocks of matter (M_m ∼ √m).
+Cooper pairs;Pairs of electrons in superconductivity. In Einstein-VED, maximum stability for a contour with k=2 and n=137.
+PISN (pair-instability supernova);Stellar explosion of Pop III stars of 150-300 M☉. Signature: [Mg/Fe] ≲ -1.
+Population III (Pop III);First stars, formed exclusively from hydrogen. Masses 150-300 M☉ according to Einstein-VED.
+critical ignition pressure;P_crit = 1.85×10¹⁸ Pa. Threshold for forced electron capture in stellar cores.
+radioactivity;Phenomenon of nuclear decay. In Einstein-VED it is a consequence of accumulated phase lag in the 22 modes, and is not probabilistic.
+gravitational delay;Propagation of gravity at speed c. On galactic scales (∼10⁵ years) it causes dynamics that were misinterpreted as dark matter.
+S¹ (topological circle);Canonical representation of every closed contour in 4D via topological isomorphism.
+Sandage-Loeb test;Measures the temporal drift of redshift (dz/dt₀). Will decide between ΛCDM and Λ=0.
+U-238;Uranium isotope with a half-life of 4.47×10⁹ years. Verification of the deterministic prediction.
+U(H) (holographic geometry);Fundamental two-dimensional geometry H(2). Contains the S¹ structure that defines confined waves.
+U(Sch) (Schwarzschild geometry);Black hole geometry with area eigenvalues A_m ∼ m.
+dual universe;Structure of the universe with two temporal faces: t > t₀ (matter) and t < t₀ (antimatter). Connected at t₀.
+deterministic half-life;Geometric existence time of an unstable nucleus. It is not a statistical average, but τ = 4/(ν₀·Δ).

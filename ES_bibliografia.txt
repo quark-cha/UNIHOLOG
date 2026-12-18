@@ -1,0 +1,89 @@
+# ============================================================
+# BIBLIOGRAFÍA - Teoría Einstein-VED
+# ============================================================
+# Formato: Una referencia por línea
+# Las líneas que empiezan con # son comentarios
+
+# === REFERENCIAS FUNDAMENTALES (Autor principal) ===
+
+Estrada Díaz, V. (2025). Teoría Einstein-VED: Geometría Determinista del Universo. Zenodo. 10.5281/zenodo.17172925
+
+Estrada Díaz, V. (2025). EN_01: Deterministic Derivation of the Proton Radius. Zenodo.
+
+Estrada Díaz, V. (2025). EN_04: The Neutron: Origin, Structure and Decay. Zenodo.
+
+Estrada Díaz, V. (2025). EN_08: Planck Constant as a Geometric Relation of Radii. Zenodo.
+
+Estrada Díaz, V. (2025). EN_11: Fundamental Geometry of the Universe: G, ħ and the Dual Universe. Zenodo.
+
+Estrada Díaz, V. (2025). EN_12: The Neutron in Stars: Stellar Engine and Population III Stars. Zenodo.
+
+Estrada Díaz, V. (2025). EN_13: Proton Magnetic Moment from First Principles. Zenodo.
+
+Estrada Díaz, V. (2025). EN_14: The 22 Internal Modes of the Nucleon. Zenodo.
+
+Estrada Díaz, V. (2025). EN_15: Observational Verification of Einstein-VED. Zenodo.
+
+Estrada Díaz, V. (2025). EN_16: The Geometry of Quarks and Hadrons. Zenodo.
+
+Estrada Díaz, V. (2025). ES_0: Einstein-VED - El Marco Determinista que Completa el Programa de Einstein. Zenodo.
+
+Estrada Díaz, V. (2025). ES_1: Crítica Axiomática al Principio de Incertidumbre de Heisenberg. Zenodo.
+
+Estrada Díaz, V. (2025). ES_2: Einstein-VED: Determinismo, Indeterminación y Libre Albedrío. Zenodo.
+
+Estrada Díaz, V. (2025). ES_3: Geometría 3S+T y determinismo en Einstein-VED. Zenodo.
+
+Estrada Díaz, V. (2000). Las dimensiones del espacio. Zenodo. 10.5281/zenodo.16342597
+
+# === REFERENCIAS HISTÓRICAS ===
+
+Einstein, A. (1905). Zur Elektrodynamik bewegter Körper. Annalen der Physik, 322(10), 891-921.
+
+Einstein, A. (1916). Die Grundlage der allgemeinen Relativitätstheorie. Annalen der Physik, 354(7), 769-822.
+
+Einstein, A., Podolsky, B., & Rosen, N. (1935). Can quantum-mechanical description of physical reality be considered complete? Physical Review, 47(10), 777.
+
+Planck, M. (1900). Zur Theorie des Gesetzes der Energieverteilung im Normalspektrum. Verhandlungen der Deutschen Physikalischen Gesellschaft, 2, 237.
+
+Planck, M. (1901). Über das Gesetz der Energieverteilung im Normalspektrum. Annalen der Physik, 309(3), 553-563.
+
+Heisenberg, W. (1927). Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik. Zeitschrift für Physik, 43(3-4), 172-198.
+
+Schrödinger, E. (1926). Quantisierung als Eigenwertproblem. Annalen der Physik, 384(4), 361-376.
+
+Dirac, P. A. M. (1928). The quantum theory of the electron. Proceedings of the Royal Society A, 117(778), 610-624.
+
+Bell, J. S. (1964). On the Einstein Podolsky Rosen paradox. Physics Physique Физика, 1(3), 195–200.
+
+# === REFERENCIAS MODERNAS ===
+
+Gaia Collaboration (2022). Gaia Data Release 3: Summary of the contents and survey properties. Astronomy & Astrophysics, 674, A1.
+
+LIGO Scientific Collaboration (2016). Observation of Gravitational Waves from a Binary Black Hole Merger. Physical Review Letters, 116(6), 061102.
+
+CODATA (2019). Recommended Values of the Fundamental Physical Constants. National Institute of Standards and Technology.
+
+# === REFERENCIAS TEÓRICAS (Holografía y Fundamentos) ===
+
+'t Hooft, G. (1993). Dimensional reduction in quantum gravity. arXiv: gr-qc/9310026.
+
+Susskind, L. (1995). The World as a Hologram. Journal of Mathematical Physics, 36(11), 6377-6396.
+
+Weyl, H. (1911). Über die asymptotische Verteilung der Eigenwerte. Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, 1911, 110-117.
+
+Maldacena, J. (1999). The Large N Limit of Superconformal Field Theories and Supergravity. International Journal of Theoretical Physics, 38(4), 1113-1133.
+
+# === REFERENCIAS SOBRE NÚMEROS PRIMOS ===
+
+Riemann, B. (1859). Über die Anzahl der Primzahlen unter einer gegebenen Größe. Monatsberichte der Berliner Akademie.
+
+Hardy, G. H., & Wright, E. M. (1938). An Introduction to the Theory of Numbers. Oxford University Press.
+
+# === REFERENCIAS TÉCNICAS (Conversión de documentos) ===
+
+Pandoc. (2025). Pandoc: a universal document converter. https://pandoc.org
+
+MathJax Consortium. (2025). MathJax: Beautiful math in all browsers. https://mathjax.org
+
+Playwright. (2025). Playwright: Fast and reliable end-to-end testing. https://playwright.dev

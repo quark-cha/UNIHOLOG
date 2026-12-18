@@ -1,0 +1,28 @@
+c|Velocidad de la luz en el vacío. En unidades naturales, c=1, unificando espacio y tiempo.
+constante de Planck|Constante h descubierta por Max Planck en 1900. Relaciona energía y frecuencia (E=hν). En la teoría VED, forma parte de la constante geométrica universal Ñ.
+constante gravitacional|Constante G que aparece en la ley de gravitación universal. En VED, emerge del caso n=2 como G = (c³/4ħ)Ñ.
+dependencia espacio-tiempo|Principio fundamental: la velocidad v=ds/dt expresa el grado de dependencia entre espacio y tiempo. Para v≠0 no son independientes.
+determinismo|Principio de que todo evento está completamente determinado por su pasado causal. En VED, el universo visto desde fuera es perfectamente determinista.
+entrelazamiento|Fenómeno cuántico donde partículas comparten correlaciones. En VED, es consecuencia de compartir el mismo origen espacio-temporal (t₀, s₀) en un frente de onda.
+espacio-tiempo propio|Marco de referencia de una partícula donde su tiempo propio no fluye (dt'→0) y permanece anclada a su instante de creación t₀.
+función f|Función que describe el estado de un punto (x,y,z,t₀). Está definida para el pasado (t<t₀) e indefinida para el futuro desde la perspectiva interna.
+G|Constante gravitacional universal. En VED, es una manifestación en GH(1) del caso fundamental n=2 de la superficie holográfica.
+GH(1)|Proyección en 4D (3 espaciales + 1 temporal) de la superficie holográfica GH(2). Es el espacio-tiempo que habitamos.
+GH(2)|Superficie holográfica proyectante de 2 dimensiones. Es la fuente fundamental de la realidad, sin tiempo, gobernada por la constante universal Ñ.
+h|Constante de Planck. Descubierta por Max Planck en 1900, anterior a la mecánica cuántica. En VED, forma parte de la constante geométrica universal Ñ.
+holografía|Principio por el cual toda la información del espacio-tiempo 4D está contenida en una superficie 2D. En VED, GH(2) proyecta GH(1) de forma isomorfa.
+indeterminación|Percepción de incertidumbre desde dentro del tiempo. En VED, es epistémica (ignorancia del futuro) no ontológica. El principio de Heisenberg es una consecuencia del formalismo, no una ley fundamental.
+isomorfismo holográfico|Relación estructural entre GH(2) y GH(1) que conserva autovalores y la constante universal Ñ. No es una transformación de coordenadas sino una proyección.
+libre albedrío|Capacidad de elegir desde t₀ porque el futuro es inaccesible. Si el futuro fuera conocido, estaría predeterminado y no habría libertad.
+modo de confinamiento|Número entero n que indica cuántas longitudes de onda completas caben en el perímetro de confinamiento (L=nλ). Es geométrico, no cuántico.
+ñ|Constante geométrica universal Ñ = 4ħG/c³ = 4 × (área de Planck). Conecta la gravedad y la cuántica. Es la constante fundamental de la naturaleza.
+onda confinada|Vibración del espacio-tiempo que se pliega sobre sí misma formando un circuito cerrado. Constituye la materia (masa). Satisface L=nλ.
+onda libre|Vibración del espacio-tiempo que viaja sin confinar. Constituye la energía radiante (fotones). Corresponde al caso n→∞.
+principio de incertidumbre|Teorema de Heisenberg. En VED, no es una ley fundamental sino una consecuencia del formalismo que presupone espacio y tiempo separables.
+probabilidad|En VED, no es una propiedad física de la naturaleza. Es una medida de ignorancia epistémica del observador situado en t₀.
+proyección|Operación por la cual GH(2) genera GH(1). No es una transformación de coordenadas sino un isomorfismo estructural que conserva invariantes.
+protón|Partícula estable con confinamiento volumétrico 3D. Su número de modo es n=4. Su radio se calcula exactamente como R_p = 4λ_p/(2π) ≈ 0.841 fm.
+R_s|Radio de Schwarzschild. Límite gravitacional de un objeto de masa m: R_s = 2Gm/c².
+R_VED|Radio de confinamiento de una onda estable. Satisface R_VED = nħ/(mc). Para el protón n=4, para el electrón n≈137.
+tiempo propio|Tiempo medido en el marco de referencia de la partícula. Para partículas a velocidad c, dt'→0 y permanecen ancladas a t₀.
+velocidad|Medida de la dependencia entre espacio y tiempo: v=ds/dt. Para v=0 son independientes; para v=c son indistinguibles.

@@ -1,0 +1,29 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Capas estelares -->
+  <circle cx="300" cy="300" r="50" fill="#ffcc00" stroke="#000" stroke-width="2"/>
+  <text x="300" y="300" text-anchor="middle" dy=".3em" font-size="12">Núcleo<br>d<sub>crit</sub></text>
+  
+  <circle cx="300" cy="300" r="150" fill="none" stroke="#ff6600" stroke-width="2"/>
+  <text x="300" y="160" text-anchor="middle" font-size="12">Capas internas</text>
+  
+  <circle cx="300" cy="300" r="280" fill="none" stroke="#ff0000" stroke-width="2"/>
+  <text x="300" y="40" text-anchor="middle" font-size="12">Capas superiores</text>
+  
+  <!-- Flechas de flujo -->
+  <line x1="300" y1="50" x2="300" y2="270" stroke="#000" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="310" y="160" font-size="12">Presión P_rad</text>
+  
+  <line x1="300" y1="300" x2="300" y2="400" stroke="#000" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="310" y="350" font-size="12">Colapso → Neutrones</text>
+  
+  <!-- Definición de marcador de flecha -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#000"/>
+    </marker>
+  </defs>
+  
+  <!-- Flechas retroalimentación -->
+  <line x1="300" y1="450" x2="300" y2="320" stroke="#0000ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="310" y="400" font-size="12" fill="#0000ff">Retroalimentación histérica</text>
+</svg>

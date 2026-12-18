@@ -1,0 +1,49 @@
+REFERENCIAS ZENODO DEL MARCO EINSTEIN-VED
+
+Este documento acredita la existencia previa y la autoría de los contenidos registrados.
+
+DOI principal de la obra:
+10.5281/zenodo.17172925
+
+Enlace a todos los documentos (ES_0 a ES_35, EN_0 a EN_35):
+https://zenodo.org/search?q=creators.orcid:0000-0001-9942-1021
+
+Documentos individuales (lista completa):
+- ES_0: Einstein-VED - El Marco Determinista que Completa el Programa de Einstein
+- ES_1: Crítica Axiomática al Principio de Incertidumbre de Heisenberg
+- ES_2: Einstein-VED: Determinismo, Indeterminación y Libre Albedrío
+- ES_3: Geometría 3S+T y determinismo en Einstein-VED
+- ES_4: Deducción determinista del protón
+- ES_5: Marco Teórico del Electrón y Pares de Cooper
+- ES_6: El neutrón: origen, estructura y desintegración
+- ES_7: La gravedad como relación geométrica de radios
+- ES_8: Constante de Planck como relación geométrica
+- ES_9: Crítica rigurosa a la Mecánica Cuántica
+- ES_11: Geometría fundamental del universo
+- ES_12: Teoría del Motor Estelar
+- ES_13: Momento Magnético del Protón
+- ES_14: Los 22 Modos Internos del Nucleón
+- ES_15: Verificación Observacional del Motor Estelar
+- ES_16: La geometría de los quarks
+- ES_17: Deducción de las Leyes de Newton
+- ES_18: GENESIS: Cosmología Geométrica del Neutrón
+- ES_19: MARCO EINSTEIN-VED
+- ES_20: Base teórica de Einstein VED
+- ES_22: Geometría determinista de nucleones y predicción de estabilidad de isótopos
+- ES_24: Predicción de isótopos según Einstein-VED
+- ES_25: Marco Riguroso de Ondas Confinadas y Estructura Atómica
+- ES_26: Estabilidad de Isótopos y Moléculas según Einstein-VED
+- ES_27: Einstein-VED — Teoría unificada de la estabilidad nuclear
+- ES_28: Resultados de estabilidad nuclear (tests 1–24)
+- ES_30: Fundamentos topológicos del marco Einstein-VED
+- ES_31: Sobre el signo del redshift cosmológico
+- ES_32: Objeciones al Marco Einstein-VED
+- ES_33: El Origen de los Agujeros Negros Supermasivos Primordiales
+- ES_34: Temas Abiertos y Nuevas Vías de Investigación
+- ES_35: La emergencia de la materia desde los autovalores de área
+
+EN_0 a EN_35: Versión en inglés de los mismos documentos.
+
+Fecha de depósito: 22 de septiembre de 2025
+
+Este archivo se presenta como documentación adicional para acreditar la preexistencia de la obra registrada.

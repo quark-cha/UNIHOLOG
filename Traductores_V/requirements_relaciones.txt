@@ -1,0 +1,2 @@
+# Optional algebra checks; not a quantum execution or sampling engine.
+sympy==1.14.0

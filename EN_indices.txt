@@ -1,0 +1,73 @@
+confinement modes
+n
+number of modes
+confined wave
+free wave
+proton
+neutron
+electron
+Planck constant
+h
+gravitational constant
+G
+universal geometric constant
+Ñ
+GH(1)
+GH(2)
+holography
+projection
+holographic isomorphism
+proper spacetime
+proper time
+speed c
+spacetime dependence
+uncertainty principle
+Heisenberg
+indeterminacy
+determinism
+free will
+probability
+entanglement
+function f
+R_VED
+R_s
+Schwarzschild radius
+confinement radius
+gravity
+frequency
+frequency conservation
+beta decay
+neutrino
+fine structure constant
+137
+quarks
+colors
+volumetric confinement
+surface confinement
+atomic nucleus
+isotopes
+islands of stability
+radioactivity
+crystals
+molecules
+hydrogen atom
+Bohr radius
+proton magnetic moment
+22 internal modes
+Pop III star
+stellar engine
+dark matter
+Gaia
+gravitational delay
+big bang
+nucleosynthesis
+black hole
+holographic surface
+complex space
+dual universe
+Lorentz transformations
+Minkowski metric
+natural units
+c=1
+Max Planck
+Albert Einstein

@@ -1,0 +1,99 @@
+/* book.css - Estilo estándar para libro técnico */
+/* Funciona para PDF (Playwright) y DOCX (pandoc --reference-doc) */
+
+@page {
+    size: 6in 9in;
+    margin: 18mm 15mm;
+}
+
+body {
+    font-family: "DejaVu Serif", "Noto Serif", "Times New Roman", serif;
+    font-size: 10.5pt;
+    line-height: 1.4;
+    color: black;
+    background: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tipografía jerárquica */
+h1 { font-size: 18pt; margin: 12mm 0 6mm 0; page-break-after: avoid; }
+h2 { font-size: 14pt; margin: 8mm 0 4mm 0; page-break-after: avoid; }
+h3 { font-size: 12pt; margin: 6mm 0 3mm 0; page-break-after: avoid; }
+h4, h5, h6 { font-size: 11pt; margin: 4mm 0 2mm 0; }
+
+p {
+    text-align: justify;
+    orphans: 2;
+    widows: 2;
+    margin: 0 0 0.5em 0;
+}
+
+/* Tablas - CRUCIAL para que no se salgan */
+table {
+    width: 100%;
+    max-width: 100%;
+    border-collapse: collapse;
+    margin: 1em 0;
+    font-size: 9pt;
+    overflow-x: auto;
+    display: block;
+}
+th, td {
+    border: 1px solid #aaa;
+    padding: 4px 6px;
+    text-align: left;
+    vertical-align: top;
+}
+th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+/* Fórmulas */
+mjx-container {
+    overflow-x: auto;
+    margin: 0.5em 0;
+}
+.MathJax, .MathJax_SVG {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1em auto;
+}
+
+/* Código */
+pre, code {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 8.5pt;
+}
+pre {
+    background: #f6f8fa;
+    padding: 8px;
+    border-radius: 4px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
+
+/* Listas */
+ul, ol {
+    margin: 0.5em 0;
+    padding-left: 1.5em;
+}
+li {
+    margin: 0.2em 0;
+}
+
+/* Saltos de página */
+h1, h2, h3, h4 {
+    page-break-after: avoid;
+}
+table, figure {
+    page-break-inside: avoid;
+}

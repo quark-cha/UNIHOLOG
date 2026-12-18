@@ -1,0 +1,54 @@
+# ============================================================
+# GLOSARIO - UNIHOLOG-TOMO2
+# Einstein-VED: Tomo II - Cosmología y Estructura a Gran Escala
+# Formato: término;definición
+# ============================================================
+
+22 modos internos;Estructura interna del nucleón con 22 grados de libertad (15 espaciales, 3 temporales, 4 mixtos). Determina propiedades como momento magnético y vida media.
+Λ=0;Constante cosmológica igual a cero. En Einstein-VED emerge de la geometría, no es necesaria para explicar el universo.
+agujeros negros supermasivos;Objetos astronómicos masivos en el centro de las galaxias. En Einstein-VED son los motores cósmicos que generan materia mediante rotación extrema.
+asimetría norte-sur;Diferencia sistemática en velocidades estelares entre hemisferios norte y sur galácticos. Evidencia de eyección bipolar desde el centro.
+autovalores de área;Valores discretos del área de un agujero negro (Bekenstein-Hawking). En Einstein-VED son la semilla de la materia, con masas M_m ∼ √m.
+Be-8;Isótopo de berilio con vida media extremadamente corta (∼10⁻¹⁷ s). Verificación de la predicción determinista de vida media.
+Big Bang (refutación);Modelo cosmológico estándar. Einstein-VED lo refuta: el universo comenzó con agujeros negros supermasivos, no con una singularidad.
+C-14;Isótopo de carbono radiactivo usado en datación arqueológica. Vida media predicha: 5730 años.
+captura electrónica forzada;Proceso p + e⁻ → n + νₐ que ocurre bajo presión crítica en núcleos estelares. Origen de los neutrones estelares.
+CODATA;Comité de Datos para Ciencia y Tecnología. Provee valores recomendados de constantes físicas fundamentales.
+coherencia colectiva;Valor √∑(f_i·p_i)² = 2.1778. Número que aparece en todas las propiedades nucleares del marco Einstein-VED.
+constante de estructura fina;α = 1/137. Emerge del confinamiento del electrón con n=137.
+corrimiento al rojo (redshift);Desplazamiento de la luz hacia longitudes de onda mayores. En Einstein-VED se interpreta como profundidad temporal, no expansión acelerada.
+desfase;Diferencia de fase acumulada en los 22 modos internos de un núcleo inestable. Determina su vida media.
+Edad Oscura;Período después de la desintegración de neutrones primordiales y antes de la primera ignición estelar. El universo contenía solo hidrógeno.
+emergencia de la materia;Proceso por el cual autovalores de área de agujeros negros se transforman en ondas confinadas (materia) con masas M_m ∼ √m.
+energía oscura (refutación);Concepto de cosmología estándar. En Einstein-VED no existe; Λ=0 y el corrimiento al rojo tiene otra interpretación.
+es_isotopos.py;Programa Python que implementa la predicción determinista de estabilidad y vida media de isótopos.
+eyección bipolar;Chorros de materia expulsados desde el centro galáctico en direcciones opuestas. Generan la asimetría norte-sur observada por Gaia.
+fisión espontánea;Tipo de desintegración radiactiva para núcleos muy pesados (Z > 80) con gran desfase.
+Gaia (misión);Misión de la ESA que mide posiciones y velocidades estelares. Sus datos refutan la materia oscura y confirman eyección desde el centro.
+Gell-Mann-Nishijima, fórmula de;Relación entre carga eléctrica e isospín, extrañeza, encanto, etc. En Einstein-VED es la suma de orientaciones temporales de ondas en los tres planos espaciales.
+Gemini (observatorio);Observatorio astronómico. Sus observaciones de ULAS J1342+0928 confirman la predicción del Motor Estelar.
+génesis;Origen del universo según Einstein-VED: agujeros negros supermasivos en rotación extrema generan neutrones, que se desintegran en protones y electrones.
+hidrógeno primordial;Hidrógeno formado en los primeros minutos del universo por desintegración de neutrones.
+histéresis estelar;Retroalimentación que mantiene la presión en el núcleo estelar por encima del umbral de ignición.
+islas de estabilidad;Regiones de la tabla de nucleidos con isótopos superpesados de vida larga. Predichas en Z=114,120,126.
+isomorfismo topológico;Equivalencia por deformación continua. En 4D, todo contorno cerrado es equivalente a un círculo S¹.
+JWST;Telescopio Espacial James Webb. Sus observaciones confirman masas de estrellas Pop III de 150-300 M☉.
+líneas de goteo;Límites de estabilidad nuclear donde ya no es posible añadir más protones o neutrones.
+materia oscura (refutación);Concepto de cosmología estándar. En Einstein-VED no existe; las curvas de rotación galáctica se explican por retardo gravitatorio.
+modos internos (22);Ver "22 modos internos".
+Motor Estelar;Mecanismo de ignición estelar por colapso de contorno electrónico bajo presión crítica P_crit = 1.85×10¹⁸ Pa.
+números mágicos;Números de protones o neutrones que confieren estabilidad nuclear (2,8,20,28,50,82,126). En Einstein-VED corresponden a n_total = 4 exacto.
+números naturales;Los enteros positivos (1,2,3...). En Einstein-VED son los ladrillos fundamentales de la materia (M_m ∼ √m).
+pares de Cooper;Pares de electrones en superconductividad. En Einstein-VED, estabilidad máxima para contorno con k=2 y n=137.
+PISN (supernova de inestabilidad de pares);Explosión estelar de estrellas Pop III de 150-300 M☉. Firma: [Mg/Fe] ≲ -1.
+Población III (Pop III);Primeras estrellas, formadas exclusivamente de hidrógeno. Masas 150-300 M☉ según Einstein-VED.
+presión crítica de ignición;P_crit = 1.85×10¹⁸ Pa. Umbral para la captura electrónica forzada en núcleos estelares.
+radiactividad;Fenómeno de desintegración nuclear. En Einstein-VED es consecuencia de desfase acumulado en los 22 modos, no es probabilístico.
+retardo gravitatorio;Propagación de la gravedad a velocidad c. En escalas galácticas (∼10⁵ años) causa dinámicas que se malinterpretaron como materia oscura.
+S¹ (círculo topológico);Representación canónica de todo contorno cerrado en 4D mediante isomorfismo topológico.
+Sandage-Loeb, test de;Mide la deriva temporal del corrimiento al rojo (dz/dt₀). Decidirá entre ΛCDM y Λ=0.
+U-238;Isótopo de uranio con vida media 4.47×10⁹ años. Verificación de la predicción determinista.
+U(H) (geometría holográfica);Geometría bidimensional fundamental H(2). Contiene la estructura S¹ que define ondas confinadas.
+U(Sch) (geometría de Schwarzschild);Geometría de agujeros negros con autovalores de área A_m ∼ m.
+universo dual;Estructura del universo con dos caras temporales: t > t₀ (materia) y t < t₀ (antimateria). Conectadas en t₀.
+vida media determinista;Tiempo de existencia geométrica de un núcleo inestable. No es un promedio estadístico, sino τ = 4/(ν₀·Δ).

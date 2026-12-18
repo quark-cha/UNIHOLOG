@@ -1,0 +1,231 @@
+# FR_0: EINSTEIN-VED - Le Cadre Déterministe qui Achève le Programme d'Einstein
+
+## Résumé
+Ce document fondateur présente le cadre Einstein-VED comme l'aboutissement du programme d'Einstein. Il établit que la vitesse ($v=ds/dt$) exprime la dépendance fondamentale entre l'espace et le temps. Il propose une métrique complexe fondamentale (++++ dans $\mathbb{C}^4$) projetée sur Minkowski (-+++), donnant naissance à un univers dual réel-imaginaire. Il introduit la source holographique H(2) et démontre que la masse est une onde confinée satisfaisant une fermeture exacte ($2\pi R = n\lambda$), tandis que l'énergie est une onde libre. Les nombres premiers ($n=2$ pour la gravité, $n=137$ pour l'électron) émergent comme des configurations géométriques irréductibles. Le programme d'Einstein est achevé en démontrant que le déterminisme est ontologique et la probabilité épistémique.
+
+---
+
+# FR_1: Critique Axiomatique du Principe d'Incertitude de Heisenberg
+
+## Résumé
+Le postulat est établi selon lequel la vitesse exprime la dépendance structurelle entre l'espace et le temps ($v=ds/dt$). Pour $v \neq 0$, l'espace et le temps ne sont ni orthogonaux ni indépendants, de sorte que la position et l'impulsion ne peuvent pas non plus être des observables indépendantes. Cette non-séparabilité est structurelle, non épistémique. Le principe d'incertitude d'Heisenberg, en présupposant l'indépendance de la position et de l'impulsion, conduit à une contradiction axiomatique. Il en conclut que l'incertitude n'est pas une propriété fondamentale de la nature, mais une conséquence d'un formalisme qui suppose un espace-temps séparable ; la probabilité n'est qu'un outil pour gérer l'ignorance.
+
+---
+
+# FR_2: Déterminisme, Indétermination et Libre Arbitre
+
+## Résumé
+Il distingue entre le contenant (espace-temps 3S+T) et le contenu (états physiques). Il définit la fonction $f$ décrivant l'état d'un point de l'espace-temps : elle est entièrement déterminée par son passé causal pour $t<t_0$, mais pour $t\ge t_0$, le futur n'est pas encore défini depuis la perspective interne. Il démontre que l'univers est ontologiquement déterministe (le bloc 3S+T existe dans sa totalité), mais l'indétermination et le libre arbitre sont réels et épistémiques : nous sommes libres parce que nous ignorons l'avenir, et cette ignorance protège notre capacité de choix sans violer le déterminisme du bloc. Le libre arbitre est un cadeau de l'ignorance.
+
+---
+
+# FR_3: Géométrie 3S+T et déterminisme dans Einstein-VED
+
+## Résumé
+Il développe la géométrie de l'espace-temps 3S+T à partir de la métrique de Minkowski ($ds^2 = -dt^2 + dx^2 + dy^2 + dz^2$) avec $c=1$. La vitesse $v=ds/dt$ mesure la dépendance entre l'espace et le temps. Il en déduit que l'espace émerge de la différence quadratique des temps relatifs ($ds^2 = dt^2 - (dt')^2$). Pour les particules à $v=c$, le temps propre se fige ($dt' \to 0$, $ds' \to 0$), ce qui explique l'intrication quantique comme une géométrie partagée : des particules antipodales sur un front d'onde partagent la même origine spatio-temporelle $(t_0, s_0)$. Il n'y a pas d'action à distance ni d'effondrement ; la fonction $f$ garantit le déterminisme causal.
+
+---
+
+# FR_4: Déduction déterministe du proton et formule R_VED
+
+## Résumé
+Il déduit la masse et le rayon du proton à partir de la condition de confinement des ondes en 3S+T. Toute particule massique possède une fréquence et une longueur d'onde de Compton ($\lambda_C = h/(mc)$). Pour qu'une onde soit confinée de manière stable, le périmètre doit contenir un nombre exact d'ondes complètes : $L = n\lambda_C$. Pour le proton, la stabilité en 4 dimensions nécessite $n_{\min}=4$. Ainsi, le périmètre est $L_p = 4\lambda_p$ et le rayon est $R_p = 2\lambda_p/\pi = 2h/(\pi m_p c)$. Il calcule numériquement $R_p = 0.841235640$ fm, avec une concordance de 99.95% avec CODATA 2019. Il généralise la formule $R_{\text{VED}} = nh/(Mc)$ pour toute masse confinée.
+
+---
+
+# FR_5: Cadre Théorique de l'Électron et des Paires de Cooper
+
+## Résumé
+Il décrit l'électron non pas comme une particule ponctuelle, mais comme une surface étendue qui définit sa propre orbitale. Sa fermeture géométrique minimale est $n=137$, associée à la première orbitale atomique et à la constante de structure fine ($\alpha = 1/137$). Si le confinement est rompu, l'onde est libérée sous forme d'énergie. Les paires de Cooper s'expliquent par la liaison géométrique exacte de deux électrons-surface à un trou de réseau, avec un contour $L_{\text{Cooper}} = k \cdot n_{\text{orbital}} \cdot \lambda_e$. La stabilité maximale est obtenue pour $k=2$ (minimum pour une paire) et des orbitales premières (contours irréductibles). Les orbitales supérieures produisent des paires plus énergétiques et moins stables.
+
+---
+
+# FR_6: Le Neutron : Origine, Structure Interne et Désintégration
+
+## Résumé
+Il décrit le neutron comme une onde confinée avec un confinement quasi-exact $n = 4 + \delta$, où $\delta \approx 1.3\times10^{-12}$ est le déphasage provoquant son instabilité. Il possède une structure interne de 22 modes (15 spatiaux, 3 temporels et 4 mixtes), déterminée géométriquement par la projection du contour 4D sur 3D. La durée de vie du neutron libre est calculée comme le temps nécessaire pour que le déphasage accumulé atteigne une valeur critique : $\tau_n = 4/(\nu_0 \cdot \delta) \approx 877$ s, en accord avec la valeur expérimentale de 879.4 s. Le neutron n'est stable que lorsqu'il est lié dans un noyau où la fermeture partielle $n \approx 4$ est restaurée par la distribution des protons.
+
+---
+
+# FR_7: La Gravité comme Relation Géométrique de Rayons
+
+## Résumé
+Il démontre que la constante gravitationnelle universelle $G$ n'est pas fondamentale et ne nécessite pas de particules médiatrices. Elle émerge exclusivement de la géométrie de la masse confinée. Il définit deux rayons pour une même masse : le rayon de confinement VED ($R_{\text{VED}} = nh/(Mc)$) et le rayon de Schwarzschild ($R_{\text{Sch}} = 2GM/c^2$). La masse est la même vue sous les deux géométries. En égalant les masses et en résolvant, on obtient $G(n) = ñc^3/(2nh),\quad ñ=R_{\text{VED}}R_{\text{Sch}}$. Pour $n=2$ (confinement stable irréductible minimum), on obtient la $G$ universelle. Pour les ondes libres ($n \to \infty$), $G(n) \to 0$, ce qui explique pourquoi l'énergie libre ne génère pas de gravité. La gravité est une propriété émergente de l'environnement holographique.
+
+---
+
+# FR_8: La Constante de Planck comme Relation Géométrique de Rayons
+
+## Résumé
+Tout comme $G$ émerge de la géométrie, il en va de même pour la constante de Planck $h$. En partant de la même relation géométrique $G(n) = ñc^3/(2nh),\quad ñ=R_{\text{VED}}R_{\text{Sch}}$, on résout pour $h = ñc^3/(2nG(n))$. Pour $n=2$, on obtient la valeur universelle de $h$. Il démontre que $G$ et $h$ sont géométriquement inverses et partagent une origine commune dans la constante $ñ = R_{\text{VED}} \cdot R_{\text{Sch}}$, qui est indépendante de la masse. Cela conduit au "paradoxe de la masse" : bien que les constantes ne dépendent pas de la masse, pour calculer leur valeur numérique exacte, il est nécessaire de partir d'une masse concrète (proton, trou noir), qui agit comme un révélateur de la géométrie sous-jacente.
+
+---
+
+# FR_9: Critique Rigoureuse de la Mécanique Quantique
+
+## Résumé
+Il synthétise la critique axiomatique de la mécanique quantique. Il établit que la vitesse $v=ds/dt$ définit la dépendance spatio-temporelle, et que pour $v \neq 0$, il n'existe pas deux observables indépendants (position et impulsion). La relation de commutation $[\hat{x}, \hat{p}] = ih/(2\pi)$ est un artefact mathématique qui présuppose une indépendance inexistante. La fonction d'onde $\psi$ ne décrit pas la réalité, mais notre connaissance épistémique ; la probabilité quantifie notre ignorance. L'"effondrement" est une mise à jour de la connaissance, non un changement physique. Il conclut que la mécanique quantique est un formalisme incomplet pour décrire la perspective interne, et justifie la position d'Einstein : Dieu ne joue pas aux dés.
+
+---
+
+# FR_11: Géométrie Fondamentale de l'Univers : Métrique ++++, Univers Dual et Origine Géométrique de G et ħ
+
+## Résumé
+Il développe la géométrie fondamentale de l'univers dans $\mathbb{C}^4$ avec des coordonnées complexes et une métrique $ds^2 = dx^2+dy^2+dz^2+dt^2$ (++++). Cette structure induit un univers dual : partie réelle (espace observable) et partie imaginaire (temps vectoriel tridimensionnel). La projection sur le sous-espace réel génère naturellement la métrique de Minkowski (-+++), expliquant le signe négatif du temps sans le postuler. Il définit les rayons $R_{\text{VED}}$ et $R_{\text{Sch}}$ et démontre que leur produit $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 2nhG(n)/c^3$ est indépendant de la masse. Il en déduit que $G$ et $h$ émergent de la même constante géométrique $ñ$, et qu'ils sont inversement proportionnels. Il introduit le "paradoxe de la masse" comme un nouveau phénomène physique.
+
+---
+
+# FR_12: Théorie du Moteur Stellaire par Effondrement des Contours Électroniques
+
+## Résumé
+Il décrit le mécanisme d'allumage stellaire à partir de la pression critique du contour électronique. L'électron possède un contour stable avec $n=137$. Lorsque la pression gravitationnelle dans le cœur d'un nuage d'hydrogène dépasse $P_{\text{crit}} = 1.85\times10^{18}$ Pa, l'électron s'effondre sur le proton ($p + e^- \rightarrow n + \nu_e$), libérant l'énergie du contour ($E_{\text{cont}} = 13.6$ eV). Ce processus génère des neutrons et déclenche la fusion nucléaire. La masse minimale des premières étoiles (Population III) est prédite entre $150-300 M_\odot$, une fourchette confirmée par JWST et Gemini. Le neutron produit, s'il s'échappe, se désintègre en $\tau_n = 877$ s, garantissant la neutralité électrique de l'univers. Le moteur fonctionne par hystérésis et rétroaction gravitationnelle.
+
+---
+
+# FR_13: Moment Magnétique du Proton
+
+## Résumé
+Il dérive le moment magnétique du proton à partir de la structure interne à 22 modes du nucléon. Il utilise la cohérence collective $\sqrt{\sum (f_i p_i)^2} = 2.1778$ déduite dans ES_14 et le facteur de forme sphérique $\kappa = 2/\pi$. Il calcule le courant effectif dans une onde stationnaire ($I_{\text{eff}} = ec/(4\lambda_p)$) et la surface de la boucle ($A = 4\lambda_p^2/\pi$). Il somme vectoriellement les 22 modes et obtient le facteur $g$ du premier ordre : $g_p = 5.546$. Il applique une correction du second ordre basée sur la projection depuis $\mathbb{C}^4$ et la topologie de double boucle ($n=4=2\times2$), obtenant $\Delta g_p = 0.0397$ et la valeur finale $g_p = 5.5857$, qui coïncide avec la valeur expérimentale à 99.998% près.
+
+---
+
+# FR_14: Les 22 Modes Internes du Nucléon
+
+## Résumé
+Il déduit géométriquement l'existence de 22 modes internes dans le nucléon à partir des conditions de confinement : $n=4$, $v_{\text{tan}}=c$ et $dt'=0$. Les modes se décomposent en 15 spatiaux (3 dimensions $\times$ 5 sous-cycles), 3 temporels (projection du temps interne sur chaque axe) et 4 mixtes (couplage sans flux d'énergie vers l'extérieur). Il calcule les cohérences ($f=0.95$ pour les spatiaux, $f=0.90$ pour les temporels) et les projections ($p_i = |\cos \theta_i|$) de chaque mode, déterminées par l'orthogonalité de l'espace des phases 3S+T. La somme des carrés est $\sum (f_i p_i)^2 = 4.739043$ et la cohérence collective est $\sqrt{\sum} = 2.1778$. Il démontre que ces 22 modes sont la source unique des propriétés du nucléon (durée de vie du neutron, moment magnétique, interactions nucléaires).
+
+---
+
+# FR_15: Vérification Observationnelle du Moteur Stellaire
+
+## Résumé
+Il confronte les prédictions géométriques de ES_12 avec des données observationnelles publiées entre 2021 et 2025 (JWST, Gemini, SPLUS), sans utiliser ces données pour la dérivation. Il confirme la masse des étoiles Pop III ($150-300 M_\odot$) avec le quasar ULAS J1342+0928 ($\sim280 M_\odot$) et la galaxie LAP1-B. Il confirme l'existence d'étoiles de seconde génération avec des métallicités extrêmes ($[\text{Fe}/\text{H}] < -4$) comme SPLUS J2104-0049. Il confirme la signature chimique des supernovae à instabilité de paires (PISN) avec $[\text{Mg}/\text{Fe}] = -1.11$ dans ULAS J1342. La pression critique $P_{\text{crit}}$ explique pourquoi des régions denses comme la Zone Moléculaire Centrale ne forment pas d'étoiles. Il conclut que les prédictions du cadre sont quantitatives, falsifiables et vérifiées indépendamment.
+
+---
+
+# FR_16: La Géométrie des Quarks
+
+## Résumé
+Il reformule le tableau des quarks et des baryons en termes géométriques de plans de vibration dans 3S+T. Il définit trois plans fondamentaux : XT, YT et ZT. Un quark est une onde stationnaire dans un plan avec une orientation temporelle ($t \to \text{espace}$ donne une charge $+2/3$ pour XT, $-1/3$ pour YT/ZT ; l'orientation inverse donne des antiquarks). Les saveurs (up, down, strange, charm, top, bottom) sont les harmoniques ($k=1,2,3$) de ces modes fondamentaux. Le confinement n'est pas une force, mais l'impossibilité de séparer une onde de sa direction temporelle inverse. Les collisions sont des dédoublements temporels en $t=t_0$ qui révèlent le dipole quark-antiquark inhérent. La formule de Gell-Mann-Nishijima est la trace des orientations temporelles.
+
+---
+
+# FR_17: Déduction des Lois de Newton depuis la Géométrie de l'Univers
+
+## Résumé
+Il démontre que les lois de Newton ne sont pas des axiomes, mais des conséquences de la géométrie 3S+T et de l'holographie. Il introduit le "trio gravitationnel" : deux masses et l'environnement holographique avec $G$ émergent. La force gravitationnelle $F = G m_1 m_2 / r^2$ résulte de la superposition des cohérences projetées par chaque masse sur l'environnement commun ; la loi en carré inverse est une conséquence de la projection d'ondes sphériques en 3D. La seconde loi ($F=ma$) se déduit de la résistance de l'environnement à changer la cohérence d'une masse (inertie). La troisième loi ($\vec{F}_{12} = -\vec{F}_{21}$) est la symétrie de l'interaction médiée par l'environnement commun. Il conclut que la gravité, l'inertie et l'action-réaction émergent d'une géométrie sous-jacente unique, sans postulats supplémentaires.
+
+---
+
+# FR_18: GENESIS : Cosmologie Géométrique du Neutron
+
+## Résumé
+Il réfute l'énergie noire et la matière noire par un modèle cosmologique complet. L'univers commence par des trous noirs supermassifs en rotation extrême qui génèrent des neutrons (et non des protons). Les neutrons primordiaux se désintègrent en $\tau_n = 877$ s, produisant des protons et des électrons en nombre égal (neutralité électrique automatique) et formant de l'hydrogène. Les Âges Sombres sont la période de gestation gravitationnelle (200-400 millions d'années) jusqu'à ce que la pression atteigne $P_{\text{crit}}$ et que les étoiles Pop III s'allument. Les galaxies spirales se forment par éjection bipolaire depuis les trous noirs centraux ; les données de Gaia confirment des courbes de vitesse croissantes et des ondes de densité concentriques. L'univers a une face matière ($t>t_0$) et une face antimatière ($t<t_0$), résolvant l'asymétrie CP. Il n'y a pas eu de nucléosynthèse primordiale ; les éléments lourds se forment dans les étoiles.
+
+---
+
+# FR_19: CADRE EINSTEIN-VED (Résumé Exécutif)
+
+## Résumé
+Il s'agit du résumé exécutif et de la vue d'ensemble de référence de l'ensemble du cadre. Il compile tous les principes fondamentaux, les équations clés, les vérifications expérimentales et la table des documents ES_00 à ES_35. Il synthétise la métrique fondamentale dans $\mathbb{C}^4$, la projection holographique H(2), la condition de confinement $n$, les 22 modes, et les dérivations de $G$, $h$, $\alpha$, la durée de vie du neutron, le moment magnétique et la stabilité des isotopes. Il comprend des tables de concordance avec JWST, Gemini, SPLUS et Gaia, ainsi que des prédictions pour les isotopes superlourds, les îles de stabilité et la constante cosmologique $\Lambda=0$. Il sert de point d'entrée et de feuille de route pour le chercheur.
+
+---
+
+# FR_20: Base Théorique d'Einstein-VED (Réconciliation de la MQ et de la Relativité)
+
+## Résumé
+Il présente l'argumentation philosophique et épistémique du cadre. Il introduit l'expérience de pensée des deux vaisseaux automatisés (A et B) pour démontrer que l'"effondrement" quantique viole le principe de non-privilège de l'observateur. La probabilité est ignorance, non une propriété physique ; la fonction d'onde ne s'effondre pas, mais l'observateur accède à des informations préexistantes dans le temps propre de la particule. Le choix de l'observateur à chaque événement définit sa ligne causale future. Il réfute la matière noire avec les données de Gaia, montrant que les anomalies dynamiques sont dues au retard de propagation gravitationnelle ($\Delta t = r/c$) et aux éjections depuis le centre galactique. Il revendique la causalité relativiste et le déterminisme ontologique.
+
+---
+
+# FR_22: Géométrie Déterministe des Nucléons et Prédiction de la Stabilité des Isotopes
+
+## Résumé
+Il introduit la théorie complète de la stabilité nucléaire comme stabilité d'ondes confinées. Le noyau est un isomorphisme topologique d'un cercle $S^1$ en 4D. La stabilité requiert $n_{\text{total}} = 4$ exact, où $n_{\text{total}} = (4Z + (4+\delta)N + C(Z,N))/A$. Si $n_{\text{total}} \neq 4$, le déphasage $\Delta = |n_{\text{total}} - 4| \cdot \sqrt{22}$ provoque la désintégration avec une durée de vie $\tau = 4/(\nu_0 \Delta)$. Il déduit la constante universelle $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 2nhG(n)/c^3$, reliant la géométrie interne et externe. Il dérive le nombre 137 comme la fermeture de l'orbitale électronique ($2\pi a_0 = 137\lambda_e$). Il présente le cycle cosmologique complet de la matière (trou noir $\to$ neutron $\to$ hydrogène $\to$ étoile $\to$ trou noir).
+
+---
+
+**Notation des rayons et de la constante.** L’auteur définit $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sans π, et $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Les calculs circulaires de cet article conservent leurs valeurs en notant $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ le rayon de circonférence. Son produit avec le rayon de Schwarzschild est la quantité dérivée $ñ/(2\pi)$, et non une autre constante nommée ñ. Les identifiants des exemples de code sont conservés pour compatibilité et désignent ce rayon circulaire et ce produit dérivé. Pour la constante de l’auteur : $G(n)=ñc^3/(2nh)$.
+
+# FR_24: Prédiction des Isotopes selon Einstein-VED (Implémentation es_isotopos)
+
+## Résumé
+Il implémente l'algorithme complet de prédiction des isotopes en code Python exécutable. Il inclut des fonctions pour calculer $R_{\text{ved}}(Z,N)$, $n_{\text{total}}$, le déphasage $\Delta$, la durée de vie $\tau$ et le mode de désintégration. Il valide le modèle par rapport aux données expérimentales de plus de 24 isotopes (de Be-8 à U-238), obtenant des erreurs inférieures à 0.1%. Il prédit des îles de stabilité à $Z=114, 120, 126$ et une structure fine à l'intérieur de celles-ci. Le code est disponible sur GitHub et est entièrement reproductible. La précision du modèle dépasse celle de la mécanique quantique dans la prédiction des durées de vie, sans paramètres ajustables.
+
+---
+
+**Notation des rayons et de la constante.** L’auteur définit $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sans π, et $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Les calculs circulaires de cet article conservent leurs valeurs en notant $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ le rayon de circonférence. Son produit avec le rayon de Schwarzschild est la quantité dérivée $ñ/(2\pi)$, et non une autre constante nommée ñ. Les identifiants des exemples de code sont conservés pour compatibilité et désignent ce rayon circulaire et ce produit dérivé. Pour la constante de l’auteur : $G(n)=ñc^3/(2nh)$.
+
+# FR_25: Cadre Rigoureux des Ondes Confinées et Structure Atomique
+
+## Résumé
+Il étend le principe de confinement à toute la structure atomique et moléculaire. Toute onde confinée stable doit satisfaire $\Delta \phi_{\text{total}} = 2\pi n$. La première orbitale électronique stable correspond à $n=137$, déterminant le rayon de Bohr et l'énergie d'ionisation de l'hydrogène. Les orbitales supérieures sont générées en augmentant $n$ ($n = 138, 139, \dots$), produisant des rayons et des énergies croissants avec une stabilité décroissante. Les paires de Cooper ont un contour $L_{\text{Cooper}} = 2 \cdot n \cdot \lambda_e$. Les molécules se forment lorsque la somme des contours d'électrons de différents atomes se ferme exactement : $\sum_i n_i \lambda_i = 2\pi R_{\text{ved}}^{\text{mol}}$. Ce principe unifie les particules élémentaires, les atomes, les molécules et les condensats bosoniques sous la même géométrie d'ondes confinées.
+
+---
+
+**Notation des rayons et de la constante.** L’auteur définit $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sans π, et $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Les calculs circulaires de cet article conservent leurs valeurs en notant $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ le rayon de circonférence. Son produit avec le rayon de Schwarzschild est la quantité dérivée $ñ/(2\pi)$, et non une autre constante nommée ñ. Les identifiants des exemples de code sont conservés pour compatibilité et désignent ce rayon circulaire et ce produit dérivé. Pour la constante de l’auteur : $G(n)=ñc^3/(2nh)$.
+
+# FR_26: Stabilité des Isotopes et des Molécules selon Einstein-VED
+
+## Résumé
+Il démontre que des noyaux radioactifs individuels peuvent former des **ensembles stables** (molécules, réseaux cristallins) en partageant le déphasage des 22 modes internes. Il calcule le rayon topologique de l'ensemble $R_{\text{ved}}^{\text{ensemble}}$ et le déphasage total $\Delta_{\text{ensemble}}$. Si $\Delta_{\text{ensemble}} < 10^{-15}$, l'ensemble est stable même si ses composants sont radioactifs. Il présente des tableaux de paires et de trios de noyaux (Be-8, C-14, K-40, Ti-44, etc.) qui deviennent stables en se regroupant. Il prédit que l'U$_3$O$_8$ devrait avoir une demi-vie significativement plus courte que l'uranium métallique ou l'UO$_2$, une prédiction expérimentalement falsifiable. Il ouvre la voie à la création de matière stable à partir de déchets radioactifs par ingénierie de phase géométrique.
+
+---
+
+**Notation des rayons et de la constante.** L’auteur définit $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sans π, et $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Les calculs circulaires de cet article conservent leurs valeurs en notant $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ le rayon de circonférence. Son produit avec le rayon de Schwarzschild est la quantité dérivée $ñ/(2\pi)$, et non une autre constante nommée ñ. Les identifiants des exemples de code sont conservés pour compatibilité et désignent ce rayon circulaire et ce produit dérivé. Pour la constante de l’auteur : $G(n)=ñc^3/(2nh)$.
+
+# FR_27: Théorie Unifiée de la Stabilité Nucléaire (Atomes et Molécules)
+
+## Résumé
+Il unifie le traitement des noyaux isolés et des systèmes moléculaires sous un formalisme unique. Il définit le terme de cohérence $C(Z,N)$ selon la parité des protons et des neutrons, et le facteur d'asymétrie $\alpha = 0.12$. Il présente les équations pour le système composé ($Z_{\text{total}}, N_{\text{total}}, A_{\text{total}}$) et l'excès total de neutrons $N_{\text{exceso}}^{\text{total}}$. Il calcule la durée de vie du système comme $\tau_{\text{sys}} = 4/(\nu_0^{\text{sys}} \Delta_{\text{sys}})$. Il valide le modèle pour l'uranium métallique, UO$_2$ et U$_3$O$_8$, démontrant que l'environnement moléculaire affecte la demi-vie effective par le partage de phase. Il fournit un code Python complet pour les deux implémentations (noyaux et molécules).
+
+---
+
+**Notation des rayons et de la constante.** L’auteur définit $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sans π, et $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Les calculs circulaires de cet article conservent leurs valeurs en notant $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ le rayon de circonférence. Son produit avec le rayon de Schwarzschild est la quantité dérivée $ñ/(2\pi)$, et non une autre constante nommée ñ. Les identifiants des exemples de code sont conservés pour compatibilité et désignent ce rayon circulaire et ce produit dérivé. Pour la constante de l’auteur : $G(n)=ñc^3/(2nh)$.
+
+# FR_28: Résultats de Stabilité Nucléaire (Tests 1–24)
+
+## Résumé
+Il présente le tableau de vérification complet des 24 tests du modèle. Les tests 1-23 sont des validations par rapport aux données expérimentales ou à la cohérence qualitative, avec des erreurs inférieures à 0.1% dans tous les cas avec données disponibles. Il inclut les noyaux légers (He-4, Li-7, Be-9, B-11), moyens (O-16, Ne-22, Cl-37), nombres magiques (Ca-40, Ni-78, Sn-132, Pb-208), noyaux lourds (Pb-208, Th-232, U-238), lignes de goutte (He-8, Li-11), noyaux halo et fission spontanée (Cf-252, Fm-256). Les tests 20, 21 et 24 sont de nouvelles prédictions pour des îles de stabilité à $Z=114, 120, 126$ et une structure fine, étiquetées comme falsifiables. Le modèle a zéro degré de liberté.
+
+---
+
+# FR_30: Fondements Topologiques du Cadre Einstein-VED
+
+## Résumé
+Il explique la base topologique du cadre : l'isomorphisme topologique à un cercle $S^1$ dans l'espace 4D (3S+T). Tout contour fermé en 4D est équivalent à un cercle par déformation continue (homéomorphisme), quelle que soit sa complexité en 3D. Cela permet d'étudier la stabilité nucléaire sur le cercle canonique, en préservant la longueur du contour ($L$) et le nombre de cycles ($n$), sans connaître la forme réelle. L'univers est une surface holographique H(2) avec 2 degrés de liberté ; la projection de H(2) vers 3S+T transforme tout contour en un $S^1$ de rayon $R_{\text{VED}}$. Le proton est le seul cas où le rayon holographique coïncide avec l'observable, ce qui en fait une sonde topologique privilégiée.
+
+---
+
+# FR_31: Sur le Signe du Redshift Cosmologique (Prédiction Falsifiable d'Énergie Noire Nulle)
+
+## Résumé
+Il démontre que le modèle $\Lambda$CDM commet une erreur de signe en interprétant l'expansion. L'expansion physique requiert $dr/dt > 0$ avec $dt > 0$ (vers le futur). La cosmologie observe $dr/dt > 0$ depuis le passé ($dt < 0$), l'étiquetant comme expansion. Cette inversion de signe force l'introduction de $\Lambda$ pour compenser. Il prédit que le test de Sandage-Loeb (dérive du redshift) montrera $\dot{z} < 0$ pour tout $z$ (dérive négative) au lieu du signe changeant de $\Lambda$CDM. Les instruments ESPRESSO, ELT-ANDES et SKA1-mid trancheront d'ici 2030. De plus, la dérivation algébrique de $G$ dans Einstein-VED ne laisse aucun degré de liberté pour $\Lambda$, de sorte que $\Lambda=0$ émerge nécessairement. L'énergie noire n'existe pas ; c'est un artefact d'une erreur de signe.
+
+---
+
+# FR_32: Objections au Cadre Einstein-VED (Analyse et Réfutation)
+
+## Résumé
+Il compile et réfute les huit objections les plus courantes au cadre : manque de formalisme, sélectivité des preuves, incompréhension de Bell, paramètres ad hoc ($\delta$, $\alpha$, 22 modes), problème de la mesure, excès d'affirmations, action à distance déguisée, et $\Lambda=0$ non justifié. Il démontre qu'elles reposent toutes sur des interprétations erronées ou une méconnaissance des documents de dérivation (ES_14, ES_24, ES_27, ES_31). Il énumère les questions ouvertes légitimes (spectroscopie complexe, métrique complète, etc.) et les distingue des défauts. Il conclut qu'aucune objection ne constitue un échec connu du modèle, et invite la communauté à vérifier le code et les données publics sur GitHub.
+
+---
+
+# FR_33: L'Origine des Trous Noirs Supermassifs Primordiaux (Limite Reconnue)
+
+## Résumé
+Il reconnaît explicitement une limite du cadre : il n'explique pas l'origine des trous noirs supermassifs primordiaux à partir desquels la matière est générée. Le cadre démontre qu'une fois qu'ils existent, leur rotation extrême génère des neutrons qui déclenchent toute la formation de matière, de galaxies et d'étoiles. Mais le mécanisme de création de ces trous noirs dans l'univers primordial est inconnu. Cette limite ne contredit pas le cadre, car la cohérence et la prédictivité du modèle ne dépendent pas de l'explication de cette origine. La solution au paradoxe matière-antimatière (CP) est résolue par symétrie temporelle : un univers de matière vers le futur et un univers d'antimatière vers le passé.
+
+---
+
+# FR_34: Questions Ouvertes et Nouvelles Voies de Recherche
+
+## Résumé
+Il énonce les questions ouvertes que le cadre suggère comme futures voies de recherche. Il souligne que le proton est le seul cas où le rayon holographique $R_{\text{VED}}$ coïncide avec le rayon observable, ce qui en fait une sonde topologique de l'univers holographique H(2). Il propose de développer la théorie des représentations de l'isomorphisme inverse ($S^1 \to 3S+T$), la spectroscopie atomique complexe (atomes multiélectroniques), la quantification complète du redshift comme $dt \to -dz$, la dérivation rigoureuse de Bell à partir du cadre, et la recherche sur l'origine des trous noirs primordiaux. Le cadre est une fondation ouverte, non un système clos, et chaque question ouverte est une invitation à la communauté scientifique.
+
+---
+
+# FR_35: L'Émergence de la Matière à partir des Valeurs Propres de Surface
+
+## Résumé
+Il établit une correspondance mathématique entre la géométrie du trou noir ($U(Sch)$) et la géométrie holographique ($U(H)$) via la constante géométrique $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 4hG/c^3\quad(n=2)$. Les valeurs propres de surface $A_m \sim m$ ($m \in \mathbb{N}$) dans $U(Sch)$ se transforment en rayons holographiques $R_{\text{VED},m} \propto 1/\sqrt{m}$ et en masses $M_m \propto \sqrt{m}$. La condition de stabilité ($n$ entier) agit comme un filtre sur les nombres naturels, sélectionnant les valeurs de $m$ qui produisent des particules stables. Les nombres naturels sont les briques fondamentales de la matière ; le spectre de masses du Modèle Standard pourrait être codé dans ces valeurs propres (par exemple, $m=137$ pour le boson Z). La géométrie est la seule loi ; les nombres naturels sont son alphabet.

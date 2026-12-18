@@ -1,0 +1,284 @@
+{
+  "autor": "Víctor Estrada Díaz",
+  "web": "https://estradad.es/",
+  "licencia": "https://estradad.es/licencia.php",
+  "criterio": "Primera fecha de registro conocida y documentada; no fecha de redacción. Una fila por original español.",
+  "documentos": {
+    "ES_0_Einstein-VED.pdf": {
+      "fecha_creacion": "2026-02-15",
+      "hash": "md5:342ad475b6c113679dcf210868589e0f",
+      "doi": "10.5281/zenodo.18637554",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_11_geometria_G_h_y_universo_dual.pdf": {
+      "fecha_creacion": "2026-01-20",
+      "hash": "md5:4fb740eeb4de1dc40aefbbe22b27429d",
+      "doi": "10.5281/zenodo.18308685",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_12_el_neutron_en_las_estrellas.pdf": {
+      "fecha_creacion": "2026-02-13",
+      "hash": "md5:321632783c06688a794e48656492ea16",
+      "doi": "10.5281/zenodo.18626309",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_13_proton_momento_magnetico.pdf": {
+      "fecha_creacion": "2026-02-13",
+      "hash": "md5:d37508c32aadda5d76e6198949c673c9",
+      "doi": "10.5281/zenodo.18626309",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_14_los_22_modos_internos_del_nucleon.pdf": {
+      "fecha_creacion": "2026-02-13",
+      "hash": "md5:3ad822955410163eea1818b0e3210ad6",
+      "doi": "10.5281/zenodo.18626309",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_15_el_motor_estelar.pdf": {
+      "fecha_creacion": "2026-02-13",
+      "hash": "md5:1cc4d069ece2734986cfb909e208b9e9",
+      "doi": "10.5281/zenodo.18626309",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_16_la_geometria_de_los_quark.pdf": {
+      "fecha_creacion": "2026-02-13",
+      "hash": "md5:139a5f78c1783b26a64abba0e5e3bd5b",
+      "doi": "10.5281/zenodo.18626309",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_17_Newton_y_Einstein-VED.pdf": {
+      "fecha_creacion": "2026-02-15",
+      "hash": "md5:b9ec0770510c4cecf2955f3a124b0aa4",
+      "doi": "10.5281/zenodo.18637554",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_18_GENESIS.pdf": {
+      "fecha_creacion": "2026-02-23",
+      "hash": "md5:6e4110e39064a93c49db96d88fe84723",
+      "doi": "10.5281/zenodo.18735045",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_19_MARCO_EINSTEIN-VED.pdf": {
+      "fecha_creacion": "2026-02-23",
+      "hash": "md5:4dd15d895626a5775ce975f80faaddf1",
+      "doi": "10.5281/zenodo.18735045",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_1_incertidumbre.pdf": {
+      "fecha_creacion": "2026-01-12",
+      "hash": "md5:b978817ee94ff331d9e12af0d442613b",
+      "doi": "10.5281/zenodo.18188464",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_20_Einstein-VED.pdf": {
+      "fecha_creacion": "2026-02-23",
+      "hash": "md5:51e8e700385542873d25a5dd53a0f427",
+      "doi": "10.5281/zenodo.18735045",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_22_isotopos_estabilidad.pdf": {
+      "fecha_creacion": "2026-04-28",
+      "hash": "md5:d66f42867f04078be34151697391b5bc",
+      "doi": "10.5281/zenodo.19859341",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_24_isotopos_prediccion.pdf": {
+      "fecha_creacion": "2026-02-25",
+      "hash": "md5:744fd01dc7e0d5d5990e278044a8fc37",
+      "doi": "10.5281/zenodo.18776786",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_25_estructura_atomica.pdf": {
+      "fecha_creacion": "2026-02-28",
+      "hash": "md5:a96347afed1366ddb0064044da981fe9",
+      "doi": "10.5281/zenodo.18816405",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_26_moleculas_estables.pdf": {
+      "fecha_creacion": "2026-04-28",
+      "hash": "md5:aac3eda0c8d50f1e1f2677305664a1ea",
+      "doi": "10.5281/zenodo.19859341",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_27_isotopos.pdf": {
+      "fecha_creacion": "2026-04-28",
+      "hash": "md5:938c0960f33a0f72ef456ffc1edc2ef2",
+      "doi": "10.5281/zenodo.19859341",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_28_test_isotopos.pdf": {
+      "fecha_creacion": "2026-04-28",
+      "hash": "md5:baee07afc41f287e128acc94255ccb26",
+      "doi": "10.5281/zenodo.19859341",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_2_determinismo.pdf": {
+      "fecha_creacion": "2026-01-12",
+      "hash": "md5:94b4f7204c368b74db357c1726092e80",
+      "doi": "10.5281/zenodo.18188464",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_30_topologia.pdf": {
+      "fecha_creacion": "2026-05-09",
+      "hash": "md5:0c81851f0424832784659484fff06490",
+      "doi": "10.5281/zenodo.20100447",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_31_redsifth.pdf": {
+      "fecha_creacion": "2026-05-09",
+      "hash": "md5:7f3bf297a268ac0f97fd2d8ccb7ebf6d",
+      "doi": "10.5281/zenodo.20100447",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_32_objeciones_al_marco.pdf": {
+      "fecha_creacion": "2026-05-09",
+      "hash": "md5:a18f1cc1595f921c228eba500dcc0303",
+      "doi": "10.5281/zenodo.20100447",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_33_agujeros_negros.pdf": {
+      "fecha_creacion": "2026-05-09",
+      "hash": "md5:712d381454d52a746d4d4db8553e14da",
+      "doi": "10.5281/zenodo.20100447",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_34_temas_abiertos.pdf": {
+      "fecha_creacion": "2026-05-09",
+      "hash": "md5:d09b8deeca225622127cc4976e3745b7",
+      "doi": "10.5281/zenodo.20100447",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_35_Emergencia_de_la_Materia.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:4dde4aa9e76b0fde610652cd26523894",
+      "doi": "10.5281/zenodo.21703057",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_36_constante_cosmologica.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:49184dcd04e87af631baa35b925e30d3",
+      "doi": "10.5281/zenodo.21703057",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_37_muon.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:ae65fb661f08c7a1afc319b6cbd9631e",
+      "doi": "10.5281/zenodo.21703057",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_38_RVED.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:2c5a9004c195b7dd580562acf5876217",
+      "doi": "10.5281/zenodo.21703057",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_39_momento_magnetico_del_muon.pdf": {
+      "fecha_creacion": "2026-06-27",
+      "hash": "md5:5b985a1ca1acdbf258df7e4ee82f0e82",
+      "doi": "10.5281/zenodo.20951104",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_3_entrelanzamiento.pdf": {
+      "fecha_creacion": "2026-01-12",
+      "hash": "md5:9d824e6cc32bf59127ae141f8085aa9a",
+      "doi": "10.5281/zenodo.18188464",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_40_la_conservacion_de_la_onda.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:16c043606bb1eb19e9938f3759f66737",
+      "doi": "10.5281/zenodo.21703057",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_41_Shaha-VED.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:f3b7bf3ceefcc29fe525595ce517ec38",
+      "doi": "10.5281/zenodo.21703057",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_42_El_universo_regulado.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:9ce5bb88edbaa586ce37cd10dc982f4a",
+      "doi": "10.5281/zenodo.21707732",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_43_Hipotesis_de_Riemann.pdf": {
+      "fecha_creacion": "2026-07-30",
+      "hash": "md5:a27e009d35ba9a2ef65363ea8662fb94",
+      "doi": "10.5281/zenodo.21707732",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_44_Demostracion_Hipotesis_de_Riemann.pdf": {
+      "fecha_creacion": "2026-08-02",
+      "hash": "md5:36a42ce02a6f2ed2dbb70c1300aba4ec",
+      "doi": "10.5281/zenodo.21764881",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_45_Demostracion_Hipotesis_de_Riemann_revision.pdf": {
+      "fecha_creacion": "2026-08-03",
+      "hash": "md5:313e9580facf9ef7312e4ad87b4288c1",
+      "doi": "10.5281/zenodo.21780280",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_46_HR_revision_2.pdf": {
+      "fecha_creacion": "2026-08-05",
+      "hash": "md5:6fb3bd9663d9762b5e086e661978348e",
+      "doi": "10.5281/zenodo.21812693",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_46_RV6.pdf": {
+      "fecha_creacion": "2026-08-31",
+      "hash": "md5:c849b210f57af20e4dc8d33c9ae22d9b",
+      "doi": "10.5281/zenodo.22209493",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_47_HR_resumen_ejecutivo.pdf": {
+      "fecha_creacion": "2026-08-05",
+      "hash": "md5:233bad45b6e9f65c62af72f74114bb65",
+      "doi": "10.5281/zenodo.21812693",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_48_la_onda.pdf": {
+      "fecha_creacion": "2026-08-24",
+      "hash": "md5:ca07dfa60392149578f405f8037f42c6",
+      "doi": "10.5281/zenodo.22081434",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_4_proton.pdf": {
+      "fecha_creacion": "2026-01-12",
+      "hash": "md5:ffa414ddbf1f91ffa453731cb7d07481",
+      "doi": "10.5281/zenodo.18188464",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_5_electron.pdf": {
+      "fecha_creacion": "2026-01-12",
+      "hash": "md5:55e91afaee59f43546b27f2fb105f28e",
+      "doi": "10.5281/zenodo.18188464",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_6_neutron.pdf": {
+      "fecha_creacion": "2026-01-12",
+      "hash": "md5:fd629da655b1f976ac697e53aff90013",
+      "doi": "10.5281/zenodo.18188464",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_7_gravedad.pdf": {
+      "fecha_creacion": "2026-01-12",
+      "hash": "md5:2a2a536ae144d2096c7e6b3533e2be6e",
+      "doi": "10.5281/zenodo.18188464",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_8_h_plank.pdf": {
+      "fecha_creacion": "2026-01-13",
+      "hash": "md5:cb5341338ba610a9957469a159af23d5",
+      "doi": "10.5281/zenodo.18225805",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    },
+    "ES_9_MC_cuestión.pdf": {
+      "fecha_creacion": "2026-01-13",
+      "hash": "md5:787d2b540f76abd4ea1c0568a3bdc824",
+      "doi": "10.5281/zenodo.18225805",
+      "evidencia": "Primera aparición del nombre de PDF en el inventario público de Zenodo; no fecha de redacción ni garantía de que no existiera antes con otro nombre o dentro de un ZIP."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+![](img/ES_1.png){width=100%}
+![](img/ES_2.png){width=100%}
+![](img/ES_3.png){width=100%}
+
+<div style="text-align: center; margin-top: 4cm;">
+
+# LA GEOMETRÍA NO DESCRIBE LA REALIDAD. ES LA REALIDAD.
+
+</div>
+
+Este segundo tomo de la derivación del marco Einstein-VED no es una especulación. Es una refutación con ecuaciones.
+
+Aquí se demuestra que la constante de gravitación universal $G$ no es fundamental. Emerge de la geometría pura, a través de la constante universal $\tilde{N} = R_{VED} \cdot R_{Sch}$, cuyo valor es $4\ell_P^2$. Sin parámetros libres. Sin ajustes.
+
+El radio del protón se deduce geométricamente: $R_p = (2/\pi) \cdot \lambda_p \to 0.841235640$ fm, con una concordancia del **99.95%** con CODATA.
+
+El electrón en el átomo no es una nube de probabilidad. Es una superficie extendida cuyo contorno se cierra con $n = 137$ ciclos. El número 137 no es mágico. **Es geometría.**
+
+
+**UNA FÓRMULA SORPRENDENTEMENTE SENCILLA PREDICE LA ESTABILIDAD DE CUALQUIER ISÓTOPO.**
+
+Desde el Berilio-8 (vida media $6.7 \times 10^{-17}$ segundos) hasta el Uranio-238 ($4.47 \times 10^9$ años), pasando por núcleos halo, líneas de goteo y números mágicos, el modelo Einstein-VED reproduce los datos experimentales con **error inferior al 0.1%**, incluyendo los casos que la física actual considera problemáticos o anómalos.
+
+No es aproximación. **Es determinismo geométrico.**
+
+
+**COSMOLOGÍA: EL ORIGEN DE LA MATERIA, SIN MATERIA OSCURA NI ENERGÍA OSCURA.**
+
+Los datos de Gaia muestran galaxias sin halos de materia oscura. Las estrellas se eyectan desde los centros galácticos en pulsos concéntricos. Las primeras estrellas (Pop III) observadas por JWST tienen las masas que predice la presión crítica del electrón: **150-300 masas solares.**
+
+La constante cosmológica es $\Lambda = 0$. La energía oscura no existe. El corrimiento al rojo mide profundidad temporal, no expansión acelerada.
+
+
+**LA MATERIA EMERGE DE LOS NÚMEROS NATURALES.**
+
+Los autovalores de área de un agujero negro, $A_m \sim m$, se transforman en masas $M_m \sim \sqrt{m}$ en el mundo cuántico. Los números naturales son los ladrillos de la realidad. La condición de estabilidad (número entero de ondas sobre el contorno) actúa como un filtro que selecciona qué partículas pueblan nuestro universo.
+
+
+La mecánica cuántica no describe la realidad. Describe nuestra ignorancia del futuro. Y esa ignorancia, lejos de ser un defecto, **es lo que nos hace libres.**
+
+*Einstein tenía razón: Dios no juega a los dados. Los dados los tenemos nosotros.*
+
+<div style="page-break-after: always;"></div>
+
+![](img/EN_0.svg){width=100%}

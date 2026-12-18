@@ -1,0 +1,54 @@
+# ============================================================
+# GLOSSAIRE - UNIHOLOG-TOME2
+# Einstein-VED: Tome II - Cosmologie et Structure à Grande Échelle
+# Format: terme;définition
+# ============================================================
+
+22 modes internes;Structure interne du nucléon avec 22 degrés de liberté (15 spatiaux, 3 temporels, 4 mixtes). Détermine des propriétés telles que le moment magnétique et la durée de vie.
+Λ=0;Constante cosmologique égale à zéro. Dans Einstein-VED, elle émerge de la géométrie ; elle n'est pas nécessaire pour expliquer l'univers.
+trous noirs supermassifs;Objets astronomiques massifs au centre des galaxies. Dans Einstein-VED, ce sont les moteurs cosmiques qui génèrent la matière par rotation extrême.
+asymétrie nord-sud;Différence systématique dans les vitesses stellaires entre les hémisphères nord et sud galactiques. Preuve d'éjection bipolaire depuis le centre.
+valeurs propres de surface;Valeurs discrètes de la surface d'un trou noir (Bekenstein-Hawking). Dans Einstein-VED, elles sont la semence de la matière, avec des masses M_m ∼ √m.
+Be-8;Isotope du béryllium avec une durée de vie extrêmement courte (∼10⁻¹⁷ s). Vérification de la prédiction déterministe de la durée de vie.
+Big Bang (réfutation);Modèle cosmologique standard. Einstein-VED le réfute : l'univers a commencé avec des trous noirs supermassifs, non avec une singularité.
+C-14;Isotope du carbone radioactif utilisé pour la datation archéologique. Durée de vie prédite : 5730 ans.
+capture électronique forcée;Processus p + e⁻ → n + νₐ qui se produit sous pression critique dans les noyaux stellaires. Origine des neutrons stellaires.
+CODATA;Comité des Données pour la Science et la Technologie. Fournit les valeurs recommandées des constantes physiques fondamentales.
+cohérence collective;Valeur √∑(f_i·p_i)² = 2.1778. Nombre qui apparaît dans toutes les propriétés nucléaires du cadre Einstein-VED.
+constante de structure fine;α = 1/137. Émerge du confinement de l'électron avec n=137.
+décalage vers le rouge (redshift);Déplacement de la lumière vers des longueurs d'onde plus grandes. Dans Einstein-VED, il est interprété comme une profondeur temporelle, non comme une expansion accélérée.
+déphasage;Différence de phase accumulée dans les 22 modes internes d'un noyau instable. Détermine sa durée de vie.
+Âge Sombre;Période après la désintégration des neutrons primordiaux et avant la première ignition stellaire. L'univers ne contenait que de l'hydrogène.
+émergence de la matière;Processus par lequel les valeurs propres de surface des trous noirs se transforment en ondes confinées (matière) avec des masses M_m ∼ √m.
+énergie noire (réfutation);Concept de la cosmologie standard. Dans Einstein-VED, elle n'existe pas ; Λ=0 et le décalage vers le rouge a une autre interprétation.
+es_isotopos.py;Programme Python qui implémente la prédiction déterministe de la stabilité et de la durée de vie des isotopes.
+éjection bipolaire;Jets de matière expulsés depuis le centre galactique dans des directions opposées. Génèrent l'asymétrie nord-sud observée par Gaia.
+fission spontanée;Type de désintégration radioactive pour les noyaux très lourds (Z > 80) avec un grand déphasage.
+Gaia (mission);Mission de l'ESA qui mesure les positions et les vitesses stellaires. Ses données réfutent la matière noire et confirment l'éjection depuis le centre.
+Gell-Mann-Nishijima, formule de;Relation entre la charge électrique et l'isospin, l'étrangeté, le charme, etc. Dans Einstein-VED, c'est la somme des orientations temporelles des ondes dans les trois plans spatiaux.
+Gemini (observatoire);Observatoire astronomique. Ses observations de ULAS J1342+0928 confirment la prédiction du Moteur Stellaire.
+genèse;Origine de l'univers selon Einstein-VED : des trous noirs supermassifs en rotation extrême génèrent des neutrons, qui se désintègrent en protons et électrons.
+hydrogène primordial;Hydrogène formé dans les premières minutes de l'univers par désintégration des neutrons.
+hystérèse stellaire;Rétroaction qui maintient la pression dans le noyau stellaire au-dessus du seuil d'ignition.
+îlots de stabilité;Régions de la table des nucléides avec des isotopes superlourds de longue durée de vie. Prédits en Z=114,120,126.
+isomorphisme topologique;Équivalence par déformation continue. En 4D, tout contour fermé est équivalent à un cercle S¹.
+JWST;Télescope spatial James Webb. Ses observations confirment les masses des étoiles Pop III de 150-300 M☉.
+lignes de goutte;Limites de stabilité nucléaire où il n'est plus possible d'ajouter davantage de protons ou de neutrons.
+matière noire (réfutation);Concept de la cosmologie standard. Dans Einstein-VED, elle n'existe pas ; les courbes de rotation galactique s'expliquent par le retard gravitationnel.
+modes internes (22);Voir "22 modes internes".
+Moteur Stellaire;Mécanisme d'ignition stellaire par effondrement du contour électronique sous pression critique P_crit = 1.85×10¹⁸ Pa.
+nombres magiques;Nombres de protons ou de neutrons qui confèrent une stabilité nucléaire (2,8,20,28,50,82,126). Dans Einstein-VED, ils correspondent à n_total = 4 exact.
+nombres naturels;Les entiers positifs (1,2,3...). Dans Einstein-VED, ils sont les briques fondamentales de la matière (M_m ∼ √m).
+paires de Cooper;Paires d'électrons en supraconductivité. Dans Einstein-VED, stabilité maximale pour un contour avec k=2 et n=137.
+PISN (supernova d'instabilité de paires);Explosion stellaire d'étoiles Pop III de 150-300 M☉. Signature : [Mg/Fe] ≲ -1.
+Population III (Pop III);Premières étoiles, formées exclusivement d'hydrogène. Masses 150-300 M☉ selon Einstein-VED.
+pression critique d'ignition;P_crit = 1.85×10¹⁸ Pa. Seuil pour la capture électronique forcée dans les noyaux stellaires.
+radioactivité;Phénomène de désintégration nucléaire. Dans Einstein-VED, elle est une conséquence du déphasage accumulé dans les 22 modes, elle n'est pas probabiliste.
+retard gravitationnel;Propagation de la gravité à la vitesse c. Aux échelles galactiques (∼10⁵ ans), elle cause des dynamiques qui ont été mal interprétées comme de la matière noire.
+S¹ (cercle topologique);Représentation canonique de tout contour fermé en 4D par isomorphisme topologique.
+Sandage-Loeb, test de;Mesure la dérive temporelle du décalage vers le rouge (dz/dt₀). Décidera entre ΛCDM et Λ=0.
+U-238;Isotope de l'uranium avec une durée de vie de 4.47×10⁹ ans. Vérification de la prédiction déterministe.
+U(H) (géométrie holographique);Géométrie bidimensionnelle fondamentale H(2). Contient la structure S¹ qui définit les ondes confinées.
+U(Sch) (géométrie de Schwarzschild);Géométrie des trous noirs avec des valeurs propres de surface A_m ∼ m.
+univers dual;Structure de l'univers avec deux faces temporelles : t > t₀ (matière) et t < t₀ (antimatière). Connectées en t₀.
+durée de vie déterministe;Temps d'existence géométrique d'un noyau instable. Ce n'est pas une moyenne statistique, mais τ = 4/(ν₀·Δ).

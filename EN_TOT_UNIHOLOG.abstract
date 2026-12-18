@@ -1,0 +1,325 @@
+# ES_0: EINSTEIN‑VED – The Deterministic Framework that Completes Einstein's Program
+
+## Abstract
+This foundational document presents the Einstein‑VED framework as the culmination of Einstein's program. It establishes that velocity ($v = ds/dt$) expresses the fundamental dependence between space and time. It proposes a fundamental complex metric (++++ in $\mathbb{C}^4$) projected onto Minkowski (-+++), giving rise to a real-imaginary dual universe. It introduces the holographic source H(2) and demonstrates that mass is a confined wave satisfying exact closure ($2\pi R = n\lambda$), while energy is a free wave. Prime numbers ($n=2$ for gravity, $n=137$ for the electron) emerge as irreducible geometric configurations. Einstein's program is completed by demonstrating that determinism is ontological and probability is epistemic.
+
+---
+
+# ES_1: Axiomatic Critique of Heisenberg's Uncertainty Principle
+
+## Abstract
+The postulate is established that velocity expresses the structural dependence between space and time ($v = ds/dt$). For $v \neq 0$, space and time are neither orthogonal nor independent, so position and momentum cannot be independent observables either. This non-separability is structural, not epistemic. Heisenberg's uncertainty principle, by presupposing the independence of position and momentum, leads to an axiomatic contradiction. It concludes that uncertainty is not a fundamental property of nature, but a consequence of a formalism that assumes separable space-time; probability is merely a tool for managing ignorance.
+
+---
+
+# ES_2: Determinism, Indeterminism and Free Will
+
+## Abstract
+It distinguishes between the container (3S+T space-time) and the content (physical states). It defines the function $f$ describing the state of a space-time point: it is fully determined by its causal past for $t<t_0$, but for $t\ge t_0$, the future is not yet defined from the internal perspective. It demonstrates that the universe is ontologically deterministic (the 3S+T block exists in its entirety), but indeterminism and free will are real and epistemic: we are free because we are ignorant of the future, and this ignorance protects our capacity for choice without violating block determinism. Free will is a gift of ignorance.
+
+---
+
+# ES_3: 3S+T Geometry and Determinism in Einstein‑VED
+
+## Abstract
+It develops the geometry of 3S+T space-time from the Minkowski metric ($ds^2 = -dt^2 + dx^2 + dy^2 + dz^2$) with $c=1$. Velocity $v = ds/dt$ measures the dependence between space and time. It deduces that space emerges from the quadratic difference of relative times ($ds^2 = dt^2 - (dt')^2$). For particles at $v=c$, proper time freezes ($dt' \to 0$, $ds' \to 0$), which explains quantum entanglement as shared geometry: antipodal particles on a wavefront share the same spatiotemporal origin $(t_0, s_0)$. There is no action at a distance or collapse; the function $f$ guarantees causal determinism.
+
+---
+
+# ES_4: Deterministic Derivation of the Proton and R_VED Formula
+
+## Abstract
+It derives the mass and radius of the proton from the wave confinement condition in 3S+T. Every massive particle possesses a frequency and a Compton wavelength ($\lambda_C = h/(mc)$). For a wave to be stably confined, the perimeter must contain an exact number of complete waves: $L = n\lambda_C$. For the proton, stability in 4 dimensions requires $n_{\min}=4$. Thus, the perimeter is $L_p = 4\lambda_p$ and the radius is $R_p = 2\lambda_p/\pi = 2h/(\pi m_p c)$. It numerically calculates $R_p = 0.841235640$ fm, with 99.95% agreement with CODATA 2019. It generalizes the formula $R_{\text{VED}} = nh/(Mc)$ for any confined mass.
+
+---
+
+# ES_5: Theoretical Framework of the Electron and Cooper Pairs
+
+## Abstract
+It describes the electron not as a point particle, but as an extended surface that defines its own orbital. Its minimum geometric closure is $n=137$, associated with the first atomic orbital and the fine structure constant ($\alpha = 1/137$). If confinement is broken, the wave is released as energy. Cooper pairs are explained by the exact geometric bonding of two electron-surfaces to a lattice hole, with a contour $L_{\text{Cooper}} = k \cdot n_{\text{orbital}} \cdot \lambda_e$. Maximum stability is achieved for $k=2$ (minimum for a pair) and first orbitals (irreducible contours). Higher orbitals produce more energetic and less stable pairs.
+
+---
+
+# ES_6: The Neutron: Origin, Internal Structure and Decay
+
+## Abstract
+It describes the neutron as a confined wave with near-exact confinement $n = 4 + \delta$, where $\delta \approx 1.3\times10^{-12}$ is the phase shift causing its instability. It possesses an internal structure of 22 modes (15 spatial, 3 temporal and 4 mixed), geometrically determined by the projection of the 4D contour onto 3D. The free neutron lifetime is calculated as the time needed for the accumulated phase shift to reach a critical value: $\tau_n = 4/(\nu_0 \cdot \delta) \approx 877$ s, in agreement with the experimental value of 879.4 s. The neutron is only stable when bound in a nucleus where the partial closure $n \approx 4$ is restored by proton distribution.
+
+---
+
+# ES_7: Gravity as a Geometric Relation of Radii
+
+## Abstract
+It demonstrates that the universal gravitational constant $G$ is not fundamental and does not require mediating particles. It emerges exclusively from the geometry of confined mass. It defines two radii for the same mass: the VED confinement radius ($R_{\text{VED}} = nh/(Mc)$) and the Schwarzschild radius ($R_{\text{Sch}} = 2GM/c^2$). The mass is the same viewed from both geometries. Equating the masses and solving yields $G(n) = ñc^3/(2nh),\quad ñ=R_{\text{VED}}R_{\text{Sch}}$. For $n=2$ (minimum irreducible stable confinement), the universal $G$ is obtained. For free waves ($n \to \infty$), $G(n) \to 0$, explaining why free energy does not generate gravity. Gravity is an emergent property of the holographic environment.
+
+---
+
+# ES_8: Planck's Constant as a Geometric Relation of Radii
+
+## Abstract
+Just as $G$ emerges from geometry, so does Planck's constant $h$. Starting from the same geometric relation $G(n) = ñc^3/(2nh),\quad ñ=R_{\text{VED}}R_{\text{Sch}}$, we solve for $h = ñc^3/(2nG(n))$. For $n=2$, we obtain the universal value of $h$. It demonstrates that $G$ and $h$ are geometrically inverse and share a common origin in the constant $ñ = R_{\text{VED}} \cdot R_{\text{Sch}}$, which is independent of mass. This leads to the "mass paradox": although the constants do not depend on mass, to calculate their exact numerical value it is necessary to start from a concrete mass (proton, black hole), which acts as a revealer of the underlying geometry.
+
+---
+
+# ES_9: Rigorous Critique of Quantum Mechanics
+
+## Abstract
+It synthesizes the axiomatic critique of quantum mechanics. It establishes that velocity $v = ds/dt$ defines the spatiotemporal dependence, and that for $v \neq 0$ there are no two independent observables (position and momentum). The commutation relation $[\hat{x}, \hat{p}] = ih/(2\pi)$ is a mathematical artifact that presupposes a nonexistent independence. The wave function $\psi$ does not describe reality, but our epistemic knowledge; probability quantifies our ignorance. "Collapse" is an update of knowledge, not a physical change. It concludes that quantum mechanics is an incomplete formalism for describing the internal perspective, and justifies Einstein's position: God does not play dice.
+
+---
+
+# ES_11: Fundamental Geometry of the Universe: Metric ++++, Dual Universe and Geometric Origin of G and ħ
+
+## Abstract
+It develops the fundamental geometry of the universe in $\mathbb{C}^4$ with complex coordinates and metric $ds^2 = dx^2+dy^2+dz^2+dt^2$ (++++). This structure induces a dual universe: real part (observable space) and imaginary part (three-dimensional vector time). Projection onto the real subspace naturally generates the Minkowski metric (-+++), explaining the negative sign of time without postulating it. It defines the radii $R_{\text{VED}}$ and $R_{\text{Sch}}$ and demonstrates that their product $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 2nhG(n)/c^3$ is independent of mass. It deduces that $G$ and $h$ emerge from the same geometric constant $ñ$, and that they are inversely proportional. It introduces the "mass paradox" as a new physical phenomenon.
+
+---
+
+# ES_12: Theory of the Stellar Engine by Collapse of Electron Contours
+
+## Abstract
+It describes the stellar ignition mechanism from the critical pressure of the electron contour. The electron possesses a stable contour with $n=137$. When gravitational pressure in the core of a hydrogen cloud exceeds $P_{\text{crit}} = 1.85\times10^{18}$ Pa, the electron collapses onto the proton ($p + e^- \rightarrow n + \nu_e$), releasing the contour energy ($E_{\text{cont}} = 13.6$ eV). This process generates neutrons and triggers nuclear fusion. The minimum mass of the first stars (Population III) is predicted between $150-300 M_\odot$, a range confirmed by JWST and Gemini. The produced neutron, if it escapes, decays in $\tau_n = 877$ s, guaranteeing the electrical neutrality of the universe. The engine works by hysteresis and gravitational feedback.
+
+---
+
+# ES_13: Proton Magnetic Moment
+
+## Abstract
+It derives the proton magnetic moment from the 22-mode internal structure of the nucleon. It uses the collective coherence $\sqrt{\sum (f_i p_i)^2} = 2.1778$ deduced in ES_14 and the spherical form factor $\kappa = 2/\pi$. It calculates the effective current in a standing wave ($I_{\text{eff}} = ec/(4\lambda_p)$) and the loop area ($A = 4\lambda_p^2/\pi$). It vectorially sums the 22 modes and obtains the first-order $g$ factor: $g_p = 5.546$. It applies a second-order correction based on projection from $\mathbb{C}^4$ and double-loop topology ($n=4=2\times2$), obtaining $\Delta g_p = 0.0397$ and the final value $g_p = 5.5857$, which coincides with the experimental value to 99.998%.
+
+---
+
+# ES_14: The 22 Internal Modes of the Nucleon
+
+## Abstract
+It geometrically deduces the existence of 22 internal modes in the nucleon from the confinement conditions: $n=4$, $v_{\text{tan}}=c$ and $dt'=0$. The modes decompose into 15 spatial (3 dimensions $\times$ 5 subcycles), 3 temporal (projection of internal time onto each axis) and 4 mixed (coupling without energy flow to the exterior). It calculates the coherences ($f=0.95$ for spatial, $f=0.90$ for temporal) and projections ($p_i = |\cos \theta_i|$) of each mode, determined by the orthogonality of the 3S+T phase space. The sum of squares is $\sum (f_i p_i)^2 = 4.739043$ and the collective coherence is $\sqrt{\sum} = 2.1778$. It demonstrates that these 22 modes are the single source of nucleon properties (neutron lifetime, magnetic moment, nuclear interactions).
+
+---
+
+# ES_15: Observational Verification of the Stellar Engine
+
+## Abstract
+It compares the geometric predictions of ES_12 with observational data published between 2021 and 2025 (JWST, Gemini, SPLUS), without using these data for derivation. It confirms the mass of Pop III stars ($150-300 M_\odot$) with quasar ULAS J1342+0928 ($\sim280 M_\odot$) and galaxy LAP1-B. It confirms the existence of second-generation stars with extreme metallicities ($[\text{Fe}/\text{H}] < -4$) such as SPLUS J2104-0049. It confirms the chemical signature of pair-instability supernovae (PISN) with $[\text{Mg}/\text{Fe}] = -1.11$ in ULAS J1342. The critical pressure $P_{\text{crit}}$ explains why dense regions like the Central Molecular Zone do not form stars. It concludes that the framework's predictions are quantitative, falsifiable and independently verified.
+
+---
+
+# ES_16: The Geometry of Quarks
+
+## Abstract
+It reformulates the table of quarks and baryons in geometric terms of vibration planes in 3S+T. It defines three fundamental planes: XT, YT and ZT. A quark is a standing wave in a plane with a temporal orientation ($t \to \text{space}$ gives charge $+2/3$ for XT, $-1/3$ for YT/ZT; the inverse orientation gives antiquarks). Flavors (up, down, strange, charm, top, bottom) are harmonics ($k=1,2,3$) of these fundamental modes. Confinement is not a force, but the impossibility of separating a wave from its inverse temporal direction. Collisions are temporal splittings at $t=t_0$ that reveal the inherent quark-antiquark dipole. The Gell-Mann-Nishijima formula is the trace of temporal orientations.
+
+---
+
+# ES_17: Derivation of Newton's Laws from the Geometry of the Universe
+
+## Abstract
+It demonstrates that Newton's laws are not axioms, but consequences of 3S+T geometry and holography. It introduces the "gravitational trio": two masses and the holographic environment with emergent $G$. The gravitational force $F = G m_1 m_2 / r^2$ results from the superposition of coherences projected by each mass onto the common environment; the inverse square law is a consequence of spherical wave projection in 3D. The second law ($F = ma$) is deduced from the environment's resistance to changing a mass's coherence (inertia). The third law ($\vec{F}_{12} = -\vec{F}_{21}$) is the symmetry of the interaction mediated by the common environment. It concludes that gravity, inertia and action-reaction emerge from a single underlying geometry, without additional postulates.
+
+---
+
+# ES_18: GENESIS: Geometric Cosmology of the Neutron
+
+## Abstract
+It refutes dark energy and dark matter through a complete cosmological model. The universe begins with supermassive black holes in extreme rotation that generate neutrons (and not protons). Primordial neutrons decay in $\tau_n = 877$ s, producing protons and electrons in equal numbers (automatic electrical neutrality) and forming hydrogen. The Dark Ages are the period of gravitational gestation (200-400 million years) until pressure reaches $P_{\text{crit}}$ and Pop III stars ignite. Spiral galaxies form by bipolar ejection from central black holes; Gaia data confirm increasing velocity curves and concentric density waves. The universe has a matter face ($t>t_0$) and an antimatter face ($t<t_0$), resolving the CP asymmetry. There was no primordial nucleosynthesis; heavy elements form in stars.
+
+---
+
+# ES_19: EINSTEIN‑VED FRAMEWORK (Executive Summary)
+
+## Abstract
+This is the executive summary and reference overview of the entire framework. It compiles all fundamental principles, key equations, experimental verifications and the table of documents ES_00 to ES_35. It synthesizes the fundamental metric in $\mathbb{C}^4$, the holographic projection H(2), the confinement condition $n$, the 22 modes, and the derivations of $G$, $h$, $\alpha$, neutron lifetime, magnetic moment and isotope stability. It includes concordance tables with JWST, Gemini, SPLUS and Gaia, as well as predictions for superheavy isotopes, stability islands and the cosmological constant $\Lambda=0$. It serves as an entry point and roadmap for the researcher.
+
+---
+
+# ES_20: Theoretical Basis of Einstein‑VED (Reconciliation of Quantum Mechanics and Relativity)
+
+## Abstract
+It presents the philosophical and epistemic argumentation of the framework. It introduces the thought experiment of the two automated spaceships (A and B) to demonstrate that quantum "collapse" violates the observer non-privilege principle. Probability is ignorance, not a physical property; the wave function does not collapse, but the observer accesses pre-existing information in the particle's proper time. The observer's choice at each event defines their future causal line. It refutes dark matter with Gaia data, showing that dynamic anomalies are due to gravitational propagation delay ($\Delta t = r/c$) and ejections from the galactic center. It vindicates relativistic causality and ontological determinism.
+
+---
+
+# ES_22: Deterministic Geometry of Nucleons and Prediction of Isotope Stability
+
+## Abstract
+It introduces the complete theory of nuclear stability as stability of confined waves. The nucleus is a topological isomorphism of a circle $S^1$ in 4D. Stability requires $n_{\text{total}} = 4$ exactly, where $n_{\text{total}} = (4Z + (4+\delta)N + C(Z,N))/A$. If $n_{\text{total}} \neq 4$, the phase shift $\Delta = |n_{\text{total}} - 4| \cdot \sqrt{22}$ causes decay with lifetime $\tau = 4/(\nu_0 \Delta)$. It derives the universal constant $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 2nhG(n)/c^3$, relating internal and external geometry. It derives the number 137 as the closure of the electron orbital ($2\pi a_0 = 137\lambda_e$). It presents the complete cosmic cycle of matter (black hole $\to$ neutron $\to$ hydrogen $\to$ star $\to$ black hole).
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_24: Isotope Prediction according to Einstein‑VED (es_isotopos Implementation)
+
+## Abstract
+It implements the complete isotope prediction algorithm in executable Python code. It includes functions to calculate $R_{\text{ved}}(Z,N)$, $n_{\text{total}}$, the phase shift $\Delta$, lifetime $\tau$ and decay mode. It validates the model against experimental data for over 24 isotopes (from Be-8 to U-238), achieving errors below 0.1%. It predicts stability islands at $Z=114, 120, 126$ and fine structure within them. The code is available on GitHub and is fully reproducible. The model's accuracy surpasses quantum mechanics in lifetime prediction, with no adjustable parameters.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_25: Rigorous Framework of Confined Waves and Atomic Structure
+
+## Abstract
+It extends the confinement principle to all atomic and molecular structure. Every stable confined wave must satisfy $\Delta \phi_{\text{total}} = 2\pi n$. The first stable electron orbital corresponds to $n=137$, determining the Bohr radius and hydrogen ionization energy. Higher orbitals are generated by increasing $n$ ($n = 138, 139, \dots$), producing increasing radii and energies with decreasing stability. Cooper pairs have a contour $L_{\text{Cooper}} = 2 \cdot n \cdot \lambda_e$. Molecules form when the sum of electron contours from different atoms closes exactly: $\sum_i n_i \lambda_i = 2\pi R_{\text{ved}}^{\text{mol}}$. This principle unifies elementary particles, atoms, molecules and bosonic condensates under the same confined wave geometry.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_26: Stability of Isotopes and Molecules according to Einstein‑VED
+
+## Abstract
+It demonstrates that individually radioactive nuclei can form **stable ensembles** (molecules, crystalline networks) by sharing the phase shift of the 22 internal modes. It calculates the ensemble topological radius $R_{\text{ved}}^{\text{ensemble}}$ and the total phase shift $\Delta_{\text{ensemble}}$. If $\Delta_{\text{ensemble}} < 10^{-15}$, the ensemble is stable even if its components are radioactive. It presents tables of pairs and trios of nuclei (Be-8, C-14, K-40, Ti-44, etc.) that become stable when grouped. It predicts that U$_3$O$_8$ should have a significantly shorter half-life than metallic uranium or UO$_2$, an experimentally falsifiable prediction. It opens the way to creating stable matter from radioactive waste through geometric phase engineering.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_27: Unified Theory of Nuclear Stability (Atoms and Molecules)
+
+## Abstract
+It unifies the treatment of isolated nuclei and molecular systems under a single formalism. It defines the coherence term $C(Z,N)$ according to proton and neutron parity, and the asymmetry factor $\alpha = 0.12$. It presents the equations for the composite system ($Z_{\text{total}}, N_{\text{total}}, A_{\text{total}}$) and the total neutron excess $N_{\text{exceso}}^{\text{total}}$. It calculates the system lifetime as $\tau_{\text{sys}} = 4/(\nu_0^{\text{sys}} \Delta_{\text{sys}})$. It validates the model for metallic uranium, UO$_2$ and U$_3$O$_8$, demonstrating that the molecular environment affects the effective half-life through phase sharing. It provides complete Python code for both implementations (nuclei and molecules).
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_28: Nuclear Stability Results (Tests 1–24)
+
+## Abstract
+It presents the complete verification table of the model's 24 tests. Tests 1-23 are validations against experimental data or qualitative consistency, with errors below 0.1% in all cases with available data. It includes light nuclei (He-4, Li-7, Be-9, B-11), medium nuclei (O-16, Ne-22, Cl-37), magic numbers (Ca-40, Ni-78, Sn-132, Pb-208), heavy nuclei (Pb-208, Th-232, U-238), drip lines (He-8, Li-11), halo nuclei and spontaneous fission (Cf-252, Fm-256). Tests 20, 21 and 24 are new predictions for stability islands at $Z=114, 120, 126$ and fine structure, labeled as falsifiable. The model has zero degrees of freedom.
+
+---
+
+# ES_30: Topological Foundations of the Einstein‑VED Framework
+
+## Abstract
+It explains the topological basis of the framework: the topological isomorphism to a circle $S^1$ in 4D space (3S+T). Every closed contour in 4D is equivalent to a circle by continuous deformation (homeomorphism), regardless of its complexity in 3D. This allows nuclear stability to be studied on the canonical circle, preserving contour length ($L$) and number of cycles ($n$), without knowing the real shape. The universe is a holographic surface H(2) with 2 degrees of freedom; projection from H(2) to 3S+T transforms every contour into an $S^1$ of radius $R_{\text{VED}}$. The proton is the only case where the holographic radius coincides with the observable one, making it a privileged topological probe.
+
+---
+
+# ES_31: On the Sign of Cosmological Redshift (Falsifiable Prediction of Zero Dark Energy)
+
+## Abstract
+It demonstrates that the $\Lambda$CDM model commits a sign error in interpreting expansion. Physical expansion requires $dr/dt > 0$ with $dt > 0$ (toward the future). Cosmology observes $dr/dt > 0$ from the past ($dt < 0$), labeling it as expansion. This sign inversion forces the introduction of $\Lambda$ to compensate. It predicts that the Sandage-Loeb test (redshift drift) will show $\dot{z} < 0$ for all $z$ (negative drift) instead of the changing sign of $\Lambda$CDM. Instruments ESPRESSO, ELT-ANDES and SKA1-mid will decide by 2030. Furthermore, the algebraic derivation of $G$ in Einstein‑VED leaves no degree of freedom for $\Lambda$, so $\Lambda=0$ emerges necessarily. Dark energy does not exist; it is an artifact of a sign error.
+
+---
+
+# ES_32: Objections to the Einstein‑VED Framework (Analysis and Refutation)
+
+## Abstract
+It compiles and refutes the eight most common objections to the framework: lack of formalism, selectivity of evidence, misunderstanding of Bell, ad hoc parameters ($\delta$, $\alpha$, 22 modes), measurement problem, excess of claims, disguised action at a distance, and unjustified $\Lambda=0$. It demonstrates that all are based on misinterpretations or ignorance of the derivation documents (ES_14, ES_24, ES_27, ES_31). It lists legitimate open questions (complex spectroscopy, complete metric, etc.) and distinguishes them from flaws. It concludes that no objection constitutes a known failure of the model, and invites the community to verify the public code and data on GitHub.
+
+---
+
+# ES_33: The Origin of Primordial Supermassive Black Holes (Recognized Limit)
+
+## Abstract
+It explicitly recognizes a limit of the framework: it does not explain the origin of the primordial supermassive black holes from which matter is generated. The framework demonstrates that once they exist, their extreme rotation generates neutrons that trigger all matter, galaxy and star formation. But the creation mechanism of these black holes in the primordial universe is unknown. This limit does not contradict the framework, because the coherence and predictivity of the model do not depend on explaining that origin. The solution to the matter-antimatter (CP) paradox is resolved by temporal symmetry: a universe of matter toward the future and a universe of antimatter toward the past.
+
+---
+
+# ES_34: Open Questions and New Research Avenues
+
+## Abstract
+It lists the open questions the framework suggests as future research avenues. It points out that the proton is the only case where the holographic radius $R_{\text{VED}}$ coincides with the observable radius, making it a topological probe of the holographic universe H(2). It proposes developing the representation theory of the inverse isomorphism ($S^1 \to 3S+T$), complex atomic spectroscopy (multi-electron atoms), complete redshift quantification as $dt \to -dz$, rigorous derivation of Bell from the framework, and research on the origin of primordial black holes. The framework is an open foundation, not a closed system, and each open question is an invitation to the scientific community.
+
+---
+
+# ES_35: The Emergence of Matter from Area Eigenvalues
+
+## Abstract
+It establishes a mathematical correspondence between black hole geometry ($U(Sch)$) and holographic geometry ($U(H)$) through the geometric constant $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 4hG/c^3\quad(n=2)$. Area eigenvalues $A_m \sim m$ ($m \in \mathbb{N}$) in $U(Sch)$ transform into holographic radii $R_{\text{VED},m} \propto 1/\sqrt{m}$ and masses $M_m \propto \sqrt{m}$. The stability condition ($n$ integer) acts as a filter on natural numbers, selecting the values of $m$ that produce stable particles. Natural numbers are the fundamental building blocks of matter; the mass spectrum of the Standard Model could be encoded in these eigenvalues (for example, $m=137$ for the Z boson). Geometry is the only law; natural numbers are its alphabet.
+
+---
+
+# ES_36: Λ = 0 – Geometric Derivation of the Cosmological Constant and its Observational Consequences
+
+## Abstract
+It presents an algebraic derivation of the cosmological constant from the Einstein‑VED framework. By substituting the emergent function $G(n)$ into the Friedmann equations, it demonstrates that the only consistent solution is $\Lambda = 0$. It reinterprets cosmic expansion not as a spatial phenomenon, but as an illusion of temporal projection ($dt \to -dz$). It refutes dark energy and predicts that the redshift drift (Sandage-Loeb test) will be $\dot{z} < 0$ for all $z$, a falsifiable prediction by ESPRESSO, ELT-ANDES and SKA1-mid. It shows that dark matter is unnecessary if gravitational delay ($G \to G(n)$) is incorporated into Newtonian dynamics. It provides the verification Python code.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_37: The Muon as an Exotic Nucleon
+
+## Abstract
+It demonstrates that the muon is not a "heavy electron", but an exotic nucleon with volumetric confinement in 3S+T. Its cycle number, $n_\mu = 2$, is deduced from the geometric constant $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 4hG/c^3\quad(n=2)$. It calculates the confinement radius $R_{\text{VED},\mu} = 3.735\times10^{-15}$ m and the associated Compton wavelength. The geometric imperfection $\varepsilon_\mu = 3.339\times10^{-16}$ gives $n_\mu = 2 - \varepsilon_\mu$. By distributing the phase shift among the 22 internal modes, it obtains $\tau_\mu = 2.1969811\times10^{-6}$ s, in exact agreement with the experimental value (<0.1% error). The muon is a primordial particle of the geometric spectrum $n=2$.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_38: The Confinement Radius $R_{\text{VED}}$ and the Scale of the Universe
+
+## Abstract
+It establishes that the confinement radius $R_{\text{VED}}$ is inversely proportional to mass ($R_{\text{VED}} \propto 1/m$). The lowest mass system (the universe as a whole) therefore possesses the largest possible $R_{\text{VED}}$. By assigning to the total mass of the observable universe ($M_{\text{univ}} = \rho_c \cdot 4\pi R_H^3/3$) a cycle number $n=1$, it calculates $R_{\text{VED},\text{univ}} \approx 1.4\times10^{26}$ m, which exactly coincides with the Hubble radius. This coincidence confirms that $\Lambda = 0$ and that the observed expansion is not spatial, but a temporal projection of $R_{\text{VED}}$ onto 3D space. The universe is the natural limit of wave confinement.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_39: The Anomalous Magnetic Moment of the Muon ($g-2$)
+
+## Abstract
+It calculates the muon's $g$ factor entirely from confinement geometry, without using the Bohr magneton or QED. The magnetic moment is $\mu_\mu = I_\mu \cdot A_\mu$, where $I_\mu = e\nu_\mu/2$ is the effective current and $A_\mu = \pi R_{\text{VED},\mu}^2$ is the loop area. The spin is $S_\mu = n_\mu h/(4\pi) \approx h/(2\pi)$. It obtains $g_\mu = 2.002$. The anomaly $g-2 \approx 0.002$ is not a quantum correction, but the difference between the geometric $g$ factor ($g=2.002$) and that of a point Dirac particle ($g=2$). It confirms that the muon is an exotic nucleon with $n=2$.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_40: The Conservation of the Wave – The Unifying Principle
+
+## Abstract
+It posits the conservation of the wave as the single principle unifying matter, energy and gravity. Mass is a confined wave with finite $n$ (2, 4, 137...); energy is a free wave ($n \to \infty$). Gravity is not generated by energy, but by the minimum closure of the wave ($n=2$); for $n\to\infty$, $G(n)\to0$, explaining why free energy does not curve spacetime. It resolves the ultraviolet catastrophe through the constant $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 4hG/c^3\quad(n=2)$: if the wave is concentrated ($R_{\text{VED}} \to 0$), the gravitational radius $R_{\text{Sch}}$ diverges to maintain the product constant, preventing any divergence. The universe is a self-regulating system of waves.
+
+---
+
+# ES_41: Shaha‑VED – Geometric Ionization Function and the Two Genesis Cycle
+
+## Abstract
+It derives the Shaha‑VED function, a parameter-free ionization function, from first principles of the Einstein‑VED framework. Ionization is a geometric confinement rupture when external pressure exceeds $P_{\text{crit}} = 1.85\times10^{18}$ Pa. The ionization energy is derived from the $k\cdot137$ closure rule for the electron ($k=1$ hydrogen, $k=2$ Cooper pair, $k\to\infty$ free state). It numerically predicts the CMB recombination temperature ($T_{\text{rec}} = 3750$ K), the metal-hydrogen transition pressure in Jupiter ($P = 2.5$ Mbar), and the minimum Pop III star mass ($M_{\text{min}} \approx 150 M_\odot$), with accuracies exceeding 99%. The Two Genesis cycle (recombination $\to$ forced electron capture $\to$ heavy element formation) is entirely determined by geometry.
+
+---
+
+**Radius and constant notation.** The author defines $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, without π, and $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. The circular calculations in this article retain their values by using $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ for the circular radius. Its product with the Schwarzschild radius is the derived quantity $ñ/(2\pi)$, not another constant named ñ. Code example identifiers are retained for compatibility and refer to that circular radius and derived product. For the author’s constant: $G(n)=ñc^3/(2nh)$.
+
+# ES_42: The Universe as a Regulated System – Bridges between Riemann, Black Holes and Confinement
+
+## Abstract
+It establishes bridges between the Riemann Hypothesis (RH), black hole physics and confinement geometry through the universal geometric constant $\tilde{n} = R_{\text{VED}} \cdot R_{\text{Sch}} = 4\ell_p^2$. It demonstrates that RH is a stability condition of spacetime: the non-trivial zeros of $\zeta(s)$ are the equilibrium points of the self-regulating system that is the universe. It presents a holographic analogy where the critical line $\Re(s)=1/2$ is the event horizon, and the constant $\tilde{n}$ is the area quantum connecting both descriptions. It opens six research questions, including the derivation of the GUE distribution of zeros from $\tilde{n}$.
+
+---
+
+# ES_43: The Riemann Hypothesis as a Geometric Consequence of the Universal Constant ñ
+
+## Abstract
+It demonstrates that the Riemann Hypothesis is a direct consequence of the existence of the universal geometric constant $ñ = 4hG/c^3\quad(n=2)$. It defines a topological isomorphism between the confined wave space UH(2D) (stable modes $n \ge 2$) and real spacetime UR(4D) (Bernstein eigenvalues). It constructs the complex function of the universe $UT(s)$ and applies a Möbius transform to project the zeros onto the critical line. It derives the explicit form of the zeros in the VED framework: $s_n = 1/2 + i\cdot(\ell_P/(6\pi c))(-1 + \sqrt{1+12\pi n \ell_P/c})$. RH is proved algebraically and topologically.
+
+---
+
+# ES_44: Complete Proof of the Riemann Hypothesis – Bernstein Operator
+
+## Abstract
+It presents the complete and rigorous proof of the Riemann Hypothesis from 3S+T geometry and the Bernstein operator. It constructs a Hilbert space $\mathcal{H} = L^2(H(2), d\mu)$ and defines the operator $\hat{B} = -d^2/dx^2 + V(x)$, where $V(x)$ is derived from the wave equation in the fundamental metric. It solves the spectral problem via the Bessel equation ($u^2 f'' + u f' + (u^2 - \nu^2)f = 0$) and proves a new theorem: the complex roots of $J_\nu$ force $\Re(\nu) = 1/2$. It establishes the spectral identity $\det(I - \hat{B}^{-s}) = F(s)/\zeta(s)$ and proves the self-adjointness of $\hat{B}$ via the Kato-Rellich theorem. The proof is complete, with no free parameters.
+
+---
+
+# ES_45: Proof of the Riemann Hypothesis from the Topology of Spacetime (3S+T)
+
+## Abstract
+It presents a proof of the Riemann Hypothesis based on the topology of spacetime and the Einstein‑VED framework. It chains five fundamental theorems: (1) matter stability requires $n \in \mathbb{N}$; (2) the quantized geometric constant $P(n) = 2nhG/c^3\quad(G\ \mathrm{fijo})$ connects confinement and gravity; (3) the homeomorphism between UH(2D) and UR(4D); (4) the zeta function is the partition function of the universe; (5) the critical line $\Re(s)=1/2$ is the stability boundary. The proof is verified by a duality via the Laplace transform, where the symmetry $dt \leftrightarrow dt'$ translates to $s \leftrightarrow 1-s$, whose only fixed point is $s=1/2$. RH is a theorem derived from the topology of the cosmos.
+
+---
+
+# ES_46: Document 46 – Revision 2 of the Arithmetic Stability Theorem of the Universe
+
+## Abstract
+It presents revision 2 of the arithmetic stability theorem of the universe. The fundamental metric is the Lorentz-Einstein factorization: $ds^2 = dt^2 - dt'^2$. The stability condition (phase closure) requires $L_n = n\lambda_C$, which defines the stability radius $R_n = n\lambda_C/(2\pi)$. It introduces the universal constant $ñ = R_n \cdot \beta_n$, where $\beta_n$ are the Bernstein eigenvalues. The radial wave equation is $\Psi'' + (1/r)\Psi' + (ñ^2/r^2 - 1/R_n^2)\Psi = 0$. By the Laplace transform, the zeros of the transfer function are $s = 2\pi ñ/(n\lambda_C)$, which fall on $\Re(s)=1/2$. It concludes that reality is arithmetic and the Riemann Hypothesis is a theorem derived from geometry.
+
+---
+
+# ES_47: Document 47 – Executive Summary of the Arithmetic Stability Theorem of the Universe (ES_46)
+
+## Abstract
+This is the executive summary of Document 46. It synthesizes the universal metric $ds^2 = dt^2 - dt'^2$, the stability radius $R_n = n\lambda_C/(2\pi)$, the coupling constant $ñ = R_n \cdot \beta_n$, the Bernstein eigenvalues $\beta_n = 2\pi ñ/(n\lambda_C)$, the confined mode wave equation, and the Laplace zeros $s = 2\pi ñ/(n\lambda_C)$. It establishes that the Riemann critical line $\Re(s) = 1/2$ is the direct consequence of the arithmetic stability of the universe. It reaffirms that the Riemann Hypothesis is true because the universe demands it, and that reality is fundamentally arithmetic. This document serves as a quick guide to the complete theorem.

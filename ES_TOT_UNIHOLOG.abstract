@@ -1,0 +1,325 @@
+# ES_0: EINSTEIN‑VED – El Marco Determinista que Completa el Programa de Einstein
+
+## Resumen
+Este documento fundacional presenta el marco Einstein‑VED como la culminación del programa de Einstein. Establece que la velocidad ($v = ds/dt$) expresa la dependencia fundamental entre el espacio y el tiempo. Propone una métrica compleja fundamental (++++ en $\mathbb{C}^4$) que se proyecta sobre Minkowski (-+++), dando lugar a un universo dual real‑imaginario. Introduce la fuente holográfica H(2) y demuestra que la masa es una onda confinada que satisface un cierre exacto ($2\pi R = n\lambda$), mientras que la energía es una onda libre. Los números primos ($n=2$ para la gravedad, $n=137$ para el electrón) emergen como configuraciones geométricas irreducibles. El programa de Einstein se completa al demostrar que el determinismo es ontológico y la probabilidad es epistémica.
+
+---
+
+# ES_1: Crítica Axiomática al Principio de Incertidumbre de Heisenberg
+
+## Resumen
+Se establece el postulado de que la velocidad expresa la dependencia estructural entre el espacio y el tiempo ($v = ds/dt$). Para $v \neq 0$, el espacio y el tiempo no son ortogonales ni independientes, por lo que la posición y el momento tampoco pueden ser observables independientes. Esta no separabilidad es estructural, no epistémica. El principio de incertidumbre de Heisenberg, al presuponer la independencia de la posición y el momento, conduce a una contradicción axiomática. Se concluye que la incertidumbre no es una propiedad fundamental de la naturaleza, sino una consecuencia de un formalismo que asume un espacio‑tiempo separable; la probabilidad es solo una herramienta para gestionar la ignorancia.
+
+---
+
+# ES_2: Einstein‑VED: Determinismo, Indeterminación y Libre Albedrío
+
+## Resumen
+Distingue entre el contenedor (espacio‑tiempo 3S+T) y el contenido (estados físicos). Define la función $f$ que describe el estado de un punto del espacio‑tiempo: está completamente determinada por su pasado causal para $t<t_0$, pero para $t\ge t_0$, el futuro no está definido desde la perspectiva interna. Demuestra que el universo es ontológicamente determinista (el bloque 3S+T existe en su totalidad), pero la indeterminación y el libre albedrío son reales y epistémicos: somos libres porque ignoramos el futuro, y esa ignorancia protege nuestra capacidad de elección sin violar el determinismo del bloque. El libre albedrío es un regalo de la ignorancia.
+
+---
+
+# ES_3: Geometría 3S+T y Determinismo en Einstein‑VED
+
+## Resumen
+Desarrolla la geometría del espacio‑tiempo 3S+T a partir de la métrica de Minkowski ($ds^2 = -dt^2 + dx^2 + dy^2 + dz^2$) con $c=1$. La velocidad $v = ds/dt$ mide la dependencia entre el espacio y el tiempo. Deduce que el espacio emerge de la diferencia cuadrática de los tiempos relativos ($ds^2 = dt^2 - (dt')^2$). Para partículas a $v=c$, el tiempo propio se congela ($dt' \to 0$, $ds' \to 0$), lo que explica el entrelazamiento cuántico como una geometría compartida: partículas antipodales en un frente de onda comparten el mismo origen espacio‑temporal $(t_0, s_0)$. No hay acción a distancia ni colapso; la función $f$ garantiza el determinismo causal.
+
+---
+
+# ES_4: Deducción Determinista del Protón y Fórmula R_VED
+
+## Resumen
+Deduce la masa y el radio del protón a partir de la condición de confinamiento de ondas en 3S+T. Toda partícula masiva posee una frecuencia y una longitud de onda de Compton ($\lambda_C = h/(mc)$). Para que una onda esté confinada de forma estable, el perímetro debe contener un número exacto de ondas completas: $L = n\lambda_C$. Para el protón, la estabilidad en 4 dimensiones requiere $n_{\min}=4$. Así, el perímetro es $L_p = 4\lambda_p$ y el radio es $R_p = 2\lambda_p/\pi = 2h/(\pi m_p c)$. Calcula numéricamente $R_p = 0.841235640$ fm, con una concordancia del 99.95% con CODATA 2019. Generaliza la fórmula $R_{\text{VED}} = nh/(Mc)$ para toda masa confinada.
+
+---
+
+# ES_5: Marco Teórico del Electrón y los Pares de Cooper
+
+## Resumen
+Describe el electrón no como una partícula puntual, sino como una superficie extendida que define su propia orbital. Su cierre geométrico mínimo es $n=137$, asociado a la primera orbital atómica y a la constante de estructura fina ($\alpha = 1/137$). Si el confinamiento se rompe, la onda se libera como energía. Los pares de Cooper se explican por la unión geométrica exacta de dos electrones‑superficie a un hueco de red, con un contorno $L_{\text{Cooper}} = k \cdot n_{\text{orbital}} \cdot \lambda_e$. La estabilidad máxima se obtiene para $k=2$ (mínimo para un par) y orbitales primeros (contornos irreducibles). Las orbitales superiores producen pares más energéticos y menos estables.
+
+---
+
+# ES_6: El Neutrón: Origen, Estructura Interna y Desintegración
+
+## Resumen
+Describe el neutrón como una onda confinada con un confinamiento casi exacto $n = 4 + \delta$, donde $\delta \approx 1.3\times10^{-12}$ es el desfase que provoca su inestabilidad. Posee una estructura interna de 22 modos (15 espaciales, 3 temporales y 4 mixtos), determinada geométricamente por la proyección del contorno 4D sobre 3D. La vida media del neutrón libre se calcula como el tiempo necesario para que el desfase acumulado alcance un valor crítico: $\tau_n = 4/(\nu_0 \cdot \delta) \approx 877$ s, en acuerdo con el valor experimental de 879.4 s. El neutrón solo es estable cuando está ligado en un núcleo donde el cierre parcial $n \approx 4$ se restaura por la distribución de protones.
+
+---
+
+# ES_7: La Gravedad como Relación Geométrica de Radios
+
+## Resumen
+Demuestra que la constante gravitatoria universal $G$ no es fundamental y no requiere partículas mediadoras. Emerge exclusivamente de la geometría de la masa confinada. Define dos radios para una misma masa: el radio de confinamiento VED ($R_{\text{VED}} = nh/(Mc)$) y el radio de Schwarzschild ($R_{\text{Sch}} = 2GM/c^2$). La masa es la misma vista desde ambas geometrías. Igualando las masas y resolviendo, se obtiene $G(n) = ñc^3/(2nh),\quad ñ=R_{\text{VED}}R_{\text{Sch}}$. Para $n=2$ (confinamiento estable irreducible mínimo), se obtiene la $G$ universal. Para ondas libres ($n \to \infty$), $G(n) \to 0$, lo que explica por qué la energía libre no genera gravedad. La gravedad es una propiedad emergente del entorno holográfico.
+
+---
+
+# ES_8: La Constante de Planck como Relación Geométrica de Radios
+
+## Resumen
+Así como $G$ emerge de la geometría, también lo hace la constante de Planck $h$. Partiendo de la misma relación geométrica $G(n) = ñc^3/(2nh),\quad ñ=R_{\text{VED}}R_{\text{Sch}}$, se despeja $h = ñc^3/(2nG(n))$. Para $n=2$, se obtiene el valor universal de $h$. Demuestra que $G$ y $h$ son geométricamente inversos y comparten un origen común en la constante $ñ = R_{\text{VED}} \cdot R_{\text{Sch}}$, que es independiente de la masa. Esto conduce a la "paradoja de la masa": aunque las constantes no dependen de la masa, para calcular su valor numérico exacto es necesario partir de una masa concreta (protón, agujero negro), que actúa como un revelador de la geometría subyacente.
+
+---
+
+# ES_9: Crítica Rigurosa a la Mecánica Cuántica
+
+## Resumen
+Sintetiza la crítica axiomática a la mecánica cuántica. Establece que la velocidad $v = ds/dt$ define la dependencia espacio‑temporal, y que para $v \neq 0$ no existen dos observables independientes (posición y momento). La relación de conmutación $[\hat{x}, \hat{p}] = ih/(2\pi)$ es un artefacto matemático que presupone una independencia inexistente. La función de onda $\psi$ no describe la realidad, sino nuestro conocimiento epistémico; la probabilidad cuantifica nuestra ignorancia. El "colapso" es una actualización del conocimiento, no un cambio físico. Concluye que la mecánica cuántica es un formalismo incompleto para describir la perspectiva interna, y justifica la posición de Einstein: Dios no juega a los dados.
+
+---
+
+# ES_11: Geometría Fundamental del Universo: Métrica ++++, Universo Dual y Origen Geométrico de G y ħ
+
+## Resumen
+Desarrolla la geometría fundamental del universo en $\mathbb{C}^4$ con coordenadas complejas y métrica $ds^2 = dx^2+dy^2+dz^2+dt^2$ (++++). Esta estructura induce un universo dual: parte real (espacio observable) y parte imaginaria (tiempo vectorial tridimensional). La proyección sobre el subespacio real genera naturalmente la métrica de Minkowski (-+++), explicando el signo negativo del tiempo sin postularlo. Define los radios $R_{\text{VED}}$ y $R_{\text{Sch}}$ y demuestra que su producto $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 2nhG(n)/c^3$ es independiente de la masa. Deduce que $G$ y $h$ emergen de la misma constante geométrica $ñ$, y que son inversamente proporcionales. Introduce la "paradoja de la masa" como un nuevo fenómeno físico.
+
+---
+
+# ES_12: Teoría del Motor Estelar por Colapso de Contornos Electrónicos
+
+## Resumen
+Describe el mecanismo de ignición estelar a partir de la presión crítica del contorno electrónico. El electrón posee un contorno estable con $n=137$. Cuando la presión gravitatoria en el núcleo de una nube de hidrógeno supera $P_{\text{crit}} = 1.85\times10^{18}$ Pa, el electrón colapsa sobre el protón ($p + e^- \rightarrow n + \nu_e$), liberando la energía del contorno ($E_{\text{cont}} = 13.6$ eV). Este proceso genera neutrones y desencadena la fusión nuclear. La masa mínima de las primeras estrellas (Población III) se predice entre $150-300 M_\odot$, horquilla confirmada por JWST y Gemini. El neutrón producido, si escapa, se desintegra en $\tau_n = 877$ s, garantizando la neutralidad eléctrica del universo. El motor funciona por histéresis y realimentación gravitatoria.
+
+---
+
+# ES_13: Momento Magnético del Protón
+
+## Resumen
+Deriva el momento magnético del protón a partir de la estructura interna de 22 modos del nucleón. Utiliza la coherencia colectiva $\sqrt{\sum (f_i p_i)^2} = 2.1778$ deducida en ES_14 y el factor de forma esférico $\kappa = 2/\pi$. Calcula la corriente efectiva en una onda estacionaria ($I_{\text{eff}} = ec/(4\lambda_p)$) y el área de la espira ($A = 4\lambda_p^2/\pi$). Suma vectorialmente los 22 modos y obtiene el factor $g$ de primer orden: $g_p = 5.546$. Aplica una corrección de segundo orden basada en la proyección desde $\mathbb{C}^4$ y la topología de doble vuelta ($n=4=2\times2$), obteniendo $\Delta g_p = 0.0397$ y el valor final $g_p = 5.5857$, que coincide con el valor experimental al 99.998%.
+
+---
+
+# ES_14: Los 22 Modos Internos del Nucleón
+
+## Resumen
+Deduce geométricamente la existencia de 22 modos internos en el nucleón a partir de las condiciones de confinamiento: $n=4$, $v_{\text{tan}}=c$ y $dt'=0$. Los modos se descomponen en 15 espaciales (3 dimensiones $\times$ 5 subciclos), 3 temporales (proyección del tiempo interno sobre cada eje) y 4 mixtos (acoplamiento sin flujo de energía hacia el exterior). Calcula las coherencias ($f=0.95$ para los espaciales, $f=0.90$ para los temporales) y las proyecciones ($p_i = |\cos \theta_i|$) de cada modo, determinadas por la ortogonalidad del espacio de fases 3S+T. La suma de cuadrados es $\sum (f_i p_i)^2 = 4.739043$ y la coherencia colectiva es $\sqrt{\sum} = 2.1778$. Demuestra que estos 22 modos son la fuente única de las propiedades del nucleón (vida media del neutrón, momento magnético, interacciones nucleares).
+
+---
+
+# ES_15: Verificación Observacional del Motor Estelar
+
+## Resumen
+Contrasta las predicciones geométricas de ES_12 con datos observacionales publicados entre 2021 y 2025 (JWST, Gemini, SPLUS), sin utilizar esos datos para la derivación. Confirma la masa de las estrellas Pop III ($150-300 M_\odot$) con el cuásar ULAS J1342+0928 ($\sim280 M_\odot$) y la galaxia LAP1-B. Confirma la existencia de estrellas de segunda generación con metalicidades extremas ($[\text{Fe}/\text{H}] < -4$) como SPLUS J2104-0049. Confirma la firma química de las supernovas de inestabilidad de pares (PISN) con $[\text{Mg}/\text{Fe}] = -1.11$ en ULAS J1342. La presión crítica $P_{\text{crit}}$ explica por qué regiones densas como la Zona Molecular Central no forman estrellas. Concluye que las predicciones del marco son cuantitativas, falseables y verificadas independientemente.
+
+---
+
+# ES_16: La Geometría de los Quarks
+
+## Resumen
+Reformula la tabla de quarks y bariones en términos geométricos de planos de vibración en 3S+T. Define tres planos fundamentales: XT, YT y ZT. Un quark es una onda estacionaria en un plano con una orientación temporal ($t \to \text{espacio}$ da una carga $+2/3$ para XT, $-1/3$ para YT/ZT; la orientación inversa da antiquarks). Los sabores (up, down, strange, charm, top, bottom) son los armónicos ($k=1,2,3$) de estos modos fundamentales. El confinamiento no es una fuerza, sino la imposibilidad de separar una onda de su dirección temporal inversa. Las colisiones son desdoblamientos temporales en $t=t_0$ que revelan el dipolo quark‑antiquark inherente. La fórmula de Gell‑Mann‑Nishijima es la traza de las orientaciones temporales.
+
+---
+
+# ES_17: Deducción de las Leyes de Newton desde la Geometría del Universo
+
+## Resumen
+Demuestra que las leyes de Newton no son axiomas, sino consecuencias de la geometría 3S+T y la holografía. Introduce el "trío gravitatorio": dos masas y el entorno holográfico con $G$ emergente. La fuerza gravitatoria $F = G m_1 m_2 / r^2$ resulta de la superposición de las coherencias proyectadas por cada masa sobre el entorno común; la ley del inverso del cuadrado es una consecuencia de la proyección de ondas esféricas en 3D. La segunda ley ($F = ma$) se deduce de la resistencia del entorno a cambiar la coherencia de una masa (inercia). La tercera ley ($\vec{F}_{12} = -\vec{F}_{21}$) es la simetría de la interacción mediada por el entorno común. Concluye que la gravedad, la inercia y la acción‑reacción emergen de una geometría subyacente única, sin postulados adicionales.
+
+---
+
+# ES_18: GENESIS: Cosmología Geométrica del Neutrón
+
+## Resumen
+Refuta la energía oscura y la materia oscura mediante un modelo cosmológico completo. El universo comienza con agujeros negros supermasivos en rotación extrema que generan neutrones (y no protones). Los neutrones primordiales se desintegran en $\tau_n = 877$ s, produciendo protones y electrones en igual número (neutralidad eléctrica automática) y formando hidrógeno. Las Edades Oscuras son el período de gestación gravitatoria (200‑400 millones de años) hasta que la presión alcanza $P_{\text{crit}}$ y las estrellas Pop III se encienden. Las galaxias espirales se forman por eyección bipolar desde los agujeros negros centrales; los datos de Gaia confirman curvas de velocidad crecientes y ondas de densidad concéntricas. El universo tiene una cara materia ($t>t_0$) y una cara antimateria ($t<t_0$), resolviendo la asimetría CP. No hubo nucleosíntesis primordial; los elementos pesados se forman en las estrellas.
+
+---
+
+# ES_19: MARCO EINSTEIN‑VED (Resumen Ejecutivo)
+
+## Resumen
+Es el resumen ejecutivo y la visión general de referencia de todo el marco. Recopila todos los principios fundamentales, las ecuaciones clave, las verificaciones experimentales y la tabla de documentos ES_00 a ES_35. Sintetiza la métrica fundamental en $\mathbb{C}^4$, la proyección holográfica H(2), la condición de confinamiento $n$, los 22 modos, y las derivaciones de $G$, $h$, $\alpha$, la vida media del neutrón, el momento magnético y la estabilidad de los isótopos. Incluye tablas de concordancia con JWST, Gemini, SPLUS y Gaia, así como predicciones para isótopos superl pesados, islas de estabilidad y la constante cosmológica $\Lambda=0$. Sirve como punto de entrada y hoja de ruta para el investigador.
+
+---
+
+# ES_20: Base Teórica de Einstein‑VED (Reconciliación de la Mecánica Cuántica y la Relatividad)
+
+## Resumen
+Presenta la argumentación filosófica y epistémica del marco. Introduce el experimento mental de las dos naves automatizadas (A y B) para demostrar que el "colapso" cuántico viola el principio de no privilegio del observador. La probabilidad es ignorancia, no una propiedad física; la función de onda no colapsa, sino que el observador accede a información preexistente en el tiempo propio de la partícula. La elección del observador en cada evento define su línea causal futura. Refuta la materia oscura con los datos de Gaia, mostrando que las anomalías dinámicas se deben al retardo de propagación gravitatoria ($\Delta t = r/c$) y a las eyecciones desde el centro galáctico. Reivindica la causalidad relativista y el determinismo ontológico.
+
+---
+
+# ES_22: Geometría Determinista de los Nucleones y Predicción de la Estabilidad de los Isótopos
+
+## Resumen
+Introduce la teoría completa de la estabilidad nuclear como estabilidad de ondas confinadas. El núcleo es un isomorfismo topológico de un círculo $S^1$ en 4D. La estabilidad requiere $n_{\text{total}} = 4$ exacto, donde $n_{\text{total}} = (4Z + (4+\delta)N + C(Z,N))/A$. Si $n_{\text{total}} \neq 4$, el desfase $\Delta = |n_{\text{total}} - 4| \cdot \sqrt{22}$ provoca la desintegración con una vida media $\tau = 4/(\nu_0 \Delta)$. Deduce la constante universal $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 2nhG(n)/c^3$, que relaciona la geometría interna y externa. Deriva el número 137 como el cierre de la orbital electrónica ($2\pi a_0 = 137\lambda_e$). Presenta el ciclo cosmológico completo de la materia (agujero negro $\to$ neutrón $\to$ hidrógeno $\to$ estrella $\to$ agujero negro).
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_24: Predicción de Isótopos según Einstein‑VED (Implementación es_isotopos)
+
+## Resumen
+Implementa el algoritmo completo de predicción de isótopos en código Python ejecutable. Incluye funciones para calcular $R_{\text{ved}}(Z,N)$, $n_{\text{total}}$, el desfase $\Delta$, la vida media $\tau$ y el modo de desintegración. Valida el modelo frente a datos experimentales de más de 24 isótopos (desde Be‑8 hasta U‑238), obteniendo errores inferiores al 0.1%. Predice islas de estabilidad en $Z=114, 120, 126$ y una estructura fina dentro de ellas. El código está disponible en GitHub y es totalmente reproducible. La precisión del modelo supera a la de la mecánica cuántica en la predicción de vidas medias, sin parámetros ajustables.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_25: Marco Riguroso de Ondas Confinadas y Estructura Atómica
+
+## Resumen
+Extiende el principio de confinamiento a toda la estructura atómica y molecular. Toda onda confinada estable debe satisfacer $\Delta \phi_{\text{total}} = 2\pi n$. La primera orbital electrónica estable corresponde a $n=137$, determinando el radio de Bohr y la energía de ionización del hidrógeno. Las orbitales superiores se generan aumentando $n$ ($n = 138, 139, \dots$), produciendo radios y energías crecientes con estabilidad decreciente. Los pares de Cooper tienen un contorno $L_{\text{Cooper}} = 2 \cdot n \cdot \lambda_e$. Las moléculas se forman cuando la suma de contornos de electrones de diferentes átomos se cierra exactamente: $\sum_i n_i \lambda_i = 2\pi R_{\text{ved}}^{\text{mol}}$. Este principio unifica partículas elementales, átomos, moléculas y condensados bosónicos bajo la misma geometría de ondas confinadas.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_26: Estabilidad de Isótopos y Moléculas según Einstein‑VED
+
+## Resumen
+Demuestra que núcleos radiactivos individuales pueden formar **conjuntos estables** (moléculas, redes cristalinas) compartiendo el desfase de los 22 modos internos. Calcula el radio topológico del conjunto $R_{\text{ved}}^{\text{ensemble}}$ y el desfase total $\Delta_{\text{ensemble}}$. Si $\Delta_{\text{ensemble}} < 10^{-15}$, el conjunto es estable incluso si sus componentes son radiactivos. Presenta tablas de pares y tríos de núcleos (Be‑8, C‑14, K‑40, Ti‑44, etc.) que se vuelven estables al agruparse. Predice que el U$_3$O$_8$ debería tener una vida media significativamente más corta que el uranio metálico o el UO$_2$, una predicción experimentalmente falseable. Abre la vía a la creación de materia estable a partir de residuos radiactivos mediante ingeniería de fase geométrica.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_27: Teoría Unificada de la Estabilidad Nuclear (Átomos y Moléculas)
+
+## Resumen
+Unifica el tratamiento de núcleos aislados y sistemas moleculares bajo un formalismo único. Define el término de coherencia $C(Z,N)$ según la paridad de protones y neutrones, y el factor de asimetría $\alpha = 0.12$. Presenta las ecuaciones para el sistema compuesto ($Z_{\text{total}}, N_{\text{total}}, A_{\text{total}}$) y el exceso total de neutrones $N_{\text{exceso}}^{\text{total}}$. Calcula la vida media del sistema como $\tau_{\text{sys}} = 4/(\nu_0^{\text{sys}} \Delta_{\text{sys}})$. Valida el modelo para el uranio metálico, UO$_2$ y U$_3$O$_8$, demostrando que el entorno molecular afecta la vida media efectiva mediante el compartimento de fase. Proporciona código Python completo para ambas implementaciones (núcleos y moléculas).
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_28: Resultados de Estabilidad Nuclear (Tests 1–24)
+
+## Resumen
+Presenta la tabla de verificación completa de los 24 tests del modelo. Los tests 1‑23 son validaciones frente a datos experimentales o consistencia cualitativa, con errores inferiores al 0.1% en todos los casos con datos disponibles. Incluye núcleos ligeros (He‑4, Li‑7, Be‑9, B‑11), medios (O‑16, Ne‑22, Cl‑37), números mágicos (Ca‑40, Ni‑78, Sn‑132, Pb‑208), núcleos pesados (Pb‑208, Th‑232, U‑238), líneas de goteo (He‑8, Li‑11), núcleos halo y fisión espontánea (Cf‑252, Fm‑256). Los tests 20, 21 y 24 son nuevas predicciones para islas de estabilidad en $Z=114, 120, 126$ y una estructura fina, etiquetadas como falseables. El modelo tiene cero grados de libertad.
+
+---
+
+# ES_30: Fundamentos Topológicos del Marco Einstein‑VED
+
+## Resumen
+Explica la base topológica del marco: el isomorfismo topológico a un círculo $S^1$ en el espacio 4D (3S+T). Todo contorno cerrado en 4D es equivalente a un círculo mediante deformación continua (homeomorfismo), sea cual sea su complejidad en 3D. Esto permite estudiar la estabilidad nuclear en el círculo canónico, preservando la longitud del contorno ($L$) y el número de ciclos ($n$), sin conocer la forma real. El universo es una superficie holográfica H(2) con 2 grados de libertad; la proyección de H(2) a 3S+T transforma todo contorno en un $S^1$ de radio $R_{\text{VED}}$. El protón es el único caso donde el radio holográfico coincide con el observable, lo que lo convierte en una sonda topológica privilegiada.
+
+---
+
+# ES_31: Sobre el Signo del Redshift Cosmológico (Predicción Falseable de Energía Oscura Nula)
+
+## Resumen
+Demuestra que el modelo $\Lambda$CDM comete un error de signo al interpretar la expansión. La expansión física requiere $dr/dt > 0$ con $dt > 0$ (hacia el futuro). La cosmología observa $dr/dt > 0$ desde el pasado ($dt < 0$), etiquetándolo como expansión. Esta inversión de signo fuerza la introducción de $\Lambda$ para compensar. Predice que el test de Sandage‑Loeb (deriva del redshift) mostrará $\dot{z} < 0$ para todo $z$ (deriva negativa) en lugar del signo cambiante de $\Lambda$CDM. Los instrumentos ESPRESSO, ELT‑ANDES y SKA1‑mid decidirán antes de 2030. Además, la derivación algebraica de $G$ en Einstein‑VED no deja ningún grado de libertad para $\Lambda$, por lo que $\Lambda=0$ emerge necesariamente. La energía oscura no existe; es un artefacto de un error de signo.
+
+---
+
+# ES_32: Objeciones al Marco Einstein‑VED (Análisis y Refutación)
+
+## Resumen
+Recopila y refuta las ocho objeciones más comunes al marco: falta de formalismo, selectividad de las pruebas, incomprensión de Bell, parámetros ad hoc ($\delta$, $\alpha$, 22 modos), problema de la medida, exceso de afirmaciones, acción a distancia encubierta y $\Lambda=0$ no justificado. Demuestra que todas se basan en interpretaciones erróneas o en el desconocimiento de los documentos de derivación (ES_14, ES_24, ES_27, ES_31). Enumera las preguntas abiertas legítimas (espectroscopia compleja, métrica completa, etc.) y las distingue de los defectos. Concluye que ninguna objeción constituye un fallo conocido del modelo, e invita a la comunidad a verificar el código y los datos públicos en GitHub.
+
+---
+
+# ES_33: El Origen de los Agujeros Negros Supermasivos Primordiales (Límite Reconocido)
+
+## Resumen
+Reconoce explícitamente un límite del marco: no explica el origen de los agujeros negros supermasivos primordiales a partir de los cuales se genera la materia. El marco demuestra que, una vez que existen, su rotación extrema genera neutrones que desencadenan toda la formación de materia, galaxias y estrellas. Pero el mecanismo de creación de estos agujeros negros en el universo primordial es desconocido. Este límite no contradice el marco, porque la coherencia y la predictividad del modelo no dependen de la explicación de ese origen. La solución a la paradoja materia‑antimateria (CP) se resuelve por simetría temporal: un universo de materia hacia el futuro y un universo de antimateria hacia el pasado.
+
+---
+
+# ES_34: Preguntas Abiertas y Nuevas Vías de Investigación
+
+## Resumen
+Enumera las preguntas abiertas que el marco sugiere como futuras vías de investigación. Señala que el protón es el único caso donde el radio holográfico $R_{\text{VED}}$ coincide con el radio observable, lo que lo convierte en una sonda topológica del universo holográfico H(2). Propone desarrollar la teoría de representaciones del isomorfismo inverso ($S^1 \to 3S+T$), la espectroscopia atómica compleja (átomos multi electrónicos), la cuantificación completa del redshift como $dt \to -dz$, la derivación rigurosa de Bell desde el marco, y la investigación sobre el origen de los agujeros negros primordiales. El marco es una fundación abierta, no un sistema cerrado, y cada pregunta abierta es una invitación a la comunidad científica.
+
+---
+
+# ES_35: La Emergencia de la Materia a partir de los Autovalores de Área
+
+## Resumen
+Establece una correspondencia matemática entre la geometría del agujero negro ($U(Sch)$) y la geometría holográfica ($U(H)$) mediante la constante geométrica $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 4hG/c^3\quad(n=2)$. Los autovalores de área $A_m \sim m$ ($m \in \mathbb{N}$) en $U(Sch)$ se transforman en radios holográficos $R_{\text{VED},m} \propto 1/\sqrt{m}$ y en masas $M_m \propto \sqrt{m}$. La condición de estabilidad ($n$ entero) actúa como un filtro sobre los números naturales, seleccionando los valores de $m$ que producen partículas estables. Los números naturales son los ladrillos fundamentales de la materia; el espectro de masas del Modelo Estándar podría estar codificado en estos autovalores (por ejemplo, $m=137$ para el bosón Z). La geometría es la única ley; los números naturales son su alfabeto.
+
+---
+
+# ES_36: Λ = 0 – Derivación Geométrica de la Constante Cosmológica y sus Consecuencias Observacionales
+
+## Resumen
+Presenta una derivación algebraica de la constante cosmológica a partir del marco Einstein‑VED. Al sustituir la función emergente $G(n)$ en las ecuaciones de Friedmann, demuestra que la única solución coherente es $\Lambda = 0$. Reinterpreta la expansión cósmica no como un fenómeno espacial, sino como una ilusión de proyección temporal ($dt \to -dz$). Refuta la energía oscura y predice que la deriva del corrimiento al rojo (test de Sandage‑Loeb) será $\dot{z} < 0$ para todo $z$, una predicción falseable mediante ESPRESSO, ELT‑ANDES y SKA1‑mid. Demuestra que la materia oscura es innecesaria si se incorpora el retardo gravitacional ($G \to G(n)$) en la dinámica newtoniana. Proporciona el código Python de verificación.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_37: El Muón como Nucleón Exótico
+
+## Resumen
+Demuestra que el muón no es un "electrón pesado", sino un nucleón exótico con confinamiento volumétrico en 3S+T. Su número de ciclos, $n_\mu = 2$, se deduce de la constante geométrica $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 4hG/c^3\quad(n=2)$. Calcula el radio de confinamiento $R_{\text{VED},\mu} = 3.735\times10^{-15}$ m y la longitud de onda de Compton asociada. La imperfección geométrica $\varepsilon_\mu = 3.339\times10^{-16}$ da $n_\mu = 2 - \varepsilon_\mu$. Al repartir el desfase entre los 22 modos internos, obtiene $\tau_\mu = 2.1969811\times10^{-6}$ s, en concordancia exacta con el valor experimental (<0.1% de error). El muón es una partícula primordial del espectro geométrico $n=2$.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_38: El Radio de Confinamiento $R_{\text{VED}}$ y la Escala del Universo
+
+## Resumen
+Establece que el radio de confinamiento $R_{\text{VED}}$ es inversamente proporcional a la masa ($R_{\text{VED}} \propto 1/m$). El sistema de menor masa posible (el universo en su conjunto) posee, por tanto, el mayor $R_{\text{VED}}$ posible. Al asignar a la masa total del universo observable ($M_{\text{univ}} = \rho_c \cdot 4\pi R_H^3/3$) un número de ciclos $n=1$, calcula $R_{\text{VED},\text{univ}} \approx 1.4\times10^{26}$ m, que coincide exactamente con el radio de Hubble. Esta coincidencia confirma que $\Lambda = 0$ y que la expansión observada no es espacial, sino una proyección temporal de $R_{\text{VED}}$ sobre el espacio 3D. El universo es el límite natural del confinamiento ondulatorio.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_39: El Momento Magnético Anómalo del Muón ($g-2$)
+
+## Resumen
+Calcula el factor $g$ del muón íntegramente desde la geometría del confinamiento, sin utilizar el magnetón de Bohr ni la QED. El momento magnético es $\mu_\mu = I_\mu \cdot A_\mu$, donde $I_\mu = e\nu_\mu/2$ es la corriente efectiva y $A_\mu = \pi R_{\text{VED},\mu}^2$ el área de la espira. El espín es $S_\mu = n_\mu h/(4\pi) \approx h/(2\pi)$. Obtiene $g_\mu = 2.002$. La anomalía $g-2 \approx 0.002$ no es una corrección cuántica, sino la diferencia entre el factor $g$ geométrico ($g=2.002$) y el de una partícula puntual de Dirac ($g=2$). Confirma que el muón es un nucleón exótico con $n=2$.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_40: La Conservación de la Onda – Principio Unificador
+
+## Resumen
+Plantea la conservación de la onda como principio único que unifica materia, energía y gravedad. La masa es una onda confinada con $n$ finito (2, 4, 137...); la energía es una onda libre ($n \to \infty$). La gravedad no es generada por la energía, sino por el cierre mínimo de la onda ($n=2$); para $n\to\infty$, $G(n)\to0$, explicando por qué la energía libre no curva el espacio‑tiempo. Resuelve la catástrofe ultravioleta mediante la constante $ñ = R_{\text{VED}} \cdot R_{\text{Sch}} = 4hG/c^3\quad(n=2)$: si se concentra la onda ($R_{\text{VED}} \to 0$), el radio gravitatorio $R_{\text{Sch}}$ diverge para mantener el producto constante, impidiendo cualquier divergencia. El universo es un sistema autorregulado de ondas.
+
+---
+
+# ES_41: Shaha‑VED – Función de Ionización Geométrica y Ciclo de las Dos Génesis
+
+## Resumen
+Deriva la función de Shaha‑VED, una función de ionización sin parámetros, a partir de los primeros principios del marco Einstein‑VED. La ionización es una ruptura de confinamiento geométrico cuando la presión externa supera $P_{\text{crit}} = 1.85\times10^{18}$ Pa. La energía de ionización se deriva de la regla de cierre $k\cdot137$ para el electrón ($k=1$ hidrógeno, $k=2$ par de Cooper, $k\to\infty$ estado libre). Predice numéricamente la temperatura de recombinación del CMB ($T_{\text{rec}} = 3750$ K), la presión de transición metal‑hidrógeno en Júpiter ($P = 2.5$ Mbar), y la masa mínima de las estrellas Pop III ($M_{\text{min}} \approx 150 M_\odot$), con precisiones superiores al 99%. El ciclo de las Dos Génesis (recombinación $\to$ captura electrónica forzada $\to$ formación de elementos pesados) está enteramente determinado por la geometría.
+
+---
+
+**Notación de radios y constante.** La definición del autor es $R_{\mathrm{VED}}=nh/(Mc)=n\lambda$, sin π, y $ñ=R_{\mathrm{VED}}R_{\mathrm{Sch}}=2nhG(n)/c^3$. Los cálculos circulares de este artículo se conservan usando $r_{\mathrm{VED}}=R_{\mathrm{VED}}/(2\pi)$ para el radio de la circunferencia. Por eso su producto con el radio de Schwarzschild es la cantidad derivada $ñ/(2\pi)$, no otra constante llamada ñ. Los identificadores de los ejemplos de código se conservan por compatibilidad y designan ese radio circular y ese producto derivado. Para la constante del autor: $G(n)=ñc^3/(2nh)$.
+
+# ES_42: El Universo como Sistema Regulado – Puentes entre Riemann, Agujeros Negros y Confinamiento
+
+## Resumen
+Establece puentes entre la Hipótesis de Riemann (HR), la física de agujeros negros y la geometría del confinamiento mediante la constante geométrica universal $\tilde{n} = R_{\text{VED}} \cdot R_{\text{Sch}} = 4\ell_p^2$. Demuestra que la HR es una condición de estabilidad del espacio‑tiempo: los ceros no triviales de $\zeta(s)$ son los puntos de equilibrio del sistema autorregulado que es el universo. Presenta una analogía holográfica donde la línea crítica $\Re(s)=1/2$ es el horizonte de sucesos, y la constante $\tilde{n}$ es el cuanto de área que conecta ambas descripciones. Abre seis preguntas de investigación, entre ellas la derivación de la distribución GUE de los ceros a partir de $\tilde{n}$.
+
+---
+
+# ES_43: La Hipótesis de Riemann como Consecuencia Geométrica de la Constante Universal ñ
+
+## Resumen
+Demuestra que la Hipótesis de Riemann es una consecuencia directa de la existencia de la constante geométrica universal $ñ = 4hG/c^3\quad(n=2)$. Define un isomorfismo topológico entre el espacio de ondas confinadas UH(2D) (modos estables $n \ge 2$) y el espacio‑tiempo real UR(4D) (autovalores de Bernstein). Construye la función compleja del universo $UT(s)$ y aplica una transformada de Möbius para proyectar los ceros sobre la línea crítica. Deduce la forma explícita de los ceros en el marco VED: $s_n = 1/2 + i\cdot(\ell_P/(6\pi c))(-1 + \sqrt{1+12\pi n \ell_P/c})$. La HR queda probada algebraica y topológicamente.
+
+---
+
+# ES_44: Demostración Completa de la Hipótesis de Riemann – Operador de Bernstein
+
+## Resumen
+Presenta la demostración completa y rigurosa de la Hipótesis de Riemann desde la geometría 3S+T y el operador de Bernstein. Construye un espacio de Hilbert $\mathcal{H} = L^2(H(2), d\mu)$ y define el operador $\hat{B} = -d^2/dx^2 + V(x)$, donde $V(x)$ se deriva de la ecuación de ondas en la métrica fundamental. Resuelve el problema espectral mediante la ecuación de Bessel ($u^2 f'' + u f' + (u^2 - \nu^2)f = 0$) y demuestra un nuevo teorema: las raíces complejas de $J_\nu$ fuerzan $\Re(\nu) = 1/2$. Establece la identidad espectral $\det(I - \hat{B}^{-s}) = F(s)/\zeta(s)$ y prueba la autoadjunción de $\hat{B}$ mediante el teorema de Kato‑Rellich. La demostración es completa, sin parámetros libres.
+
+---
+
+# ES_45: Demostración de la Hipótesis de Riemann desde la Topología del Espacio‑Tiempo (3S+T)
+
+## Resumen
+Presenta una demostración de la Hipótesis de Riemann basada en la topología del espacio‑tiempo y el marco Einstein‑VED. Encadena cinco teoremas fundamentales: (1) la estabilidad de la materia exige $n \in \mathbb{N}$; (2) la constante geométrica cuantizada $P(n) = 2nhG/c^3\quad(G\ \mathrm{fijo})$ conecta confinamiento y gravedad; (3) el homeomorfismo entre UH(2D) y UR(4D); (4) la función zeta es la función de partición del universo; (5) la línea crítica $\Re(s)=1/2$ es la frontera de estabilidad. La demostración se verifica mediante una dualidad a través de la transformada de Laplace, donde la simetría $dt \leftrightarrow dt'$ se traduce en $s \leftrightarrow 1-s$, cuyo único punto fijo es $s=1/2$. La HR es un teorema derivado de la topología del cosmos.
+
+---
+
+# ES_46: Documento 46 – Revisión 2 del Teorema de Estabilidad Aritmética del Universo
+
+## Resumen
+Presenta la revisión 2 del teorema de estabilidad aritmética del universo. La métrica fundamental es la factorización de Lorentz‑Einstein: $ds^2 = dt^2 - dt'^2$. La condición de estabilidad (cierre de fase) exige $L_n = n\lambda_C$, lo que define el radio de estabilidad $R_n = n\lambda_C/(2\pi)$. Introduce la constante universal $ñ = R_n \cdot \beta_n$, donde $\beta_n$ son los autovalores de Bernstein. La ecuación de ondas radial es $\Psi'' + (1/r)\Psi' + (ñ^2/r^2 - 1/R_n^2)\Psi = 0$. Mediante la transformada de Laplace, los ceros de la función de transferencia son $s = 2\pi ñ/(n\lambda_C)$, que caen sobre $\Re(s)=1/2$. Concluye que la realidad es aritmética y que la hipótesis de Riemann es un teorema derivado de la geometría.
+
+---
+
+# ES_47: Documento 47 – Resumen Ejecutivo del Teorema de Estabilidad Aritmética del Universo (ES_46)
+
+## Resumen
+Es el resumen ejecutivo del Documento 46. Sintetiza la métrica universal $ds^2 = dt^2 - dt'^2$, el radio de estabilidad $R_n = n\lambda_C/(2\pi)$, la constante de acoplamiento $ñ = R_n \cdot \beta_n$, los autovalores de Bernstein $\beta_n = 2\pi ñ/(n\lambda_C)$, la ecuación de ondas de los modos confinados, y los ceros de Laplace $s = 2\pi ñ/(n\lambda_C)$. Establece que la recta crítica de Riemann $\Re(s) = 1/2$ es la consecuencia directa de la estabilidad aritmética del universo. Reafirma que la hipótesis de Riemann es cierta porque el universo así lo exige, y que la realidad es fundamentalmente aritmética. Este documento sirve como guía rápida para el teorema completo.

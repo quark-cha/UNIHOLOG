@@ -1,0 +1,28 @@
+c|Speed of light in vacuum. In natural units, c=1, unifying space and time.
+Planck constant|Constant h discovered by Max Planck in 1900. Relates energy and frequency (E=hν). In VED theory, it is part of the universal geometric constant Ñ.
+gravitational constant|Constant G that appears in the universal law of gravitation. In VED, it emerges from the n=2 case as G = (c³/4ħ)Ñ.
+spacetime dependence|Fundamental principle: velocity v=ds/dt expresses the degree of dependence between space and time. For v≠0 they are not independent.
+determinism|Principle that every event is completely determined by its causal past. In VED, the universe seen from outside is perfectly deterministic.
+entanglement|Quantum phenomenon where particles share correlations. In VED, it is a consequence of sharing the same spacetime origin (t₀, s₀) in a wavefront.
+proper spacetime|Reference frame of a particle where its proper time does not flow (dt'→0) and it remains anchored to its creation instant t₀.
+function f|Function that describes the state of a point (x,y,z,t₀). It is defined for the past (t<t₀) and undefined for the future from the internal perspective.
+G|Universal gravitational constant. In VED, it is a manifestation in GH(1) of the fundamental n=2 case of the holographic surface.
+GH(1)|4D projection (3 spatial + 1 temporal) of the GH(2) holographic surface. It is the spacetime we inhabit.
+GH(2)|2D projecting holographic surface. It is the fundamental source of reality, without time, governed by the universal constant Ñ.
+h|Planck constant. Discovered by Max Planck in 1900, prior to quantum mechanics. In VED, it is part of the universal geometric constant Ñ.
+holography|Principle by which all information of 4D spacetime is contained on a 2D surface. In VED, GH(2) projects GH(1) isomorphically.
+indeterminacy|Perception of uncertainty from within time. In VED, it is epistemic (ignorance of the future), not ontological. Heisenberg's principle is a consequence of the formalism, not a fundamental law.
+holographic isomorphism|Structural relation between GH(2) and GH(1) that preserves eigenvalues and the universal constant Ñ. It is not a coordinate transformation but a projection.
+free will|Capacity to choose from t₀ because the future is inaccessible. If the future were known, it would be predetermined and there would be no freedom.
+confinement mode|Integer n indicating how many complete wavelengths fit into the confinement perimeter (L=nλ). It is geometric, not quantum.
+ñ|Universal geometric constant Ñ = 4ħG/c³ = 4 × (Planck area). Connects gravity and quantum theory. It is the fundamental constant of nature.
+confined wave|Spacetime vibration that folds back onto itself forming a closed loop. Constitutes matter (mass). Satisfies L=nλ.
+free wave|Spacetime vibration that travels without confinement. Constitutes radiant energy (photons). Corresponds to the case n→∞.
+uncertainty principle|Heisenberg's theorem. In VED, it is not a fundamental law but a consequence of the formalism that presupposes separable space and time.
+probability|In VED, it is not a physical property of nature. It is a measure of epistemic ignorance of the observer located at t₀.
+projection|Operation by which GH(2) generates GH(1). It is not a coordinate transformation but a structural isomorphism that preserves invariants.
+proton|Stable particle with 3D volumetric confinement. Its mode number is n=4. Its radius is calculated exactly as R_p = 4λ_p/(2π) ≈ 0.841 fm.
+R_s|Schwarzschild radius. Gravitational limit of an object of mass m: R_s = 2Gm/c².
+R_VED|Confinement radius of a stable wave. Satisfies R_VED = nħ/(mc). For the proton n=4, for the electron n≈137.
+proper time|Time measured in the particle's reference frame. For particles at speed c, dt'→0 and they remain anchored to t₀.
+velocity|Measure of the dependence between space and time: v=ds/dt. For v=0 they are independent; for v=c they are indistinguishable.

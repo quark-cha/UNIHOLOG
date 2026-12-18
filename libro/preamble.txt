@@ -1,0 +1,15 @@
+% preamble.tex
+\usepackage{bookmark}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup[figure]{labelfont=bf, justification=centering}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={El Sueño Geométrico de Einstein},
+    pdfauthor={Víctor Estrada Díaz},
+    bookmarksopen=true
+}

@@ -1,0 +1,217 @@
+{
+  "generated_on": "2026-10-19T22:13:31.673052+00:00",
+  "languages": [
+    "EN",
+    "FR"
+  ],
+  "scope": "editorial translation only; no formal evaluation or publication",
+  "demuestra_unchanged_files": 97,
+  "documents": [
+    {
+      "source": "ES_52_Maquina_V_UNIHOLOG.md",
+      "translation": "EN_52_Maquina_V_UNIHOLOG.md",
+      "language": "EN",
+      "source_sha256": "8c5108a96015aa8461cc1b518d1fa57aef5fd31f000ab287edb9c8b8e33272dc",
+      "translation_sha256": "68903340897e7d0a4feb5d53aa4898d5abe06a3aa71087ba7206c50c875d85a2",
+      "formula_count": 243,
+      "sections": 65,
+      "same_language_links": 5,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "2b64c53d301f7a590b7a58d0d95e240dc1bc53e1835c11662f95ca2edc1b5212",
+        ".pdf": "0c8ab23583a11e5349d4fb848c015c7b18c45692525258e5e12c85ebbac6b409"
+      }
+    },
+    {
+      "source": "ES_52_Laminas_Q_V.md",
+      "translation": "EN_52_Laminas_Q_V.md",
+      "language": "EN",
+      "source_sha256": "34dcff4cb156b2d635e051cdf1979df3738869e90079f413dcb0efb8dcd84eda",
+      "translation_sha256": "215430f878f477f83450a200394cb97b446eaedbc5e33279c0a545de66f28168",
+      "formula_count": 83,
+      "sections": 18,
+      "same_language_links": 5,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "96c66044e6a4ee010c09825218f8778e17524007c43d7493918358fc2f73db57",
+        ".pdf": "1b83d76b23fd44818a14f97e00dcd4a5e1cc06221459a83a472505241d04a8b1"
+      }
+    },
+    {
+      "source": "Traductores_V/ES_52_Traductores_y_compiladores_de_V.md",
+      "translation": "EN_52_Traductores_y_compiladores_de_V.md",
+      "language": "EN",
+      "source_sha256": "9adefe7aae82ceff897460f7a9ede38dd23ea82565dbafe21cbba3a0a8f97294",
+      "translation_sha256": "1932cb1231101b52b157bd0910a4b50145d307a12bceb52c7350977fc17d0fa3",
+      "formula_count": 5,
+      "sections": 14,
+      "same_language_links": 5,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "0c664e44ae308cd3dc0a615c7303c10feaf1eaa0b5d5ad2a775b3a9a2de765b4",
+        ".pdf": "90a859332f0b742cc39f2b5f2da36edaf36f57e6f00bb1209acf87a6244a74df"
+      }
+    },
+    {
+      "source": "ES_52_Presentacion_comunidad.md",
+      "translation": "EN_52_Presentacion_comunidad.md",
+      "language": "EN",
+      "source_sha256": "f48f023d8c14e7638c6c068681f7ec1e3ee8fef5d96f392ecda453149e033aa4",
+      "translation_sha256": "1105e9c947b4e79b06daf1c2480f85d1bce086d05f2d3af44354a1dbf99f9890",
+      "formula_count": 8,
+      "sections": 11,
+      "same_language_links": 7,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "cfd0466a32cdde18611449ca58153649293f8b05db682c6e18c7d466a4673ec6",
+        ".pdf": "1b81b57f63c5b2ff2dad523334055b3e4d1655ec3a5032ac59ad260588b5e275"
+      }
+    },
+    {
+      "source": "ES_52_Indice_recursos.md",
+      "translation": "EN_52_Indice_recursos.md",
+      "language": "EN",
+      "source_sha256": "2c0eaeef4f95ecf2f54a344ddb64d78efe88d68d860ed33004d7cb4ad888c1f6",
+      "translation_sha256": "0f720fba772d4dba703af409decdd00cc59c816e8df5ed4044396ec2ada1f38b",
+      "formula_count": 0,
+      "sections": 8,
+      "same_language_links": 12,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "a7ed468b56bfc9fdde983e7e36636c5151c378984e4d767a495cace3ba2061c5",
+        ".pdf": "434f1b65527b6a98a1b42d98f52f55d26120e3efc0cb684ec4838cced23d1e7c"
+      }
+    },
+    {
+      "source": "ES_52_Relaciones_medida_y_Bell.md",
+      "translation": "EN_52_Relaciones_medida_y_Bell.md",
+      "language": "EN",
+      "source_sha256": "40ee2af7d259a31ba5890edba25cb3f50e8547d07b7cee677b1e5ad475c45c3b",
+      "translation_sha256": "418696df60a4b8aa161a5c5db7e283cda8fd3e7c5d7815a8c502902814d0f5ff",
+      "formula_count": 0,
+      "sections": 12,
+      "same_language_links": 1,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "f0cfd61e11dac359b06f99aef012f5c781754da4d4e5cdbba6afb979252ff33c",
+        ".pdf": "e8208e29f909e68276812b4e02524e99c984c1dba7dc2daa8e4a56553cd08e6c"
+      }
+    },
+    {
+      "source": "ES_52_Maquina_V_UNIHOLOG.md",
+      "translation": "FR_52_Maquina_V_UNIHOLOG.md",
+      "language": "FR",
+      "source_sha256": "8c5108a96015aa8461cc1b518d1fa57aef5fd31f000ab287edb9c8b8e33272dc",
+      "translation_sha256": "ca333a46b29abf5088f1ded8a33972a2abdbe2d9235aae3020043a6ddd60a789",
+      "formula_count": 243,
+      "sections": 65,
+      "same_language_links": 5,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "a2a421645e2050962e7cfc2ed79d7ba1e5d39880268c148e7d2290218050f368",
+        ".pdf": "7a9e16ffa6d68180a0da94339aac7d863f4b7ad8337dd532a8baef04fec03e3e"
+      }
+    },
+    {
+      "source": "ES_52_Laminas_Q_V.md",
+      "translation": "FR_52_Laminas_Q_V.md",
+      "language": "FR",
+      "source_sha256": "34dcff4cb156b2d635e051cdf1979df3738869e90079f413dcb0efb8dcd84eda",
+      "translation_sha256": "a1133d503740cd28ba6b253f8be0464d5b65c36d1a7777d89514b47992991f46",
+      "formula_count": 83,
+      "sections": 18,
+      "same_language_links": 5,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "31b0a3dc189fd384a4d77e75fa542973a4231c8552c007b95403a77324fcaa3c",
+        ".pdf": "e4849801faf808112b94075875dd5a247637005aeba05993e2474c57d36529c3"
+      }
+    },
+    {
+      "source": "Traductores_V/ES_52_Traductores_y_compiladores_de_V.md",
+      "translation": "FR_52_Traductores_y_compiladores_de_V.md",
+      "language": "FR",
+      "source_sha256": "9adefe7aae82ceff897460f7a9ede38dd23ea82565dbafe21cbba3a0a8f97294",
+      "translation_sha256": "02c19b8159ac7eb0cc5edace1dbfa5df6e68cdc0402c9c46db2684893261b6e8",
+      "formula_count": 5,
+      "sections": 14,
+      "same_language_links": 5,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "18339ca2a54bc07320790210ff21e536cc73fd2062c1bec86184002e79a3170a",
+        ".pdf": "bba33055105914b81ab606fd36791a9299ae2262cd5c9b1798303abbc5b82931"
+      }
+    },
+    {
+      "source": "ES_52_Presentacion_comunidad.md",
+      "translation": "FR_52_Presentacion_comunidad.md",
+      "language": "FR",
+      "source_sha256": "f48f023d8c14e7638c6c068681f7ec1e3ee8fef5d96f392ecda453149e033aa4",
+      "translation_sha256": "85339e94df8e28046563f2583ba77599cc16a37507cc2080910e94673c9db277",
+      "formula_count": 8,
+      "sections": 11,
+      "same_language_links": 7,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "a5a62b12d434c02bfbb50c905c31aa7478ea37ac2455cf22f4372a0367d2d896",
+        ".pdf": "ea7977bb0db9ea5a27b731ceb48021824b2a75b256448f2d89e33e4a80780c30"
+      }
+    },
+    {
+      "source": "ES_52_Indice_recursos.md",
+      "translation": "FR_52_Indice_recursos.md",
+      "language": "FR",
+      "source_sha256": "2c0eaeef4f95ecf2f54a344ddb64d78efe88d68d860ed33004d7cb4ad888c1f6",
+      "translation_sha256": "16a688d5b414677cbfce4c0a2ef8bdd87c0d0cb8cf219e9ccae6c01579042034",
+      "formula_count": 0,
+      "sections": 8,
+      "same_language_links": 12,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "f1dfabf53b97deb3a08fe633b9a10dc1e80e3afb0608b0229d75e91e8c669577",
+        ".pdf": "b9b406d4e8fc550b1fd8fd41bcddb74f785b2218e40f9adbfa5a31f4833bb06e"
+      }
+    },
+    {
+      "source": "ES_52_Relaciones_medida_y_Bell.md",
+      "translation": "FR_52_Relaciones_medida_y_Bell.md",
+      "language": "FR",
+      "source_sha256": "40ee2af7d259a31ba5890edba25cb3f50e8547d07b7cee677b1e5ad475c45c3b",
+      "translation_sha256": "e898be5f37105818b8278df77366747855785a7b534d6d3abca40a476756920d",
+      "formula_count": 0,
+      "sections": 12,
+      "same_language_links": 1,
+      "images": "original assets; translated captions",
+      "artifacts": {
+        ".html": "fd8bf7427ea1bb3dda52b622337e572902078d55871177e03a2296c92c9b7ddf",
+        ".pdf": "7494a21304d4fec080188e583ad5d1e2130bef3dcb064364cf8f9bfa19d3257e"
+      }
+    }
+  ],
+  "additional_results_translations": [
+    "EN_52_Resultados_preparacion.md",
+    "FR_52_Resultados_preparacion.md"
+  ],
+  "unicode_translations": [
+    {
+      "source": "ES_52_presentacion_linkedin.md",
+      "translation": "EN_52_presentacion_linkedin.md",
+      "language": "EN",
+      "source_sha256": "0d762947e8f514dab27ac98dba2415628c04c2d75e5a377bb716acd2de7ac87e",
+      "translation_sha256": "4d876a793a571247217912dd763f02a4318fbd42ec269faf3bc1da416dd4607c",
+      "blocks": 45,
+      "links": 25,
+      "format": "plain Unicode, no Markdown"
+    },
+    {
+      "source": "ES_52_presentacion_linkedin.md",
+      "translation": "FR_52_presentacion_linkedin.md",
+      "language": "FR",
+      "source_sha256": "0d762947e8f514dab27ac98dba2415628c04c2d75e5a377bb716acd2de7ac87e",
+      "translation_sha256": "5076c51aa7d5c05409b0f805f63e90222edabb5e3e3f0074166630f14acefccd",
+      "blocks": 45,
+      "links": 25,
+      "format": "plain Unicode, no Markdown"
+    }
+  ]
+}
